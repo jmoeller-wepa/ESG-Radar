@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-27T15:14:12+00:00",
+ "fetched": "2026-11-30T17:04:36+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -27,152 +27,14 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": 14387.0,
+    "id": "18852.0",
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2024)6117106",
-    "foreseenActType": "REG_IMPL",
-    "shortTitle": "Uniform rules on good manufacturing practice for inactivated autogenous veterinary vaccines ",
-    "topics": [
-     {
-      "code": "FOOD",
-      "label": "Food safety"
-     },
-     {
-      "code": "HEALTH",
-      "label": "Public health"
-     }
-    ],
-    "initiativeTranslations": [
-     {
-      "value": "Единни правила за добра производствена практика за инактивирани автогенни ветеринарни ваксини",
-      "language": "BG",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Jednotná pravidla správné výrobní praxe pro inaktivované autogenní veterinární očkovací látky",
-      "language": "CS",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Ensartede regler for god fremstillingspraksis for inaktiverede autogene veterinærvacciner",
-      "language": "DA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Einheitliche Regeln für die gute Herstellungspraxis für inaktivierte autogene Veterinärimpfstoffe",
-      "language": "DE",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Ενιαίοι κανόνες ορθής παρασκευαστικής πρακτικής για αδρανοποιημένα αυτογενή κτηνιατρικά εμβόλια",
-      "language": "EL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Uniform rules on good manufacturing practice for inactivated autogenous veterinary vaccines",
-      "language": "EN",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Normas uniformes sobre buenas prácticas de fabricación de autovacunas veterinarias inactivadas",
-      "language": "ES",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Inaktiveeritud autogeensete veterinaarvaktsiinide head tootmistava käsitlevad ühtsed eeskirjad",
-      "language": "ET",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Règles uniformes en matière de bonnes pratiques de fabrication des vaccins vétérinaires autogènes inactivés",
-      "language": "FR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Rialacha aonfhoirmeacha maidir le dea-chleachtas monaraíochta le haghaidh vacsaíní tréidliachta uathghineacha díghníomhaithe",
-      "language": "GA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Jedinstvena pravila o dobroj proizvođačkoj praksi za inaktivirana autogena veterinarska cjepiva",
-      "language": "HR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Norme uniformi sulle buone pratiche di fabbricazione per i vaccini veterinari autogeni inattivati",
-      "language": "IT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Inaktivoitujen autogeenisten eläinrokotteiden hyviä tuotantotapoja koskevat yhdenmukaiset säännöt",
-      "language": "FI",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Az inaktivált autogén állatgyógyászati vakcinák helyes gyártási gyakorlatára vonatkozó egységes szabályok",
-      "language": "HU",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Vienodos inaktyvintų autogeninių veterinarinių vakcinų gerosios gamybos praktikos taisyklės",
-      "language": "LT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Vienoti noteikumi par labu ražošanas praksi inaktivētām autogēnām veterinārajām vakcīnām",
-      "language": "LV",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Regoli uniformi dwar prattika tajba tal-manifattura tal-vaċċini veterinarji awtoġeniċi inattivati",
-      "language": "MT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Uniforme voorschriften inzake goede praktijken voor de vervaardiging van geïnactiveerde autogene veterinaire vaccins",
-      "language": "NL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Jednolite zasady dobrej praktyki wytwarzania inaktywowanych autogenicznych szczepionek weterynaryjnych",
-      "language": "PL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Regras uniformes em matéria de boas práticas de fabrico de vacinas autógenas inativadas de uso veterinário",
-      "language": "PT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Norme uniforme privind bunele practici de fabricare a vaccinurilor veterinare autogene inactivate",
-      "language": "RO",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Jednotné pravidlá správnej výrobnej praxe pre inaktivované autogénne veterinárne vakcíny",
-      "language": "SK",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Enotna pravila o dobri proizvodni praksi za inaktivirana avtogena veterinarska cepiva",
-      "language": "SL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "EU-regler för god tillverkningssed för inaktiverade autogena vaccin för djur",
-      "language": "SV",
-      "field": "SHORT_TITLE"
-     }
-    ],
-    "currentStatuses": [
-     {
-      "frontEndStage": "ISC_WORKFLOW",
-      "receivingFeedbackStatus": "OPEN",
-      "feedbackStartDate": "2026/11/26 15:17:00",
-      "feedbackEndDate": "2026/12/24 23:59:59",
-      "isCurrent": true
-     }
-    ]
+    "reference": "Ares(2026)7183547",
+    "foreseenActType": "REG_DEL",
+    "shortTitle": "Rules on controls and the certificate of inspection for organic and in-conversion products imported into the Union",
+    "topics": "[{'code': 'AGRI', 'label': 'Agriculture and rural development'}]",
+    "initiativeTranslations": "[{'value': 'Биологични продукти и продукти, произведени при преход към биологично производство — контрол върху вноса и сертификати за инспекция (преразглеждане)', 'language': 'BG', 'field': 'SHORT_TITLE'}, {'value': 'Ekologické produkty a produkty z přechodného období – dovozní kontroly a potvrzení ",
+    "currentStatuses": "[{'frontEndStage': 'ISC_WORKFLOW', 'receivingFeedbackStatus': 'OPEN', 'feedbackStartDate': '2026/11/30 12:17:10', 'feedbackEndDate': '2026/12/28 23:59:59', 'isCurrent': True}]"
    },
    "openFound": 39,
    "read": 300

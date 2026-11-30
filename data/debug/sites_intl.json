@@ -1,6 +1,8 @@
 {
- "at": "2026-11-27T15:37:18",
- "failed": [],
+ "at": "2026-11-30T17:27:48",
+ "failed": [
+  "annonay river: The read operation timed out"
+ ],
  "details": [
   {
    "site": "piechowice",
@@ -11,10 +13,10 @@
      "id_stacji": "150150050",
      "stacja": "Piechowice",
      "rzeka": "Kamienna",
-     "stan_wody": "70",
-     "stan_wody_data_pomiaru": "2026-11-27 14:50:00"
+     "stan_wody": "66",
+     "stan_wody_data_pomiaru": "2026-11-30 16:50:00"
     },
-    "points": 14
+    "points": 15
    }
   },
   {
@@ -27,7 +29,7 @@
      "E381126601 La Lys [Lys] en Belgique [Menen - Menin] - Ropswalle (La Lys, 2.3 km)",
      "E367125002 La Lys à Armentières - Station partenaire VNF (La Lys, 15.7 km)"
     ],
-    "points": 48
+    "points": 51
    }
   },
   {
@@ -40,7 +42,7 @@
      "F620000301 La Marne à Azy-sur-Marne - Barrage (amont) [VNF] (La Marne, 5.3 km)",
      "F620000302 La Marne à Azy-sur-Marne - Barrage (aval) [VNF] (La Marne, 5.4 km)"
     ],
-    "points": 48
+    "points": 51
    }
   },
   {
@@ -51,7 +53,7 @@
     "candidates": [
      "H080001201 La Seine [partielle] à Troyes [Tauxelles] (La Seine, 8.7 km)"
     ],
-    "points": 48
+    "points": 51
    }
   },
   {
@@ -67,7 +69,7 @@
      "V344000101 Le Rhône à Saint-Rambert-d'Albon - CNR (Le Rhône, 8.8 km)",
      "V344000102 Le Rhône à Saint-Rambert-d'Albon - DREAL Auvergne-Rhône-Alpes (Le Rhône, 8.9 km)"
     ],
-    "points": 48
+    "error": "The read operation timed out"
    }
   },
   {
@@ -102,7 +104,7 @@
      "roermond.recreatiestrandcampinghatenboer Roermond, Recreatiestrand Camping Hatenboer",
      "roermond.resortmarinaoolderhuuske.recreatiestrand Roermond, Resort Marina Oolderhuuske, recreatiestrand"
     ],
-    "points": 48
+    "points": 51
    }
   },
   {
@@ -123,7 +125,7 @@
      "713120 Ewood (River Darwen, 1.9 km)",
      "713207 Ewood Ashville Terrace North (Ewood Mill Race, 2.5 km)"
     ],
-    "points": 46
+    "points": 49
    }
   }
  ]

@@ -1,23 +1,6 @@
 {
- "updated": "2026-11-27T15:14:12",
+ "updated": "2026-11-30T17:04:36",
  "consultations": [
-  {
-   "id": "16240.0",
-   "title": "States considered to be applying CORSIA in 2026 for ETS purposes",
-   "summary": "",
-   "type": "Isc workflow",
-   "dg": null,
-   "start": "2026-10-30",
-   "end": "2026-11-27",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16240.0_en",
-   "areas": [
-    "climate"
-   ],
-   "topics": [],
-   "keywords": [
-    "ets"
-   ]
-  },
   {
    "id": "16414.0",
    "title": "Certification methodologies for carbon storage in long-lasting products",
@@ -116,7 +99,7 @@
    "type": "Adoption workflow",
    "dg": null,
    "start": "2026-11-04",
-   "end": "2027-01-22",
+   "end": "2027-01-25",
    "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/14770.0_en",
    "areas": [
     "climate"
@@ -924,5 +907,5 @@
    "changed": null
   }
  },
- "consultationsFetched": "2026-11-27T15:14:12"
+ "consultationsFetched": "2026-11-30T17:04:36"
 }
