@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:27:58",
+ "updated": "2026-12-02T00:20:34",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -727,16 +727,6 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/ai-powered-development-with-copilot-for-data-pipeline---boost-your-productivity-/5172740"
   },
   {
-   "id": "75004e12-2158-f111-bec7-6045bd00f798",
-   "name": "Feature Store",
-   "product": "Data Science",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q1 2027",
-   "desc": "Fabric feature store is a centralized system that manages the data inputs, called features, that power machine learning models. It bridges raw data and ML models, giving teams one place to define, store, serve, and discover features instead",
-   "url": "https://www.fabric-gps.com/release/75004e12-2158-f111-bec7-6045bd00f798"
-  },
-  {
    "id": "c287226c-6ec2-f111-aaad-70a8a5b19412",
    "name": "ALTER COLUMN (GA)",
    "product": "Data Warehouse",
@@ -845,6 +835,16 @@
    "quarter": "Q1 2027",
    "desc": "Commit individual files within a supported Fabric item to Git, rather than committing the entire item at once. File-level commits give developers granular change history, support partial commits of in-progress work, and produce smaller, eas",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing-new-git-developer-experiences-in-microsoft-fabric-preview/5172181"
+  },
+  {
+   "id": "4739d37b-41e7-f111-84e7-e4fade55d2a0",
+   "name": "Git Integration - New APIs",
+   "product": "Fabric Developer Experiences",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Fabric Git integration - new set of APIs:- Switch & Checkout API- Undo API- Selective branching: Get & Add selective items",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/automate-your-cicd-pipelines-with-microsoft-fabric-git-rest-apis/5172016"
   },
   {
    "id": "dd026247-931f-f011-998a-0022480939f0",
@@ -1105,6 +1105,26 @@
    "quarter": "Q1 2027",
    "desc": "Microsoft Fabric's outbound access protection blocks all outbound connections from a workspace by default and only allows approved external connections through managed private endpoints or data connection rules. It applies across workloads ",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/outbound-access-protection-for-data-factory-generally-available/5172006"
+  },
+  {
+   "id": "119b19a6-70ed-f111-84e7-e4fade55d2b0",
+   "name": "OneLake catalog - Business glossary",
+   "product": "Administration, Governance and Security",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q2 2027",
+   "desc": "Define governed business terms with synonyms and related terms, apply them to items and subitems (tables, columns), and connect them to Fabric IQ.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/govern-in-onelake-catalog-for-fabric-admins-preview/5172446"
+  },
+  {
+   "id": "75004e12-2158-f111-bec7-6045bd00f798",
+   "name": "Feature Store",
+   "product": "Data Science",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q2 2027",
+   "desc": "Fabric feature store is a centralized system that manages the data inputs, called features, that power machine learning models. It bridges raw data and ML models, giving teams one place to define, store, serve, and discover features instead",
+   "url": "https://www.fabric-gps.com/release/75004e12-2158-f111-bec7-6045bd00f798"
   },
   {
    "id": "761be85d-2358-f111-bec7-6045bd00f798",

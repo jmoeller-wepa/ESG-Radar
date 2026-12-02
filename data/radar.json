@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-11-30T17:04:16",
+    "lastFeedRun": "2026-12-01T23:59:18",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -24263,6 +24263,1086 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVlqSW1ZMjIwUUdJQ0VLdWM4VncwNDlXYmY3cUx3MndCTjBwdkVOUWhrTnZYZ21URGNfQ0UwR2haRERaZlNmRFdwdGdCT1hSVEdEMjdocWlkWmNpVXV2NDBJV0VNeXZpSlNNOUVYNFBkSzFaUDJrLUpLWXJaTjQ0UXc2Rk1paW5wbGZZVEIxbDJkMWN5STVsTGI2RmJaNjRiM1pHVGc0aUxKSzg?oc=5",
       "origin": "feed",
       "added": "2026-11-30"
+    },
+    {
+      "id": "feed-fb51d8fd08",
+      "date": "2026-11-30",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Onelake"
+      ],
+      "title": "On-Demand Billing for OneLake: Pay Only for What You Use",
+      "summary": "Microsoft OneLake brings your entire data estate, whether in OneLake or across multiple clouds, into a single, open data lake for analytics, AI, and business applications. Until now, accessing OneLake required active Fabric capacity, so pausing or throttling could affect data availability. On-demand billing and Fabric Zero-Provisioned (F0) for OneLake compute changes this model. OneLake transactions are now billed…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Microsoft Fabric Blog",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/On-Demand-Billing-for-OneLake-Pay-Only-for-What-You-Use/ba-p/5428932",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-3d40954202",
+      "date": "2026-11-30",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Claude projects are now in beta on Team and Enterprise plans",
+      "summary": "Start one conversation, and Claude runs the work in parallel threads.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-56ed04547c",
+      "date": "2026-11-30",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Enterprise"
+      ],
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-c0948d92ac",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [
+        "CSRD",
+        "ISSB"
+      ],
+      "title": "IFS Launches New Solution to Manage Sustainability Data for CSRD, ISSB Reporting",
+      "summary": "Industrial software provider IFS announced today the launch of IFS Horizon, a new corporate sustainability […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting/?utm_source=rss&utm_medium=rss&utm_campaign=ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-ae398bb769",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [
+        "CBAM"
+      ],
+      "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+      "summary": "Lawmakers in the European Parliament and EU Member States announced that they have reached a […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products/?utm_source=rss&utm_medium=rss&utm_campaign=eu-reaches-deal-to-expand-cbam-carbon-import-tax-to-more-than-400-downstream-products",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-83dbafca8f",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [
+        "Scope 3"
+      ],
+      "title": "UNFI cuts distribution center energy use in decarbonization push",
+      "summary": "Despite efforts, including solar power and an electric fleet, the food distributor said it’s behind on its goal to reduce scope 3 emissions.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Dive",
+      "url": "https://www.esgdive.com/news/unfi-cuts-distribution-center-energy-use-to-decarbonize/875987/",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-55b45de39c",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [],
+      "title": "Save the Date: Webinar “Discover the New VS Digital Template and XBRL Converter: Features and Live Demonstration” – 10 December 2026 - EFRAG",
+      "summary": "Save the Date: Webinar “Discover the New VS Digital Template and XBRL Converter: Features and Live Demonstration” – 10 December 2026 EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFRQUmpicXRaOGV1THFzd3M0MG5JMVNFTXN3emRUaHJ5Y2NLV2dISUpvRkd2cjVuMlBiTElZWWJxS1NYN1dhWVlYVHNjMDRCUHpzaXJQTEQ0YzM1aWVKR3BWYlZZSG5QMkMyaDF5dU0yaWxJaWlsY3JqX05ZZmRFYUhiaEtWVUZOeDVoUnZwaVBFSFRPeElOX1F3cW1kTVpGRnRETmZOVDIwMFo2cVIxSGFZeU9ZV2MtVU5kb3dnRzNrOWhrM3FOZVJKVjRtYzFXbTBycm9VdUEzYWs?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-1875ae1db7",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Industrieemissionsrichtlinie: Singer fordert Nachbesserungen bei Schwellenwerten und Aggregationsregel - Presseportal",
+      "summary": "Industrieemissionsrichtlinie: Singer fordert Nachbesserungen bei Schwellenwerten und Aggregationsregel Presseportal",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrieemissionen & BVT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00d1dNZkgySVBDS1RMazJ4eHBIb1F2LS03QnNrNE1HNnNmbVc2d242VlRIWTJiY2RqMkxNOEpfalBoYzNjcl9RMHJHVW1vaUF1bVJxY3htQ08?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-2ed6387436",
+      "date": "2026-11-30",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "European Commission approves €5.5 billion Finnish State aid scheme for clean industry - energynews.pro",
+      "summary": "European Commission approves €5.5 billion Finnish State aid scheme for clean industry energynews.pro",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDczcXRwb1gtMW1YUVNYOEtTenlrYVdjbUNxYjBwSGRheXl1YlN4MEpKbDhyZ2tEU2lrU3JnTVRISmk5SmRvRHY1ZHhqanphOTZwRFpNYzh1TDZfSVR5c1J2Qkd4REF0ZmJaNmVnRFJEa0czdnJ4dTV1UFBjaW1PS1huU20tNXllUUtNam1OWTROMzI4MjdNYWRlTVNib0J0QnBaREQ2cmotZl81UVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-777a211cb2",
+      "date": "2026-11-30",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU Extends State Aid Crisis Framework to Mid-2027 - CASRAI",
+      "summary": "EU Extends State Aid Crisis Framework to Mid-2027 CASRAI",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNnJVeFhhMzBnT2tXWGxmX1dWRjlTTFc4LS1vTlhPejBWOEV0S2U3NkpJQU5SZVFXaXZqMUhCRWVlT05uZWQ4b0xGRzNXYXF1UHFacEplaEw4UmtHVXVwT19WNW5abUlEeUZBMWhUTXpxbWEtdjhxNFJxdWxEVjAwRmwzOG9aQ0VIaDhBS053VVZGTDRwcEljaTA2VDE2UUd6eTdyQ1JsTEdEdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-1c0eb04993",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU approves €5.5bn Finnish state aid scheme to subsidise industrial decarbonisation, including the use of hydrogen - Hydrogen Insight",
+      "summary": "EU approves €5.5bn Finnish state aid scheme to subsidise industrial decarbonisation, including the use of hydrogen Hydrogen Insight",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaWVTQjU1eGR5V2FnVjJWTnJwRTJiVTBCTHkySnlyXzNhWDFJQXViS0g2N3V5bW5MQ3M2QXhiT2RwVGFuOEVhdllybjA5djJFQVdpZldCS0xFVkY1R1Nzb1FzSFFRRWEwdGNKaFdaeUR6MGlxQzNVWHJmUEctV25VRXI2N0UyREdsMFF0UnhnaFRkZXJHTGg0YW82dkhLNU9fUnVNcXhaQ2IxVTQ4dkg4Rk9tTWM0RzVUOGsyeXFEZTI5eXlySjJ0aFNWTEhGZDV5Y3RyY25KRHVhV0JHRU1KSFpDZ0dqRTNjVm9zVC1WVzY1bk9ia3c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-2054b9d820",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "The Cabinet of Ministers introduces a digital \"social sign\" instead of 33 types of supporting documents. How the new digital mechanism for issuing state aid will work - dev.ua",
+      "summary": "The Cabinet of Ministers introduces a digital \"social sign\" instead of 33 types of supporting documents. How the new digital mechanism for issuing state aid will work dev.ua",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYlQxclFubU9xTm16ZzRPUExiaEpVaDhELWx2Y21OU3phR0daWGFBbElWLXBDSDg5V1A0ZVZaeGZaWmpVdUwtRXNGZHJ2Nndmc2l6WXJZaXlzcTRQaVlidFN5aW45b0pxclV1eEx4bFVEbFdfOEpRSXFfRS1icTA0SUlrT2ozY3RURTRwVzNZRnJWcmxVZF9MdEpySjc4eUZWdXRIYVVpTE9xb3RKUk9TZ3JfeUw3TlZqLTBpbGJLb3d5ckhQaE9tZ2RqTF9IMEVvQ0U3WDNqeVQwUlhtaVN6LVh5NWI4emE4Y1pQQm93YVNvQ0NBNXAtSzFkaHI3NVNyTElFMW1R?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-914d0dfefd",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi-Eigenmarke Kokett: Diese Hersteller produzieren das Toilettenpapier - Giga",
+      "summary": "Aldi-Eigenmarke Kokett: Diese Hersteller produzieren das Toilettenpapier Giga",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Blauer Engel & Ecolabel – deutsch (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1loeXN4WTRwVElpZXY0cWprYktaalNhdTIwckJyaTlobnctQzcwWkRvdTR2NUo2WjJ3VlJKZFdjU1pGZ2dpa0s1NEZQbDl3ODQxT1h6YW0xR1gxMzB6TFNZcmpGU1hkZ182Q2pnd3VFQWJKMzAtc3U4ZkptUG9ocUM2MmpadVU3WFk0RERWUmEzYUIxWTItWThUcEZSNDY2WG8yNktkMW05YXNXNDhwUTlCdjE0cU13djdaLUpzMTRjZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-75ff49647f",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Büroreinigung Kosten: Was kleine Büros und Start-ups zahlen - NGIN Mobility",
+      "summary": "Büroreinigung Kosten: Was kleine Büros und Start-ups zahlen NGIN Mobility",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Blauer Engel & Ecolabel – deutsch (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVGhsOS1wQnVxTkU1LXVBZ1dkMTNZWmtSUFdfVi1peXMzUmlVcW5PV0pGUDdJQ2xFWVJVZENiZ0lvUjJRcDFxU204Ry1rcjU0MEZXeHZMcVJxZWRNWmJEZGFjeXl0YjZpRmxUV2ZpQzgxa20wTHRtNXBHZ0RvUUFNeHhmRENhNEFNYTB5Vk43RzE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-ae91960cec",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "products"
+      ],
+      "tags": [],
+      "title": "Why PEFC-certified timber should be “built in from the start” - Professional Builders Merchant",
+      "summary": "Why PEFC-certified timber should be “built in from the start” Professional Builders Merchant",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHJ5bXVxRnFVZllJa1VfbmtZZEtlOTl1ZURhX3FyUFM0SFZBaWZKN1pZZlhLdy1md0phY3U5aGh1T2tkLW95R19mOEhmUElGd29sYmpYQXd4WUJac2owUXQ4c0tScEVuaWhPWG8xWHpOd01sbGVEWGMxb3pTR3lPNkF0Q0MzRmhiYzU3ekZKRG1ZaTlDcmVfT0NzSEZhWFZycUJRNXRvYlVDOWQx?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-902d879390",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Preiskampf bei Lidl, Aldi und Co.: Kilo Kaffee 3 Euro günstiger als zu Jahresbeginn – warum die Preise sinken - Lausitzer Rundschau",
+      "summary": "Preiskampf bei Lidl, Aldi und Co.: Kilo Kaffee 3 Euro günstiger als zu Jahresbeginn – warum die Preise sinken Lausitzer Rundschau",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdlcxeVBrdmNZa19Ma1lJcVBmLWdabHBlOHRNOHljN0VLMUVvUXRaOC0yUGo3ckkwSi1Fb3B2WWROSldUemVNTXNFMFdFZkNTZW9TVndzeE0yNHQxTGlHeVd6MHBvOGVEd1FESEE2ZVJlb2JodklKYTVBbnFHclZaVHREY09EY3dfSUlWOW1mZl90VGtFeUJpM1lvU0loTTA3cFE2YzNXSmRpZ0taQTF0QkhZbjg3MnhrZ2t1VHBYN1BZcFJua2xobkNUMkJCaHBzSWdpZHkwMXNaRjRpbVZpSVlGc1NyeWN0QVNhcThZMC1kemhtVXlmYzRMNA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-8d1059b105",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Diese Woche bei Lidl: 15-Euro-Produkt, das im Dezember fast jeder nutzt - inside digital",
+      "summary": "Diese Woche bei Lidl: 15-Euro-Produkt, das im Dezember fast jeder nutzt inside digital",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0FrSVM5VU9VSHdDM2l0bFpTQWtlWXkzNGFtc1Z6NW5wdXVmd2lLV2lEQ0Q5WFU0TW1Ob1QwWE9IZVVwbU5UcDNWMzlwU19xdW9nSV85ZFAyMThkRVlnTldhUkxWY3dYaEM3eFFHcUxIa2NwTERaNWZQQkItS3Z3S1pwbThsdExRQ3VZcUE4dTFvbmNYd2lpRXRPdlZTaHQxT3FnVDNjcFdMcThHZ0lsRlBtRmZwVnBwU3FFVlZR0gHDAUFVX3lxTFBESVphRGc5dHQ5UUhzcDVsdklnMjZfSkF1N0VVeURrZnZ3OWJDWWVrSUpmNDRxTDdkLTFpbDR3Mm8wREFSdzd2QUtzcWZDMThGb3V4aDkzeFlNei05c2lKTGJfMUVVR1h3eC1jSmZVZmNrVDFsQjBnem44UnJPTVg0dHBCV0pWR1Axbk1aNjVQNnZBZXNRZmlrY3lGWWtjdzRNLXFJVkZBaUhLbjJwNW9SUWpUanBiRUhTaFp5b0lVdV9rNA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-5508f9e4c5",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Haare unterwegs glätten: Der Akku-Haarglätter von Lidl passt in deine Handtasche - desired.de",
+      "summary": "Haare unterwegs glätten: Der Akku-Haarglätter von Lidl passt in deine Handtasche desired.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcnZZSW5ONlNoM3ZYNkEzZ2ppSVRnU3d6Q0xoek9LRXRWWHpUcmc5dHdHYmh4WmhrZlFzSGpvdThxai1fdE1TWXF6dXltdXZfY0FId2FZeHdVLXZKVWNWdXVkeFZubWtHTGVYRndfNlduYTRWeEZMRFNESXBKbklCQ25iYTlMSjlkbFkyNjFMMmxVYm84Tks3VkowS2c4MGNPaEl5NjV2WWNfNDVpS1JGc2xTTUJfalM1QjdzaGsxalEtYW54UkNUU21vS01FNXZHOUVjZzMzc0ZtMU1kRUtwTg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-81b180f2a9",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Action gegen Aldi und Lidl: Wo der Discounter-Neuling die Platzhirsche alt aussehen lässt – und wo nicht - DerWesten",
+      "summary": "Action gegen Aldi und Lidl: Wo der Discounter-Neuling die Platzhirsche alt aussehen lässt – und wo nicht DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcEJIX0E4Z1Q4YkRGVnhFOTlsN3NaQ2V5ZmlGQ3pBY3EyY0lUcXRCRU92dEQyUTJjOTl0VllNOFJNUHhIeG1RN1poN1JMbVQ0bndzWXRoZWFhNGtLa21PUDZmdFZwdEp5MWpsRWE0cUFfWF8yME5ZZ3NVanc2RWppZnBnYnl5OE9STE5VdzROc3NnVmJReHN4THJmamU1REF2LU1vUUtUTGhIeWVUdDdia0VOU1VfNVVHd0lV?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-5c29fc5498",
+      "date": "2026-11-29",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Bundesweiter Rückruf: DIESE Kaufland-Kartoffeln nicht essen! - DerWesten",
+      "summary": "Bundesweiter Rückruf: DIESE Kaufland-Kartoffeln nicht essen! DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbmdNZFE0X21qcUV4Z0hLbzNtS2FzY0Z2TzAyMk1Xd29Dd3ljT2VVTURWZ0s3ZVM3MjFpenB1TmNlVVdHdjZEMzZJZXRLSWZrbjRzWmdNNWFlVm9NbzRjaUU3RlNjZ3MxQ2pNNUJzZy1aZnlBNHpLcUxFckZVUmY3ejFJdENTMk1jTmVUaWxDQTFxMlc1c1cteHkyYjJqdGM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-a2331a3f99",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Rewe-Eigenmarken: Systembeteiligung durch Lieferanten auch für 2027 vorgesehen - EUWID Recycling und Entsorgung",
+      "summary": "Rewe-Eigenmarken: Systembeteiligung durch Lieferanten auch für 2027 vorgesehen EUWID Recycling und Entsorgung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUlIUUhUUTNZSDRKbVdjbkJubGtuZjNTVkFVOTFPajZycW1TRkplWTVCSXJuRThOdjZ6LU5Tc0JjMTg5aGYxcFpBV1ljTTBRVmVpRlltaHpYREtFSldRd2NvVzRrb3VaOFRKU1ZWaElQTmllZ3ZCQUo4YmNCMFFGdHBFSGJuSmtJWUUxQnBTYWxDVllVTFNQc3E2OEpLeEIxZkNkMk1Tb1R0YXJVYlp3aDZKd0FQVDFwdzZyVmVsYXBEcGY2aXM2Y2FQTUVNQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-828400174b",
+      "date": "2026-11-29",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "products",
+        "customers"
+      ],
+      "tags": [],
+      "title": "Airfryer-Kartoffeln im Supermarkt: Was das Label wirklich verspricht - CHIP",
+      "summary": "Airfryer-Kartoffeln im Supermarkt: Was das Label wirklich verspricht CHIP",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaldfWjdFODlyYkNLYVEya3gyRWNiNmYyRXRUMS1ZUGZkLU1kWXlXRjdsOGc2TGlVWjRwQUdnSmU1TEpBZVFMWWU0MnZEYU1sZ2ZtQnU2dXcxbUJXcVZmV2gydFJvZFpIMTlBRVB0dmJzSWFGdkp0MzRqR1VCc0t4aXhfc01lZEdHY0tudGtWb1NyUUJKbnU4UHItYjU5S3pXOXFFY05weFhIbk1sallkSlZzZnZaUm0yOTQ5aVFYak5ZYTFNWThWOW1odHd1Wm5NSUxSdEtKTUQxZXJCbVZXYUZaRmZlS2ZoMFdFaEV2aWJWUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-fb095ac1b1",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "16 Cent statt 8,95 Euro: Rossmann-Badezusatz schlägt teures Naturkosmetik-Produkt - desired.de",
+      "summary": "16 Cent statt 8,95 Euro: Rossmann-Badezusatz schlägt teures Naturkosmetik-Produkt desired.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNDN2bm05N2JxMWtIa29Pa29CVFEzVWZNOHpNcm5STE5sQWdkRkhsbjFLcmp5ODZpWGk3bGFkeE1MLTlocjFHblVtUFNublVBVnYtNV9EZlJfemw4VlE2T0hja1JaWjlxejg5cTJ4c3Z4WmRPZHBLenJHSTY4Z0NGcU1aUkpHMHZRUVFHdXFkcmk3SThVeEp0NkY2MlNzdUsyMl8xTFd4QTJ2VGx4SUhOVE9YQTBjdHJ3TGtyWVFGN2wzcjluakpCUkJDd250a0VxeFhzbmJ2TmlVdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-57d43e9e56",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "« En France, céder c'est être faible » : Jo-Michel Dahan, le « pacificateur » pris au coeur des relations explosives entre distributeurs et agro-industriels - Les Echos",
+      "summary": "« En France, céder c'est être faible » : Jo-Michel Dahan, le « pacificateur » pris au coeur des relations explosives entre distributeurs et agro-industriels Les Echos",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPSHg5cHUya0d3MnFic05RU3lQaWdSY3o1NnFZd2dMejZ6R3d5THk0aFYzY3dMZEtkeFUtYXdJSlBKWm1VNHRnVE03NlU2cHpud0hXblZxYy1TeGhrUmVLems2aDZfY1ZSQXBNVFNia2hNZWw0VW91MDYyX2UtX1ZzOHd4Nmh4SDlETjhKajVkX2FyVHE3eWlvOHh4amY2UVRjMUY2d1JzM2Q3bGJTWVh5WFd4YlZqS3ltTHJYN2ZEbUNLMndGbGNWeTQ1a19SUDlYbTlianVGemZMUWdYcFdiM0NRaGZFZkxacU5HMkZsTlpzay1DcDZJcEgwRTdRU2dTSXh0MGtiS0Y2dEdiWWtKcnlFWTBwRGhsdkxIYzRDUXBQWUdIbUJlZkp1RlZ4X2JGVVA2VDJnZy0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-73a2fc469d",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Les négociations commerciales entre fournisseurs et distributeurs s’ouvrent dans un contexte tendu... sauf pour les PME de l’agroalimentaire - L'Usine Nouvelle",
+      "summary": "Les négociations commerciales entre fournisseurs et distributeurs s’ouvrent dans un contexte tendu... sauf pour les PME de l’agroalimentaire L'Usine Nouvelle",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxObmRJX3FwRVZfN3NTMUJNNmpEZjM1SE5iRzlBZzNDdUJoYjJnWmJTUFphUjdwcllpSWJrSmhaY1BacXFvalJaXzloZ1Z4VjhacGlkNzNrVEItSjR2QkVmaklFQUczT1BMR3d6bWkydlVkN0lOQm8wWWlXVy1FVF9SdHg0bjJra21GTFdMeGxZYnJ2NHpna1BYV1R4aTdmaDVheXRLekpOZTVJd3VWei1fbUNXUUFuM3liRTRBcjBRMEhGakM5NmRNcUFTOERuRFhwak12aHNMZlEzdmIyM0JMcDhZVDFOUFB6MDdQVHcwV2Rpemp3cE5OQ0dQdnhCNUNkdXZOTkZvYlhSMkhISlE3eC01M015dGhXMEE4VWxXYXhCLUlDTm1JLUZJS2NMb3JQMEZEcXFIQlhjcldaRHhTU3dBOFp6djA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-e244debf73",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Climat et souveraineté africaine : Libreville devient le carrefour de la contestation citoyenne après la COP31 - Infos Gabon",
+      "summary": "Climat et souveraineté africaine : Libreville devient le carrefour de la contestation citoyenne après la COP31 Infos Gabon",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ2M2dHFMeUZNVEtjUkJsamhiLUZDOUVSd0JNbEtzTG1zdEFRMkxzVUhISFh3cWZfZU85aDFoelFCdjMyQ1h2UHJJYS1JNTRoN3JNOElFUVlhUGI2UXRkc3hfQmJOempFZ0tSY0x1d0JhaEdMdUE4dWlzb0VZTlJoTVY3eXZIOW5SYUc0aUxvTzB6TU43WmkwQlVXSlFqckJub2lmODdFV2QtWHlOcmp6Z2QxOEJUNjVteURNVzFna2RKNFJPR2JlUFc5clpwV3FX?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-0306e0805c",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Prix en supermarché : le patron de Carrefour annonce +3 à 4% pour 2027 mais alerte sur un scénario bien pire à +7% - Bourse Inside",
+      "summary": "Prix en supermarché : le patron de Carrefour annonce +3 à 4% pour 2027 mais alerte sur un scénario bien pire à +7% Bourse Inside",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOU1KZ3RpRUtxSElzZFFpREtLMHc5RnBwX2RENVZRWDNZQmFjZUdsb2trTW92cUJjeG5JdWZVVTRNaGNzQkhiUy1QWUZ3WHhRYzBPYU5tTVdXRlQ1bExqUjF3SmpLOWZkaUFRY1dZTFlUVHVUQ3QwR1FJM0RvTFNGVW9OSnZ1WkVxYVJ6NkdUTUR1WGxTcDVsbk1FY0JidnZWUHZtZjhyVjhOelhiV2F3UlEwVDRMVXlLQ2xtdXFfSl9jNkY1ZlFYSWF3ZFlSVFRySGRObkhIMmdldw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-eac44ec9d9",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op rewards dairy farmers with 1p/l sustainability premium - Farmers Guide",
+      "summary": "Co-op rewards dairy farmers with 1p/l sustainability premium Farmers Guide",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVh2WXpPb3FTMENBXy1uUzVValN4dWVnTkJITWNuRTdMOGJjd0p2dHVtRk1zTm5fbDdNOElkS0ZubnU3clpsYVVoX1Axc1FuUlBjd2ljNUd3MEpQSzRqWFc3US1QSnJvaUpoalM0Mmp2VFZQT09Nc1huVzZBRVZxSGlWTG1lRXViaDZ1cFdwaHEwbHBHZEdreWtEWEYwNHFuY3c0WlJLS1gtYkZ3WFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-94f384d3a5",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op backs British cheese producers with new sustainability rewards scheme - Retail Times",
+      "summary": "Co-op backs British cheese producers with new sustainability rewards scheme Retail Times",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3UyYS14X2VOa0F6a0lhc2ROZHhsTms5bmVzZWhfbTJYMWdQT2NKRlI1eVF5WXU5a2xkN0FwQkpQVTVnZW85aUJyY0NYVzRUTC1PcjEzckNERzJTWW1Ca19YSjV0THZxWm11TC1rUGNUSEh5R3NTcjJpSWJBWk1EN1o3QnFHNVdjNWFTUGowbWpCTlpqbmpFZ2JYQ1hZNkk5bGRsZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-f89443d66e",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Freemans takes own-brand womenswear to George at Asda - TheIndustry.fashion",
+      "summary": "Freemans takes own-brand womenswear to George at Asda TheIndustry.fashion",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4ya19Bb280bWpHTVl6YnRhRGNoV1oxTjNDc0t3MlNGNndxVEU5QTc4SWJVM3RVOXFQT0VlVjV5SGNmOVBQendXUEdzUVVETTdMMDhuWTY5WFlsRlpKOHdzU0ZwM3lTUzhtNHViNWpxMHpGczRtTFVYTW5FYw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-488a2d056f",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op launches sustainability reward pilot for cheese producers - The Grocer",
+      "summary": "Co-op launches sustainability reward pilot for cheese producers The Grocer",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXFubFBmN2JtdFpWQ1ZlcnpzaEhjeWhzb2xSaXQ0cC1DTDZvTTRadnp1azJHYXFoOGJBUU84ODVHa1FZeGhNSnF4bUFoYllscWtraVVJNXRDM1BwVUZpQ2lOY0Ffb1A1aHNaZUprZHVWMGNhdWQ1SXcyRWo3MndaY05wVHBTR2ltU1d3QWtsS1JGc0ktUWE5THlsRjdIVGI5QkU5bW1wTXotRlVUNy1LQw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-418ac4acbb",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op introduces new zero emission electric truck to delivery fleet - BusinessGreen",
+      "summary": "Co-op introduces new zero emission electric truck to delivery fleet BusinessGreen",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmJmbmxTOEZ1Y3lxUmpWRlVlVVpuZEtpcHdOT0x5eUJ6VXBpM1o1YXVLdUxVakk1elVrQnpzQllqZC1PWGI0WkcyUjhNRUV2V0dERDY0WHlmTUxrdEFvWnhzZzdETnlaUXBiUHQyZ2VOdEF6ck5WMHVubHBuRkNmcVY3REdndEJfS0dhQ3ozaDJDRGRlQi1JWHQ0RUFCRWxLWVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-d5920e940e",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op unveils environmental prime premium for producers - Farmers Guardian",
+      "summary": "Co-op unveils environmental prime premium for producers Farmers Guardian",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb0gwZ2k1cGx0Tmh2MllNMUdLRmFhaVlkSU90NWVwYXByNGxRQ0loQk02WXY4WmVvdmVReERFaklET1V1TDFNbUpmM2RGVDVtWnVaVTlESFBQM2tkRkxicjM0LWFudU55TTkzN2UxLUdRdHBEdFJLdjdMZXBMVmpwWXlUQzBqaWJtbHRZRTJ5MmhzeHdHNnVoSw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-6dd08e434a",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op launches pilot paying cheese farmers extra for cutting emissions - Retail Week",
+      "summary": "Co-op launches pilot paying cheese farmers extra for cutting emissions Retail Week",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ080S05ZS1BDTWVZWm0ySnY2MGRIeDFLaHJDWFlEM3g4SEZzaUxCM282aUNnaEs4cWxWcFFmVklBZzZQVDBXM1d6QXd3MWg4TmNndFNBRGpkWEJFZlVlSmI4T3RPNGV2aXdqX3JBaVJwRzU3UTF1QXJUaWdHX3V0MFlROG9WWGZfZjMxZDgzUUxhUFpuUUpRaTA3UGNIbnlITHRCcFpvanhvYkM2QVBtUjJnOC0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-e1b68386a6",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Freemans George at Asda launch is its first B2B move - Direct Commerce Association",
+      "summary": "Freemans George at Asda launch is its first B2B move Direct Commerce Association",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tZi1FM1JybWZyM0lSODR5N3NoYzhmeFVDeklfLWJEb3E2MXBKb1RCYnJGcGFjcWNhdnJ6U0J2bW5mbkhWTEE5VnlKcTNPbE9mal9KZk1waFRqa2YtX25WTVN4N0JQeGlTdzRKaWUxMG5TaDRU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-e4f196f101",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Supermarket’s 59p own-brand choc is ‘better than Cadbury’s’ & has no palm oil - The Sun",
+      "summary": "Supermarket’s 59p own-brand choc is ‘better than Cadbury’s’ & has no palm oil The Sun",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONEtwQ1o1UVFWaS1zSGxqZnZWc2UxdFFqSm1PZ05DSHBYeWZNTGdVbXh5RXh5LW5CNURRYmVmVHJFcEd1Wmhoc05VQnpYRzBScG5xb1EweWhreWd6bHJHRWJtOVVLT0tDaGY1bjFCYUlCWVczLURRaUx0UkhxVWZTNTFhcw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-01913bf7ed",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Conad Nord Ovest reopens the Conad City in Varazze (Sv) with refurbished spaces and an expanded range - Distribuzione Moderna",
+      "summary": "Conad Nord Ovest reopens the Conad City in Varazze (Sv) with refurbished spaces and an expanded range Distribuzione Moderna",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers IT & PL: Conad, Coop, Esselunga, Biedronka (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSEZJcjUtZWV3Nmk1WGtEc2VYeGU5bndTVDZnbjl0X2xGeTRNczVLVU1pWXRRTG5FLTV0Y1otU3dlaTVvbkNXZ1E3eklFcW5jN3pCbjVidm9kb0tjZVlEcHlVTVllc2hBVl8wcHlCYkhIeHV0SkxwNGkwM25LSEZ4OExsRzRBZUlFalFsRzNOTTRyRzdYeUgya3BKNGRENzFBSkh6LVVucnI0QndmZVp0QjljM3lRMVNpaE9XczdVX3ZhMVZxRWFnTEZtWVY1UFZpa1RzUUZtNzAxbU5TWWc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-c91e5570d9",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "The missing link in Europe’s water resilience strategy - Open Access Government",
+      "summary": "The missing link in Europe’s water resilience strategy Open Access Government",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGktM3dUMnpRSFk1NFYzMGtkUFNXSk1SZG9lVGQtMUsxTzRsODhtRF9ZR1ZKc1lpU1hpMmpEdmQtcmU0ZVA0SlAwckFLLWEyX0tFZWcycUZxWjVuRkVvNW5GUEhvb1NXNkVNZ1pWT2tpU29oMk0zRTRaeE1udXpXRkU4UF8wWFRncVpBeE1DWEQzN1FINmhUU19jWE91Unc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-0b1ea5816e",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "circularity",
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Grundfos: Water Scarcity, Recycling & Efficient Data Centres - Sustainability Magazine",
+      "summary": "Grundfos: Water Scarcity, Recycling & Efficient Data Centres Sustainability Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZDFvRG11R3loUjZxTDdOMWNnSktLQllwZHNTZDR3UHJiaUFPM0I5OE1QMG4zeElPTS12MWVrdXgxd1pNN1BrMkdqcGc5X19BUzlaWmh5R2Y5TGxOQXBzcHJlSkxUeWdpYUFBWEFiWm5ZYmJ2MjAyQi1yOEM2eHhIQ2VyOVZTSHJwdl9HMDIwR0JUQ3VCNHc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-640e7b176a",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "The UN Water Conference must put water at the heart of every policy - Eunews",
+      "summary": "The UN Water Conference must put water at the heart of every policy Eunews",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSFI2YnZKNFZSRk5wZnJvZU1Ea2JyaDZCVWhrQjBYQ1VDc1gyalVxXy1WTFZxc0xINDl2THR3aFBWbnBiTzFXSmdwQ01iTkxlSk9nNmZ5OWliYVVaUzZlbWVwTEMzWjZ3QktJckk5MWcwUnA2QVlsSHp2a21tR2RUYVYwMlFDMnNKVjhHZDFUSEQtYUNjQTJ2Y09YODY4RVNzUXZId2pOdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-9f09d4a4aa",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Micro-Pressure-Suction-Irrigation System (MPSIS) Market To 2035: Water Scarcity and Precision Agriculture Fuel Expansion - News and Statistics - IndexBox",
+      "summary": "Micro-Pressure-Suction-Irrigation System (MPSIS) Market To 2035: Water Scarcity and Precision Agriculture Fuel Expansion - News and Statistics IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSzZtcWk2aVpFdWdqd00wa1JVemJKc0p4OEVyWnYxcjVCWlBseTJ6OEJIM1VpdWVkSFF6VE9oa2V4LVA1YUJNOGdHdzcyWEpsWHFiZDJoZnhVMHUtMUZkaFZWOC1oMVdFSDZkUlhaaVJkOEJ5ZWV2SFZMaS14QjVSOHd2bTVzMGJqcUFwTV9EcGJsVEZsTmlmR29jZWhFU3FxU3JURTdkR01NekcwaG9KRWF4T3Z0WS1rY3FSR3luaTFjRWJ6Y1FyYU9yS2w5S25PRUI0S0p0TFhfdWE0VE83T0I3Q3ZJekxqbHdmcE12akRBRS15LTM4Zm5law?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-ab38608b17",
+      "date": "2026-11-30",
+      "type": "regulation",
+      "areas": [
+        "circularity",
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Poland's Water Use Falls but Municipal Waste Rises in 2025 - CEO Magazyn",
+      "summary": "Poland's Water Use Falls but Municipal Waste Rises in 2025 CEO Magazyn",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWhjUHJPc1JBVU9IbFFZMnUyRGdPeGxHLWRWcC1PS2N3d2ZtODlrb2NIUHZUVTlkVVRhZWgxWWVobGU5b1JUX3N0aDdyajhZanF5ZEJ6UGJSMElsN2x4UHNMWHN0VEVQZ1FrZHNyMGpCUlFkUWxTbDZBblU4cEdOZ1duVDJfVEtuaUVrWnVn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-7a16001d58",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Egypt Backs AI Farming to Strengthen African Food Security - Wisevoter",
+      "summary": "Egypt Backs AI Farming to Strengthen African Food Security Wisevoter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWpRb3VKdjJhRkFucnduV25LREtmM0l0TEdpeEN0QVcyZVBhVkRLSTlPenNROGJfdE9sZVQ2X0tNVG5VVnBqbGlPQ2hCVTR2cjIwZzVSVXNOSllSOVhjWVVfUnN2QzBrWmFhTWY2blYyMnYzYlNYbTc0UzlIRDVUcGhJODNFVjNHcVljbDdNMGJ2ZWpWQWFoMQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-4216bd8868",
+      "date": "2026-11-29",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Nach Niedrigwasser: Verkehrs- und Umweltminister wollen Rhein für Güterverkehr stärken - Berliner Zeitung",
+      "summary": "Nach Niedrigwasser: Verkehrs- und Umweltminister wollen Rhein für Güterverkehr stärken Berliner Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTFdhMWFkWTJ2cTBqQ3NOUlZtQ05PdERMRjV2QkM4YnhzZFlLTklWX19hbXV6c1c2ODMyUk1wbUgwZWU5amdVWml1OE0tampkc1otODZwdWhvUFRocVVKNXZZSm9HUkZaT0NKdVpOY1JpM0Ixdy1xSlRnS2JBVFF1S1htdUJSaWpRTEtLX2VURndpbld0bm0wMjE2QU94T09PeGtGeklUZG5BckdaRGJRV3JtS0lhci1FYTBWSTdQcUJSdXJGUmNMTXh1NDhVeTM2NUE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-1d13efd0d8",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EQS-Media: Emerald Horizon AG: Dürre-Perioden und KI-Zeitalter: Norbert Hofer fordert Modernisierung des österreichischen Atomsperrgesetzes - FinanzNachrichten.de",
+      "summary": "EQS-Media: Emerald Horizon AG: Dürre-Perioden und KI-Zeitalter: Norbert Hofer fordert Modernisierung des österreichischen Atomsperrgesetzes FinanzNachrichten.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVGJtNEFYZl9uSS1qdHNFRVU2Mi1NaFpJSV9HRzdrSFJKcEFKbW5sU0pBM3F6OTV6cnBnMmZkUzBRUWkzWXpuV1hkNVB5ZnlsWFc0dGhxS0NPam5OQzFmWVlSdlNyNi1neTAwTTI1ZDdTbXBWT3hNMGRSckVSb0hGUUxvQU5DUFVqdmRZYnphR1E1M2hGSDRkUDEyLTFHak44WjJ3d2twRkVNU2NmVXphbVFRX05LcUVIeDJOWW9GVUhlc01nOVFHTndBSjh5WXhhWUtvNGlGeVBEbkhpLUpybnkyUFZIOXotNGVQUHpUdmpackktaC15a1pnYXlDQ0VmY25MYVBJc3F6alV1T1dYLUhEeFdCTDhQVl9xRVNkckxfOTNCR2ZZNE9kM3RaQmg1Smc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "feed-00b31f3e42",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Ungarns BIP im 3. Quartal 2026 um 1,5 Prozent gegenüber Vorjahr gestiegen: detaillierte Branchenanalyse - Nachrichten und Statistiken - IndexBox",
+      "summary": "Ungarns BIP im 3. Quartal 2026 um 1,5 Prozent gegenüber Vorjahr gestiegen: detaillierte Branchenanalyse - Nachrichten und Statistiken IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXhhZzBlSzJ2RVJTdm9uR05UMmduWk1SRXI1TEU1SndTdFBZVGlmSXVSVGJNVmRtVkpZeVZRTVZDQU1mbDVBSG1WNDQzVmpHUlhLTVBLbkFUR3gyWG1jSTFjRkdWb0NPZkF3VDV2RHBITVdpZFRMdm1nRjN1VjEwSHl3Y05WY3lpZ0M0ZldQd3NYZDJjT3JjcU13UnBMUGRYY3JYbzZTQjUxaFJz?oc=5",
+      "origin": "feed",
+      "added": "2026-12-01"
     }
   ]
 }
