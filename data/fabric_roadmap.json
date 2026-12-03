@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:20:34",
+ "updated": "2026-12-03T05:36:21",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -15,26 +15,6 @@
    "quarter": "Q4 2026",
    "desc": "**Fabric Chargeback app - Tags Support **Chargeback app tagging will enable organizations to attribute and analyze capacity consumption across customer-defined business dimensions such as project, function, workspace, cost center, or depart",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Providing-more-insights-amp-tools-Capacity-health-timepoint/ba-p/5176753"
-  },
-  {
-   "id": "6754378c-e14a-f111-bec7-6045bd0a8ec1",
-   "name": "Find Fabric items and tables from Copilot CLI with OneLake Catalog",
-   "product": "Administration, Governance and Security",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "As part of Skills for Fabric, AI coding assistants like GitHub Copilot can discover Fabric items and tables. Developers can find existing, governed data before writing code, enabling a &quot;find before you build&quot; workflow that bridges",
-   "url": "https://blog.fabric.microsoft.com/en-US/blog/discover-fabric-items-across-workspaces-with-the-onelake-catalog-search-api-mcp-and-cli-tools-preview"
-  },
-  {
-   "id": "9bfc47ce-094d-f111-bec7-6045bd0a8ec1",
-   "name": "OneLake catalog Search API expansion to OneLake and Semantic model tables",
-   "product": "Administration, Governance and Security",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "The OneLake Catalog Search API (POST /v1/catalog/search) -- previously limited to Fabric items -- now also returns OneLake tables (e.g. Lakehouse, Mirrored) and Semantic Model tables as first-class search results. Items and tables are ranke",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Discover-items-across-workspaces-with-the-OneLake-Catalog-Search/ba-p/5176768"
   },
   {
    "id": "bd066fe5-adac-f111-aaab-7ced8d70ff57",
@@ -85,6 +65,16 @@
    "quarter": "Q4 2026",
    "desc": "Query Templates are parameterized example queries for SQL databases and Semantic Models that teach Data Agents how to answer common business questions. By providing trusted query patterns with reusable parameters, Query Templates help agent",
    "url": "https://www.fabric-gps.com/release/04b9f8e4-acac-f111-aaab-7ced8d70ff57"
+  },
+  {
+   "id": "f4f6862a-e001-f111-8406-6045bd00f798",
+   "name": "CI/CD: notebook resources in git and deployment pipeline and support for API",
+   "product": "Data Engineering",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q4 2026",
+   "desc": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-notebooks-resources-folder-support-in-git/5172099"
   },
   {
    "id": "f0f360ab-3350-f111-bec7-6045bd00fc61",
@@ -217,16 +207,6 @@
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Configurable-Data-Retention-in-Microsoft-Fabric-Warehouse/ba-p/5181211"
   },
   {
-   "id": "5cd4b9a0-1322-f011-998a-0022480939f0",
-   "name": "Data Clustering",
-   "product": "Data Warehouse",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "Data Clustering enables faster read performance by allowing users to specify columns for co-locating data on ingestion and perform file skipping on read.",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/announcing-data-clustering-in-fabric-data-warehouse-preview/5172452"
-  },
-  {
    "id": "5f6edaa0-1140-f111-88b5-000d3a376137",
    "name": "Data Grid Improvements in Data Warehouse & SQL Endpoint - Milestone 2",
    "product": "Data Warehouse",
@@ -347,16 +327,6 @@
    "url": "https://www.fabric-gps.com/release/e326538e-d31f-f111-8341-6045bd0a8ec1"
   },
   {
-   "id": "df66c8a5-d46f-f111-ab0d-000d3a376137",
-   "name": "Card Visual - Trend Chart",
-   "product": "Power BI",
-   "tool": "powerbi",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "Display a built-in trend chart (line or column) inside Card visuals to show how values change over time. No SVGs or extra visuals needed.",
-   "url": "https://www.fabric-gps.com/release/df66c8a5-d46f-f111-ab0d-000d3a376137"
-  },
-  {
    "id": "4ffd1a22-b7bb-f111-aaad-000d3a373559",
    "name": "Filter action button to show filter options on the visual",
    "product": "Power BI",
@@ -407,26 +377,6 @@
    "url": "https://www.fabric-gps.com/release/58e4e1b5-83c5-f011-bbd3-00224808fcf0"
   },
   {
-   "id": "c6846700-9e3e-f111-88b5-6045bd0066ad",
-   "name": "Azure blob storage events enablement with Tenant Private Links",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "Azure blob storage events enablement with Tenant Private Links",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Enable-Azure-Blob-Storage-Events-Without-Compromising-Your/ba-p/5408564"
-  },
-  {
-   "id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
-   "name": "Business events selector when publishing events from Notebook",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code--bridging schema discovery with code-f",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publishing-Business-Events-from-Fabric-workloads/ba-p/5359124"
-  },
-  {
    "id": "409987af-d649-f111-bec7-6045bd00f506",
    "name": "Lakehouse Delta table change feed connector for Eventstream",
    "product": "Real-Time Intelligence",
@@ -445,16 +395,6 @@
    "quarter": "Q4 2026",
    "desc": "Lakehouse Streaming Tables bring real-time data processing and analytics to the Fabric Real Time hub, making it easier for data engineers and data scientists to discover, explore, and act on streaming data - all in one central location. Wit",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/unlock-real-time-intelligence-with-the-eventhouse-endpoint-for-lakehouse/5172526"
-  },
-  {
-   "id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-   "name": "Notebook as a Business Events Publisher from Real-Time Hub",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "**Notebook as a Business Events Publisher from Real-Time Hub****Overview**Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub--combining data exploration, custom logic, and ",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Eventstream-can-now-publish-Business-Events-Preview/ba-p/5180050"
   },
   {
    "id": "61963fc1-c6f0-f011-8407-000d3a3ac4a5",
@@ -757,6 +697,16 @@
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Connection-string-changes-in-Fabric-Warehouse-What-to-expect-for/ba-p/5185022"
   },
   {
+   "id": "5cd4b9a0-1322-f011-998a-0022480939f0",
+   "name": "Data Clustering",
+   "product": "Data Warehouse",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "Data Clustering enables faster read performance by allowing users to specify columns for co-locating data on ingestion and perform file skipping on read.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/announcing-data-clustering-in-fabric-data-warehouse-preview/5172452"
+  },
+  {
    "id": "b7e155c6-94bf-f011-bbd3-000d3a5b0efa",
    "name": "File-Level write-write conflict detection (Generally Available)",
    "product": "Data Warehouse",
@@ -957,6 +907,16 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
   },
   {
+   "id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
+   "name": "Business events selector when publishing events from Notebook",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code--bridging schema discovery with code-f",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publishing-Business-Events-from-Fabric-workloads/ba-p/5359124"
+  },
+  {
    "id": "c300a8cf-863f-f111-88b5-6045bd00f798",
    "name": "Continuous ingestion from Azure Blob Storage files",
    "product": "Real-Time Intelligence",
@@ -1047,6 +1007,16 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing-enhanced-capabilities-in-eventstream-derived-streams-edit-modes-and-/5173180"
   },
   {
+   "id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
+   "name": "Notebook as a Business Events Publisher from Real-Time Hub",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "**Notebook as a Business Events Publisher from Real-Time Hub****Overview**Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub--combining data exploration, custom logic, and ",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Eventstream-can-now-publish-Business-Events-Preview/ba-p/5180050"
+  },
+  {
    "id": "f661c4f7-8d3f-f111-88b5-6045bd00f798",
    "name": "Salesforce change data capture source connector",
    "product": "Real-Time Intelligence",
@@ -1065,16 +1035,6 @@
    "quarter": "Q1 2027",
    "desc": "Eventstream now provides a Salesforce platform events source connector, bringing real-time business events from Salesforce into Microsoft Fabric. This complements change data capture by streaming custom and standard platform events.With thi",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
-  },
-  {
-   "id": "5087315d-e93e-f111-88b5-6045bd00f798",
-   "name": "Unified GetEvents for Fabric RTI",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q1 2027",
-   "desc": "Building a unified GetEvents experience across Fabric Real-Time Intelligence (RTI), ensuring consistency across Eventstream, Real-Time Hub, KQL/Eventhouse, Activator, Notebook, and Lakehouse. No more jumping between different wizards or pie",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/announcing-rti-end-to-end-sample/5172921"
   },
   {
    "id": "403b7b13-0ca4-f011-bbd3-000d3a5b0efa",

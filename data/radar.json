@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-12-01T23:59:18",
+    "lastFeedRun": "2026-12-03T05:13:07",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -25343,6 +25343,1588 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXhhZzBlSzJ2RVJTdm9uR05UMmduWk1SRXI1TEU1SndTdFBZVGlmSXVSVGJNVmRtVkpZeVZRTVZDQU1mbDVBSG1WNDQzVmpHUlhLTVBLbkFUR3gyWG1jSTFjRkdWb0NPZkF3VDV2RHBITVdpZFRMdm1nRjN1VjEwSHl3Y05WY3lpZ0M0ZldQd3NYZDJjT3JjcU13UnBMUGRYY3JYbzZTQjUxaFJz?oc=5",
       "origin": "feed",
       "added": "2026-12-01"
+    },
+    {
+      "id": "feed-685df98b50",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Semantic Model"
+      ],
+      "title": "Handling blank dates in DAX",
+      "summary": "Learn how to manage blank dates with the new calendar-based time intelligence. Blank dates in a semantic model force the creation of a blank row in the Date table. With new calendar time intelligence, you can better control this dummy…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "SQLBI",
+      "url": "https://www.sqlbi.com/tv/handling-blank-dates-in-dax/",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-9b5e28ce66",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Semantic Model"
+      ],
+      "title": "Handling blank dates in DAX",
+      "summary": "Blank dates in a semantic model force the creation of a blank row in the Date table. With new calendar time intelligence, you can better control this dummy date. We already talked several times about the blank row in DAX:…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "SQLBI",
+      "url": "https://www.sqlbi.com/articles/handling-blank-dates-in-dax/",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-4715764458",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Run Claude on premises via AWS AI Factories",
+      "summary": "Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-a2b2889f3a",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "New ways to build with Claude on AWS",
+      "summary": "Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories give customers more choice in how they build agents and where they deploy Claude.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-dad086d7c4",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview",
+      "summary": "Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-a7ba952ed8",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt"
+      ],
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-472e764eb8",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt",
+        "Now Available"
+      ],
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-f9f78bf750",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Agents",
+        "GPT"
+      ],
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-f8f756b2a0",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate - blog.google",
+      "summary": "Introducing Gemini 4 Live and Gemini 4 Live Translate blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-c7c4d301f5",
+      "date": "2026-12-02",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "See what 14 builders are making with Gemini 4 models - blog.google",
+      "summary": "See what 14 builders are making with Gemini 4 models blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWZKV0J3eGY0QmgzYVROVWoxT2tlNGZuZ1BqU29ONlpIcVRwUmFjeWlHc0I5cDBuNmJjaU9zclhBWWl6RzhLSEE1c2ZoWnc1emtHbUk1SGNTdGt6TWFyQUxNMDRpdUdJQW1KOEpISVpjTi1fNEg3c1Mtc2JWaVh5cWsxZE1IelBxOV9SWXhEOGlHelpSbHNIdXBZU1VRT1c4?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-c5afaa26ba",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [
+        "CSRD",
+        "Efrag"
+      ],
+      "title": "EFRAG Reconsiders Lighter CSRD Sustainability Reporting Rules for Non-EU Companies",
+      "summary": "The European Financial Reporting Advisory Group (EFRAG) is considering significant changes to its proposed sustainability […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-3ea0581f53",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Water"
+      ],
+      "title": "Captura Raises $20 Million to Remove CO2 from Ocean Water",
+      "summary": "Electrochemical technology and carbon removal company Captura announced that it has raised $20 million in […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/captura-raises-20-million-to-remove-co2-from-ocean-water/?utm_source=rss&utm_medium=rss&utm_campaign=captura-raises-20-million-to-remove-co2-from-ocean-water",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-74b62ee960",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EFRAG SRB Online Meeting 11 December 2026 - EFRAG",
+      "summary": "EFRAG SRB Online Meeting 11 December 2026 EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYnVqZHJ3S1pxSDVvc19QVlRqbXV5QTZ5eHRKLTNUNG9jSjZBc2VpZEd0eEF5MjctMS1ZNW56MFhlN3dSdXIxdk9FZjBTREtfdlBCbmJ5RVZrWmNPWlBFVm93bDBaR0RIc1J0TjdpMS1CUGVsbVc2WUFWaE5zbmtudTRiOENxTV91aTJsWTJ0ZXhGQmhMdWtnNXA0YThtWGg1SFk5Vg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-161de9075d",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EFRAG Secretariat Workshop - 3 December 2026 - EFRAG",
+      "summary": "EFRAG Secretariat Workshop - 3 December 2026 EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUk1Lc2U5SFFwb1NJX19WMlFmMEtZWTdwOHN1d0t0WmF4S21JclJkNVRkMGtYLUNQZTVYLUJGTUZLMU9pSWlDenlkQWw1dEtRTUU5LVUxZ0NZUWZpUnhsMXBXQy16ZmstN0ZKOHQzSThWWWFrWUZiZ3hjU1VENnRiTE9CaWg0WExqZjhVNDNmSHM4Yzk2a0c5NF9sbmRmY08tR1djTnJR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-699dce0b44",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Industriestrompreis: Warum Batteriespeicher nicht vom Zuschuss abhängen müssen - openPR.de",
+      "summary": "Industriestrompreis: Warum Batteriespeicher nicht vom Zuschuss abhängen müssen openPR.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmFnTkJlajlqRVFuWGxoNU5CdnN5TklDT3dFREQzM0hoWFhDTjQ0Q1BmWU1TeWxlVUYydVplNWVDR2ZQM2t3UEtIa3NIRjZQRWphQ3FoOTg0Y0F0bVkycjRlY2txWnVqcDBIRU5xQ3YtRkdudkNubWNCSWJBaGhPdzhJVjFrR0VEdG85VkhYUVdVaWZ4RXRVdmtZS0xKUVlCd0JpZVc3OEk2dDFOVWlsVk54WmZFQ2stYTNr?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-fac0dc79d1",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Energieeffizienzgesetz: Schwelle steigt auf 23,6 GWh, 7.868 Firmen entlastet - AktienCheck.de",
+      "summary": "Energieeffizienzgesetz: Schwelle steigt auf 23,6 GWh, 7.868 Firmen entlastet AktienCheck.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUVVUnpkNFlRbzlWSmNqU2ZxRjIxZWJxWWR2bXBXRHlWaG5Wa0c4Y3ZYSGc3VThUYURGZGE0ekxPVDU1TEZQRHduejJCU0FJOGp1dlJVVHQwRHdKaFZ2TERRLXFCaldkWktpOTNYbzNHWnJDQTl0dF9FQkNnMFJEd0dUM3VEZ1FyamhWNmFPRWxoVDBFZFp2MnBHbmZlNGEtQndseFpB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-267fdab1d9",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "New York, Connecticut Direct Millions in State Aid to Dairy Farms - DTN Progressive Farmer",
+      "summary": "New York, Connecticut Direct Millions in State Aid to Dairy Farms DTN Progressive Farmer",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXVlNGgyY2NBTXdoODRYVHVhODhaaHpoTW55MlpKNHppRUZUZXdfa0xzQzRJMTZZUndhZFh6VFlKSUlHcU5TZnFDZi1Ib2NoTEg0eWhkVTZ2M29WRDFQd2JxY2FVVERObEZ4VnlMLTVuQkFET1czbVhuTXJrdzgxSlpXNXh5dVNOZDhUZkE0VjV1SnBqQm9jOWV0YVk2d28zYTJN?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-ff6066d0ad",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EU Approves 5.5 Billion Euro Finnish Hydrogen Tax Credit - Fuel Cells Works",
+      "summary": "EU Approves 5.5 Billion Euro Finnish Hydrogen Tax Credit Fuel Cells Works",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSnRTdUNEZEduMEU4QThoV0ZVN0xNcUZmd2laa0NEdDl6czZieG5LR0VvT0Z0VXdISnIxekNjaS11UzhYVmwzTGs3RkJRTXVYRzR5MmFOWlk3ZWowdzRzM0NQZWxzc1N0eHdLYkpjTC1zbGhXY29KaEJoaVJMRU5rYy1LeE5sMW4wZTkwYWk4NVpGS3J6MWxqRTN1MFlVdy04S3pRZVRRRU5wVWJQZ1JTTjJ5bEQ4UmJQY2dFSFFJYWRva09IQkNGblVOUFlhN1R2NDM4TzRodFpHM3A2Z2c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-579d9778cd",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "European regulators approve Air Baltic’s latest bailout under state aid rules - FlightGlobal",
+      "summary": "European regulators approve Air Baltic’s latest bailout under state aid rules FlightGlobal",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFptT2xBQmloQ0Ezai1oVVlkWXBmU0FSV05ndHQ1TjlIY3o2UFlTa255ejIwbzlSYmxqRFhnMjYzeDNEd2ROb1VIREJvRHRRMlE2dTc1VG43TG1aMmJEc01mSHFNMGhYcWZYel91OGRSejN1Q2Z6V2hHUHpjbDhQVVNPdlhFZzFGeEg2TVdUMTRTS21mLWpzSzM1NmJpOEZ5ZklUbU52WWtURHpXUzY0RVZobnN4YWVtd284eGl2TmM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-d9137e51d9",
+      "date": "2026-11-30",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "LNG: EU approves €330 million in Italian state aid for regasification terminals in Piombino and Ravenna - Eunews",
+      "summary": "LNG: EU approves €330 million in Italian state aid for regasification terminals in Piombino and Ravenna Eunews",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzRVMWVSSUVTVElfVkY5WWY0UDBYRlhUOVBfUUpVcm9TYk5JNkxJOWMzV2tjVmE0NWNJNHBTVUtTQW8ySlRYZEpXTF8xNEt4bl9Eb1lZRG5WUGhXNnlGWjhPdFkwa09ybjRvUFRWMjJkQmIwR18yN1JaUnBOY1dqNHFXcy00TmIyODFpNUh0ZDE1QXdfLVNrLW1OVU9LQWtYTXNDWlJBQWFlMl96djZ3cU9saFBTXzhhVklRZm9IQ2dhcDY5MTdkWFM3X3pmSmhVckR2RjB3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-5160652465",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "products"
+      ],
+      "tags": [],
+      "title": "NZ Importer bbi Secures PEFC Certificate Ahead of Legal Harvest Rules - Wood Central",
+      "summary": "NZ Importer bbi Secures PEFC Certificate Ahead of Legal Harvest Rules Wood Central",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QdFdLUER3Uk5vaUxnX0tIRDJraXVibjJPQUNFUlBrS0JET0xDbF9Bc1QxejBmeVNPQVVyQ3N0TTJzaTEyOGJGYThLR3BjYnJkaTVBSnA2Q1FoaW9zMzU3SzFLUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-73b138e512",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "suppliers"
+      ],
+      "tags": [],
+      "title": "Sofidel Reports 100% Certified Virgin Fiber Supply, Advances EUDR Compliance - METissue",
+      "summary": "Sofidel Reports 100% Certified Virgin Fiber Supply, Advances EUDR Compliance METissue",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFFNb3RNVFdFOEZoQ3JnbFpLZl9wTkVmSFVod3dZVmpuZGNiSjlNWUJsbE9sZ3d5ZzNFOEtWSDVmVVRKdFdsdnRzWTlZS3B2Z2QwdV9pNGZYeURKUkkzMDVNWlhCMWd4V1dBOU1sQ09nT0lsUFBuODVXQkhTcWRPMXVOdnpfQWxCblladGE0VzJJVlZuZ0hRQzJseHJhckF2dVNHRFNCbw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-5bbf41dded",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "berraschender Testsieger: Dieses günstige Waschmittel überzeugt Stiftung Warentest - Freundin",
+      "summary": "berraschender Testsieger: Dieses günstige Waschmittel überzeugt Stiftung Warentest Freundin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOFRRRUE1R0RObXVNSnIxSFFhQWgtMVpLb1VfeWh1ZHBVdi1hajEzRXg0UVVHanRvdS10MFQ0TWU0clVqQzA4S1lZa1c5anlveVlmVmtJbmllT3dEazRMTi14WUhNTGdXOUpURlpZaW5haFJ6V2JyRnExWl83cFU2dnRYVFFqM0FaY1JWbFhjRDNzYWoyOEppTzJKcVJfamVvU1RycGtMNG9uVDhzMmY1eVFnOG1MSFU0ZVo3SVdYNm5CWENf?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-abaf583414",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lindt gegen Aldi: Gericht verbietet bestimmte Schokokugeln des Discounters - HNA",
+      "summary": "Lindt gegen Aldi: Gericht verbietet bestimmte Schokokugeln des Discounters HNA",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1V3MURmNFhmTUtLLU1FZ1BrUVFhcUdjS0otTnNWbHlrbFFNdGxmeFo0T1pnOTBBU0tsdktVQnVsaC1SdUI0Z0ZCOHA2c1QwR2JybWVQSHFZdkw5M2dLZVZmNHpLdlFoTTJuaklvR2c0bXZtMVRIVk00d2tNYkNTQWFkdUZQSlVpdm9sQ1hXSV9uaTRyOW1yN2RhNjUyUWUwMnJSTGM5QjRoSWNq?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-8f300c4700",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Die Wahrheit über Premium-Eigenmarken von Aldi/Lidl - www.tele.at",
+      "summary": "Die Wahrheit über Premium-Eigenmarken von Aldi/Lidl www.tele.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0VyX0ZkRElzczdwWkU5bllRTFRPZUJTcGVHanhSam16TWJfOFkzZ2pIQTdxWEZ5V0pCU1VGc0h1TnBMYmRVeHltZ3pYbjlEeGtocnJSc1FEN0YtWnN3LUNSYlJGZGZWUGkxUC1la3J3YnE2YV9rdXFSbFpLUU1HTnlaTm5MNWZxX0lRVVNQRUI5QTNJRC1jTlNPZGVuUllB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-4f091d3733",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "ProVeg-Preisstudie 2026: Kaufland ist Spitzenreiter bei Preisverhältnis und ... - Presseportal",
+      "summary": "ProVeg-Preisstudie 2026: Kaufland ist Spitzenreiter bei Preisverhältnis und ... Presseportal",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oTDlMZEFodnVPQWE3UUdYcVFFTEs4M2lNN0tMWGJGR1lBTUgxODVoakRtN29md1R1ZlBtU0NyUkJwMUtodWpVWWxUbmI4SDA1MEROM2YwMVA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-fa794328c4",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidl setzt verstärkt auf Getränkekartons ohne Aluminiumfolie - foodaktuell.ch",
+      "summary": "Lidl setzt verstärkt auf Getränkekartons ohne Aluminiumfolie foodaktuell.ch",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV3dfTVIwMlJVVmItVi1OLWxmVy15Y3ZsaDdGSFVBTkNLYWh4YmM3ZDUtX2twYXpqRE50alEwb19JbmEyeERIRXVCTmtSS2pVQ2RoaE1oY3JhSF9UUm9QZS14eWNRTkUxSjR3NkRYcFdCSm9EOTQ5ZFkyazIzT1F0OVMxRVBiNHZ0ajFqU2FlM3hyU3JUOXppMFB2RTlJUnRkZHc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-5fb20cff16",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi Eigenmarken: DIESE Hersteller stecken hinter den Discounter-Produkten! - DerWesten",
+      "summary": "Aldi Eigenmarken: DIESE Hersteller stecken hinter den Discounter-Produkten! DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMlNDdF8xamNkMDRJei04Z2ZrNDBEYjljWWp1ZVZRdHp4YWx2VjN3em5tV2RMSnRjU3VsZEtTUEtuN2ExV2c3TEw3a21UOGtUVjJkcmVLT0pweHdhTUthczFNRXBJNUJQYkhMZ3FwbTR1WXAtOEVScUMxTm5lZTBpUWpkNG5fZ01uYURuY0RXTk02Y3RkRzQ4bGRTOWpmcHlOOU5iVXczdEctZFlYb3QwenlVekk2QkNfUlVqa01wcGxWUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-2c1294bdf2",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi-Produkte unter einem Euro: Diese Eigenmarken lohnen sich richtig - DerWesten",
+      "summary": "Aldi-Produkte unter einem Euro: Diese Eigenmarken lohnen sich richtig DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeHBlZ0dqZjVabHNjcms4MFMzbEVwdWVQaVJuQ1VyUk02X2NqUEhPS0t0UmRPanVvcHM0eEhzZU5YUGFSUmpMbmJKb2tnQU5TaXhCV3FpVmNSS1JxMFV6dHJiRUxfS25XYWIwOV9oT2dKcG9BbGdUa0l6ZDN1OTgzTGNKWTVVS2hySV95QkhMVTRINkR2a1BHUnJ0OENhdktWRVRpc29wV3ZkTUE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-1f2d5d2576",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? - DerWesten",
+      "summary": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX3luRW52YW03VlpDbEJqcmkwd2hIV2NXZHF5MXpma25meWpaUW11c2xxWG5sVGY1VjIxTFh5Z2FMNlNWSDZzUmhnN1dFN2lKSkJuMzVHVTRTVV9QbTd4NWdleWhxSnZzMVR4cXNLNGtZWHVXMXJFZ1NLRlJHaVBtRFZZUjV1Q1Z4UTc1LWF5bTUtZGJaQVJqR2pMY21UNFViOG80MTllQ2k?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-d5454b62a7",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lebensmittel im Test: Wie Eigenmarken von Rewe, Edeka und Co. Markenprodukten den Rang ablaufen - swp.de",
+      "summary": "Lebensmittel im Test: Wie Eigenmarken von Rewe, Edeka und Co. Markenprodukten den Rang ablaufen swp.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVnNUWDVTTndZSVpMbkQ3bFpIZ1JLQTZlSkc0OXVuRHczQVNlRk42TWtuMGRtQlR6UGYxRWctNUVhX0Q4TGZKOVRuU2xyX3NCNnJnRjNxOHRvSzN5M1V5d0xsMW9pOE03TWtHeFpCbHJHSWIzMlJhVTllZk1iV1U4U0I3UjlxTFp4QUU3Q2xIRTdLZXc2elp5NDE2Q0NkSW5aU2dTOExLYkxZNnZhNkxFOFh0eFU5ZGdxR1hjTmFBVUt1dDVfOUhKcHI0WHJRaTY4VFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-09e58c86d5",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "products",
+        "customers"
+      ],
+      "tags": [],
+      "title": "PPWR: REWE Group fordert mehr Zeit und Klarheit - packaging journal",
+      "summary": "PPWR: REWE Group fordert mehr Zeit und Klarheit packaging journal",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVZG1kY1hrdElNeXRuSlZmMF9tcDR3bGFtejR3WUhrUnU2ckFIUU1oSEV3S2dDQkdsUGVrMUpuSjZ1UXRudW9CcTUzeDRpTUhZVXFXSUJoajg3Q1BZWTgwZUNpVldlU2lkTzdUSEJSajlnX0hpUk9mcXJBMA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-fe63aeece2",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "CHIP hat getestet: Discounter-Batterien schlagen teure Markenware deutlich - CHIP",
+      "summary": "CHIP hat getestet: Discounter-Batterien schlagen teure Markenware deutlich CHIP",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ2RGakJaY1k0Q3k4MmRMZTd5QXZGM0J6eklhTTYtMExsTE9VekIwZ21nR3JJOVZQbmNRRS1RTjBNRHltQ0RBdGJZUGhKVXlVUWtQZ2szcjA0MWluY012bXh3ckx5TTVISTF4NllLNDRxOVJIeU93X05uSWxrMWF4a3R5eEZ6MEhfMHdodmk1a3JhbmgzZklIVnRFdFBmQXFqT1lNZGd2N0M1TktsRmlUQVJ2emlMM2RQME12VVRVc1BHdGhUUTEyNXNCQy0wcVJReUJ3Nk1veHNuUkUtMDNmWmxFS0xXNWRtanNyeQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-ea5851f42c",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nutriscore : Leclerc va au bras de fer avec ses fournisseurs - Olivier Dauvers",
+      "summary": "Nutriscore : Leclerc va au bras de fer avec ses fournisseurs Olivier Dauvers",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczFOWnZENkk3VjBrRlV5V25ET0V5WG1LZkhwRnpJbE55czZLSVJLSU5IajhGeGFmbnpuS1hPMGNWbndfRlVxa2RJYmtDdWtjd2tXSnRleEVsWGw0U2tNN0NCR19tMWxtQ0h5Ynd5Y0V0SFRJN0lhZ1pfT2k3MnlpZFYxVWFUUm5SZkhjX1RIZTNsS1F5aEhaWTJnQ1dwR00xb2c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-9065b2ef3d",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Ecomiam, un acteur singulier qui prône la transparence dans l'univers opaque de la distribution - Les Echos",
+      "summary": "Ecomiam, un acteur singulier qui prône la transparence dans l'univers opaque de la distribution Les Echos",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOR1g5R1ZLNUdfWnFWOGpFOGI2b2tPdTZ6dHZ4c3NxNGtiSnhnNmtwM0VTUTlBWU9udlplaW9jV1NpVTlGYUMxdndFa3dab2dwVTlnMDFscWRvbjE2eld4bl9zMldLLTViSkRGVy1Tb09KcVBaaXY1UWd1SHBGam1MM1BnajFjd05ud0lqWmpmYWFmejRaNzg0TC1pVmRvQkR3V09sTTNyVUNhQUtHMU1hTGdhSmVRR05BZFVRMWZrc2dRMVhxWTFNbU9oYi03UTJ3S19jWGtSbXpBeUdRZUMzbUtndFBjd0FxcGJjTVhqMnVsMlcyYks1TFVR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-32263c83f4",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidl lance Optisana, une gamme de compléments alimentaires en marque propre - Points de Vente",
+      "summary": "Lidl lance Optisana, une gamme de compléments alimentaires en marque propre Points de Vente",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmZ1TlNfRkdMaWdPaU1HRGg2ZE5nUG5nR1pHNl9lSDJsS21MNHNZVWNJVWxyWTZxdGxKSlpDc25MOWtZcjBNVXpMT3NJZUdMNGdXaHZlTkpUM25PVGxEcXcyeW5UcTVTeXhLNVlVcjJzbEFtdHBKNWxEQmIyM1U4Q3p3dDM3bnJlMDFDREp6RUtDRDhjM2c0T1pWcGxIQnhqWWN0UFBNRUNKSWNxZlo2NUlfTjYyQ3dhX0M5UV82QVdOUXlNTHJjQXU3Y1JSdmFmWXFReFhRYldsLTlncWc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-a7b3782933",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Prix des courses : les industriels exigent +7 %, Carrefour vise 3 à 4 % au printemps - Stéphane Larue News",
+      "summary": "Prix des courses : les industriels exigent +7 %, Carrefour vise 3 à 4 % au printemps Stéphane Larue News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkRabnVTaXRXLVdiNGR4UGNXMThaMTkxTWxNWjJVTmtJdmp2ZDZkU3pSRUtadlpMRE10UEU5M3NlckFXZFRBeWloNEJJb0RxYlRjdTJjSXg2VWtYU1lSRDZaTEc2eWdWSUpwUDhrR0VkOWkyR2FacWs1TnByVXJFT0w2aTQtQjFoLXVhaFcydkc3clVUamh4LS1JdG9ydnNmWDIxRlBn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-56ed09a02e",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nutri-Score Leclerc : les grandes marques n’ont plus le choix - Santé Cool",
+      "summary": "Nutri-Score Leclerc : les grandes marques n’ont plus le choix Santé Cool",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZMmFqM0psQndvWE5mQWpOYUhZNFVCRU1jMk1yWFRiRkpZdk9VaGxFakNwa2xvREpWMGFHalhaaTQ4YjRRVlQzNElJdG4tbGpGX1VJamc4eFlTemk1VzB5dld0WjQ0RTJpUGwwd2d6ckp0UQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-ea87953889",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nutri-Score : E.Leclerc passe outre le refus des grandes marques sur son drive - Economie Matin",
+      "summary": "Nutri-Score : E.Leclerc passe outre le refus des grandes marques sur son drive Economie Matin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pMjY2X0prTWhNcmNrLVdFTGpRSG8yMkdkSlFBZTNZaEcwWmxXMFVoV3pkWFA2SnJJYzVZb05yU2ZEb0dNNG5paXlXVmEyTGdGTDY0eXFqUVRzbUFCRVpxNkU3VmU4U2d3V3hTV3lYQ0gzSENiUTEzdXZqbC12UQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-429134d734",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Ravioles au chèvre Intermarché : le rappel est actualisé, vérifiez ce lot - Economie Matin",
+      "summary": "Ravioles au chèvre Intermarché : le rappel est actualisé, vérifiez ce lot Economie Matin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQlV1R2JiQkcwV3hYeUotRkpneEVMYmFQbkptOGIxSGpKV0diclgxWnprakxmR2tGc1NtdDdzdEd3UDlWQWNFaHY0N29iZTVoWm1Oal91ZnJ6LVJoaTg5WUo2aE9STWlhMHUzT2otbXNfQXJJN1FEVWxvNlM5QU1PdFBn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-760ada4b02",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op launches sustainability payments for cheese farmers and trials electric delivery trucks - edie",
+      "summary": "Co-op launches sustainability payments for cheese farmers and trials electric delivery trucks edie",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUk1rdTlqUzRHWDY2MVo1enp6OGE2eFozZUlNTkdQOGZXSU1lcVdDMzdYU2lsajFKNVhTRkpJYy1zaUlnMlBUVG45ckhsYUxWWjVhMlBwWFJsVlBaNno4WHB0U3gydzM5eEZSTTFKT1ZaWFlKR3h1YWtEOS1BUFh1MUlIVlMzdkk2eDQwdDZrS2pQYUVROXJsMlRwcFNEZ3IzazZ1eFllTmJoeXdPM0gyUExjaGN5Z9IBwgFBVV95cUxOVUVZWk1Sc3dWTGUzZFN0RzFlYlZERmVCSUM5NWVRMDI0a2doeFFZOG1aYVI5SlNMNkdRQW1LTWJpZGdobnlOR1ZiZF9CRC1vN2pRV3k3LVdVS0E1M2dzaXI0VTlVX1Q2Yjh3WkptUk15MWlPek9nQ180cmRiaFFKdWFvUEZEOXVsaHpYSDEwdUlacFZ3N0hZTzhBb2hiU0lob2dKN2JBM3ZFQ21SR05xaUpRS1VTMjBHdElvQXpZLXVwZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-e6ce58c387",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op Group offers sustainability rewards to First Milk and Ornua - Co-operative News",
+      "summary": "Co-op Group offers sustainability rewards to First Milk and Ornua Co-operative News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk5FeG0yck85bmJpdTAtejk3Z1Z6cGVMZ2xLY3FzWjB3YzJydjl3QkZWQjdkNTRVVVVNazc4cGl1T01tR2xtNG1fcDZOMnNvRm96eUl6Zks2Wk1pbjFRQjBDWktSLW5JNnc1SFViUFItWnRWVlpxaGdVQWx1WUhKajd1a2ZQa3A0c0JlS1k5THA3X3g5eVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-7245761a48",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Food activists use climate legal ruling to oppose Tesco store - The Times",
+      "summary": "Food activists use climate legal ruling to oppose Tesco store The Times",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2Jwd1hnMUxuaW1JajczTzNoTzU3bDc1clNMOFlmZG9NQmNmb0E2QUhxTjJvNGJ4ZWJVcUpBaV81ZGJBRHdBbUEycXk0cEtxRjlGYjNDcC1qVVlsLWROWTdhU2g4M3JKOVhNeEkwUURCU1d3d3ZaMmNBVlVmcWpnTnUwcF9zdVUxUXY0amQ3clhVYWoyOEdtUVJSeHBkT3hhWnJfT1FuTDhnVkVRbkJKSFFoemtWTXNZaW9rMmhTS3NfNGpCM3lWSzZTOA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-b9e9994429",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Tesco dragged into new store battleground on climate change - The Grocer",
+      "summary": "Tesco dragged into new store battleground on climate change The Grocer",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnFaTldOQ2gyNEdzQUJRSHVjeHNQSFdDSHFhR054b0ctTFk2SllwTTkwU0xFMm1KblFYSG5VYjhYMXJIQWkyS0IxaXl4bTAyVllLQmN2OEQzMkZRd2sySFRRZmQ1Y0l1MUpFcHBjNWNHdHBybU5zRGZfdVdrX05MLUZjVkt2b1J4ZkxjRGU3RnNtQUNmQXdfTHdXY21XT2dIb1o2SHNFTkFWTHc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-88b21c94c9",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution - Co-operative Group",
+      "summary": "Co-op takes delivery of bespoke new zero emission truck from DAF to trial electric multi-drop convenience distribution Co-operative Group",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQLUZyeDExUmZvemxQSnc0bWw5dU5IdTRlYlh6a3NVX2wzd2ROcW8tbjEwZF84aVV1WG9ydjlfOXJSODF0b0tlWUE0RDhwcEJESkZTczdKbmcyY2ZlVk8xZEhYeWYtMTBjaEI1bW9KUERFblFKV3ZJZDZBX0xwdmpFdXJKamo2MlE4dVZGbzZXTW82emNuSWVidEVJd2dqaTMtN1d4NjFuTnJaendXMnREWDJUY29FZnFUUlpnZ0tud0VYNjhpNWFWWklzUWUwVGljS2RibGlldHhoR2lOQzY3VW55N0V4YU1MZWFGZGhJYmhkT2laZkZub0JZQUI?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-104a365da3",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Tesco Own-Brand Products Lead Two Categories In UK Brand Trust Study - ESM Magazine",
+      "summary": "Tesco Own-Brand Products Lead Two Categories In UK Brand Trust Study ESM Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT05WZm4wamY3UGN5dmNvZ3EtdVVhejdFVEFJUkxtWjN4UnBCX0ZodWlJWW04d1dEY0NEc1RReXVYeGdoek5UcVM4RUh3T2ZZSm53Q0cxSzhicDlFVHJnU0FPUUtQRmNfZm5ZRUp1eDRqcGxwY3FjOWVSUFFJU2NKNUNsOWJ1cHNyR0JtVWpWX3pxQ0JUV3hCRGJIX1lwRTNlSjB1ZFlzNERvMllPczNN?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-9e6b1e71c1",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op offers 1p/litre reward for greener milk - Farmers Weekly",
+      "summary": "Co-op offers 1p/litre reward for greener milk Farmers Weekly",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV09JdXhoYW0yb3RpYXRQT21YWnpWRmM0aVRyQ1JybVBpUmxyN0VCYkNLVlg3bXVUVVQyYW1XeFNrVGg2SUVYVzBVdXVUOWl5eU9uRF9SWXlPazc1cHNVdFlTZDN6RVhVSjl5anpJYktkMlpPVmZ2SXowTmdnZTA3dGVkY3htQ1FDaGdoaldIVUdIU2EyTWhNY3FCNGJBOUtoRkM4d0RPMWRCNHdpblVRM1htTkEtY2xHSmpPdA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-d710b0f1fe",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op launches sustainable cheese rewards scheme - Grocery Gazette",
+      "summary": "Co-op launches sustainable cheese rewards scheme Grocery Gazette",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVFzS3phSENxWk9ESk9mNUZsbnR2WW5TVzZJU2xXX2FOWXBlNjVPdUM5ZDRRVlVweDgzRHVNTUNReFZQbFdQMlpjcWlFc3AtYnJGNS1ybVlTTTI4b1NRWWY3OW9hX1IyUDk3TTdSdEI0N3p5RUo1akRFeEFudTkzTVAyYUNtSWNMa0xUV3MxTHQxOE4xVWl2NQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-5c1e1a4816",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op to reward dairy farmers for work to reduce emissions footprints - BusinessGreen",
+      "summary": "Co-op to reward dairy farmers for work to reduce emissions footprints BusinessGreen",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMzNNejcyVU84RkhhSjl2MElJM2hMWElQQXB2N1h6ZFZFRWdQLTladjUwRUxZRS01ZzhjYkRYS0NaaXFPN3lKYko3YkNRZEdXcVc1NkNuRkxvWGhvNDRPNlZuQ21PMmw1VkhJYVlKaG9MTjJuUHJ4Yzg5UGpWdVBISDVoay1SNjJlbFY2YjZfaUNXR1diLXJlTTJ3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-b81e1e0210",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Co-op launches pilot paying cheese farmers extra for cutting emissions - Retail Week",
+      "summary": "Co-op launches pilot paying cheese farmers extra for cutting emissions Retail Week",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFRBd2Y0YV9CeXB1RndnQXdFOVVsR3pDeTRWbklQRjRTUGpNWDJVeF9LbGVCeTZFNlp5Vi1lRVc5TzNmQUFueC04ZWNnWmJhSXVzbTAwYUUycW5obDdqWmhMWHUxVENYVmM2YmZ3enloODBJTHJla3lNWnhJcktpM09CcmVNU0RReFJ4c05hUW55YVB1b05icUtUVVhRVmZoUDRqUDhlb0hBRDgyek84WTJtYWZxTGpieHVJZnNfaUNSMzdkTVFieQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-7ee7809355",
+      "date": "2026-11-30",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Colruyt Maasmechelen reopens: Refurbished store with a focus on sustainability - press.colruytgroup.com",
+      "summary": "Colruyt Maasmechelen reopens: Refurbished store with a focus on sustainability press.colruytgroup.com",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers Benelux: Ahold Delhaize, Albert Heijn, Jumbo, Colruyt (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85MGRhQjNLcXpuM1dBczhYX0hlam00NGUtUHFWM0tPSHhiUTdsMXpLQXB2eWVNdnk5SlpYQ29mRjljQjBXbVI3dVl0Ymg2dmo2VnEzTV9LNEFyRjI0VnNUejlMa0VvbjF0NUJN?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-d82267f416",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Conad Adriatico opens a new Conad in Sulmona (Aq) and reopens the store in Putignano (Ba) - Distribuzione Moderna",
+      "summary": "Conad Adriatico opens a new Conad in Sulmona (Aq) and reopens the store in Putignano (Ba) Distribuzione Moderna",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers IT & PL: Conad, Coop, Esselunga, Biedronka (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZlNEWU9la2NYRy1vNjItUFJZQVBmcklIMnpicTQ2NWpBXzIwS2tpcFZHTXRvQkVnX3hicF9WLWMtTzhfMzNxTlM1ZE9EWlYtVjFZLTlQTm9lVl9kQ3FWbDBGdDN3UG5rb3d5cWZHNzlITXVDRU15OERXczlTRjgzdWk3a0hGX2l4MEw2Z280S2FMUjZpTWRrOC1hcUh6OVhLTXd5d3lqSW14d3A1LV9fb2Vqc01BZk9rWmxobTNEa3RmUFJnei1CelNLbw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-c8013fa367",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Ricoh named to CDP's double A List for the fourth consecutive year | Global - Ricoh",
+      "summary": "Ricoh named to CDP's double A List for the fourth consecutive year | Global Ricoh",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fRWhLLWlUMENYOTdxeTQzNmMwSUVKa09MZDV6UmI3LWRXR2lWQWk2TExyNnRVbXBnVDlTbGtZQWZUSEh3RHdNeml2b1BJemM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-72f5132d1b",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Scan Global Logistics earns highest CDP rating for climate action - Scan Global Logistics",
+      "summary": "Scan Global Logistics earns highest CDP rating for climate action Scan Global Logistics",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUEhISy0xYU95Wl9ob1p5MjhHTVRhT2NqUXVLR1YwZEpJQmY1aEstNFlwM2J6ak9ZV0FaTHpYak9CMmpZb2pGemlCdjM5bVk3OGkyUHlJWUFVYlhqamFwZ21yRzRNQUI0N3J3b0gtemF4NEVwTVgwODkxMnZZOWhUVldjcGNBVFlUUjRFT1FYR09IYTFtU2pucThn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-a1eeabd94b",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "people"
+      ],
+      "impacts": [
+        "suppliers",
+        "customers"
+      ],
+      "tags": [],
+      "title": "Elis receives an \"A\" rating at the CDP climate questionnaire for the third consecutive year - Supply Chain Digital",
+      "summary": "Elis receives an \"A\" rating at the CDP climate questionnaire for the third consecutive year Supply Chain Digital",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxNG1IbUtNcUoza19GNUFOR2dWX2ZsYlhNY3NpMnlTOHlvaElEUHR1MlVsNjc2VUdrdWNWSVA5VXpkSXJyODM3RzFjM05RQml1cHQtaWw1SlU4Y1h2Q3RhekxB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-43614bafab",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Samsung Biologics targets 40% water reuse by 2030 as CDP gives it top marks again - Korea Biomedical Review",
+      "summary": "Samsung Biologics targets 40% water reuse by 2030 as CDP gives it top marks again Korea Biomedical Review",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PWkpDbU5Bb1RQZ2VjUzdYMkVuX2VhQW5BUWQwamN2X05EbklZaVpZNUVBLVhXaUhUMWFlb3FPWXFMMVM3U2p6Ti05YUZ5WGZEYk9VSlBDY3Vqa1lUdWIzTng3WXRmY2FLU2ZrbUN30gFyQVVfeXFMTUhlemJtMThkdzluZXUxNEZwWDhZMTFLQ1JvWmRIS21TZjhJVUVKdTRrRFRfMU9SYkRnem9DR05JRkhDNGRBTFZhSlIydG1lVXUwM1Z4Z250bDZCUnNmX1pjcGtra3RPek1MYWtuMm5iQUdn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-ea29ff2de9",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Cabot Corporation Earns Leadership-Level CDP Scores for Climate Change and Water Security in 2026 Assessment - Quiver Quantitative",
+      "summary": "Cabot Corporation Earns Leadership-Level CDP Scores for Climate Change and Water Security in 2026 Assessment Quiver Quantitative",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZTVTYnFrdUhqVjBteTQyVGhHQl9QZEZ4cklrMl9qakpoTFdOOWlMeXFEaEZDOXpxXy1iMWtCQmVqZG8xMFR3Y29Mdmo1YVZ4RkVEZFFUbFo5NW9Eamc0RDdSMy15UkxPckdaNk9vVzVjUWJnLWJjdU0tcW5BbVBNQ055a200bFgtR0JMb25JQ2kyWlA4S3EyYktnaFAxMzROcUJGbjJhUkFnLW44RFE2azhLV05Hd05VbFhoZWZkQ3Z4Ui0wY0pseEhOdEdBSmhaeG9XOS1BN0o?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-d8541dbe6d",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Samsung Biologics Targets 40% Water Reuse by 2030; No Report Reviewed Defines Rate - Tech Times",
+      "summary": "Samsung Biologics Targets 40% Water Reuse by 2030; No Report Reviewed Defines Rate Tech Times",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOclYtcWdHaW5TLWRnc1hFWEhIZGlUaXpwNVkySFgyS0piWTJyVnBsWmg2R0JjNG8zNS01d3pWZFEwc0VIREVkQUJuN0tIRC1UdVl5S1MyLUZtUjZyanBEQkMtUUpNaHdBLUdtNTBJMzJvQXNaSWR5U0N3cThxVzJkalVLUml3elk4WTVfSlRNOGVwakFMVTR0dVVMYUJGRjcwU09SdGxhZTRTZ3FUc3FoZWZ3SUlrSmhWNUtFMGZoLUdqb2RTVEMxbktyR2w?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-7c1827a6f7",
+      "date": "2026-12-03",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Kumho Tire earns top 'Leadership A' rating in CDP climate change assessment - 헤럴드경제",
+      "summary": "Kumho Tire earns top 'Leadership A' rating in CDP climate change assessment 헤럴드경제",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54TjZnQ09ySU9CTHo5OWFiQS1Jek9zNU05MnVoMXlhbW96Sm5JdklCaDFBZkhmeTR2TXlkSlRtc0VUMnBfS3JoN2lhNnRIU2NhRm5kVkZiSQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-4fce46ec74",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Samsung Biologics Earns CDP Water A List Again - Businesskorea",
+      "summary": "Samsung Biologics Earns CDP Water A List Again Businesskorea",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MVm1hWXFKWUJBRlU4OGo2MzJ1TWl0SVo2cGZyQXJCbzBDY282N0F2VlF0Uks4cHJLN2s5NkNQcGtzTjVzQVVkaTZaRDNqNWQ4TVpEak41djFudzlnOHJaa0tOZHhNZy04OHpLSUVUdXcteTdt?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-b97d9f76d2",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Samsung Biologics earns top CDP water security rating for second straight year - 머니투데이",
+      "summary": "Samsung Biologics earns top CDP water security rating for second straight year 머니투데이",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hdVhwMl9YSEExOTNFek5YYmhnVWgzUUVJNzNDSXM4aklXYk9xSFBJVnR4SzNHOTVERG5ZNGhZTmNwdlZ2d05iVTZoSl9udVQ2dWNOdTdhS0tqRTRYRDBDTFF0TzAzR2JNVTZydFVR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-39a3d02b85",
+      "date": "2026-12-02",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Amorepacific Earns Top Climate and Water Ratings for Third Straight Year - 파이낸셜뉴스",
+      "summary": "Amorepacific Earns Top Climate and Water Ratings for Third Straight Year 파이낸셜뉴스",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVOW9kU2lnYWtweWswRWR6anFqaF85OEpxeXdfa2hKMWpOa3RSV0dfQzR6ZEs0Y1ZFM2tqbjlGaDBSSVBPYUpFLWs2cEJnR0Jab3FCMG5jUkU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-a81a63e969",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Veolia to Acquire 90% Stake in Chinese Membrane Manufacturer N-Tech - Environmental XPRT",
+      "summary": "Veolia to Acquire 90% Stake in Chinese Membrane Manufacturer N-Tech Environmental XPRT",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZy1iSHJoNmEtLVlHOFByLVFSTjgxeHd6VEVIbzhOOW9WdTNSWnlIUy0tcnd3S0RFRV9ETzRfb1BZMHp5SHZFdF9odW1EOEJNTUEyV19UU2E2RWRjRl9kbWhXV0xqWlItcHlROVdVY2RNcG9xdjRNOHFqMktYMkxLYlQ2RHhuTWVhOUtWZGpzVHptNnpUY2g1dl9QZ20yQW9TRE5Ca21nV0NaRldRek5jZFNOem5CU00?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-27a70634c0",
+      "date": "2026-12-01",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Gravity Belt Thickeners Market Forecast to 2035: Municipal Sludge and Industrial Water Reuse Drive Growth - News and Statistics - IndexBox",
+      "summary": "Gravity Belt Thickeners Market Forecast to 2035: Municipal Sludge and Industrial Water Reuse Drive Growth - News and Statistics IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdlNlQ2dTYl9VSTlrNlVyMjNqUS1RMEZnUlJnWjlDQXE1eldCM0pJVENYWDZJSlZHQ1I4UnB0TTh1UGtGZ2lLQ2U3cEFqeGVtN3o0Z2tuTEV0TDhqQXppcGhkRkx1QWc5bDRMdDJLcjJkRnYtQnRSMGxwdGtCRm93Zzk5UVBWa2FlcEh6WnJrNmZUa2pSNG9LZmU0REhwNFZZaGVqSjVJTy1xaW8zR1JQMlpUNEQyRXdWQWwxN3V4RUhyS3ltY0tibXBoem5wb3VsaGNRSmRldGhYN1ZvclZsNmxJZ1BGVG8?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-956ec7abd9",
+      "date": "2026-12-02",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Center Pivot Irrigation Systems Market Forecast to 2035, Driven by Water Scarcity and Precision Farming Adoption - IndexBox",
+      "summary": "Center Pivot Irrigation Systems Market Forecast to 2035, Driven by Water Scarcity and Precision Farming Adoption IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnhlMTRuZWJpel80bFc2Qzk5Q2FzdmJYVkFGcGNiZTdWcTJrWHJiNDFoWFEzdkdOUEN4OXBUbzlOZUhsNVE0ZVpMWlJpbWJJSHZPTzlkU0dLM2ZwVy12bXNfSi1xS1BzOWhZajdPR3Q0V3FPQTQ0Y2htamVseUZRazl5bXZYWXlndjBnZlN6eF84WU9SSEdvNlh4OXFmSno0WGFHUDJ4enZsSnFKaHhrSjFsUWdhTlVEOWhGTi1MeXB6T3pQVURKWG92MWN4RS1UR29uam5QQmc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-efd17a90b4",
+      "date": "2026-12-03",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "How Vedanta’s Project Sangam Is Strengthening Water Security Across Rural Kalahandi - Industry Odisha",
+      "summary": "How Vedanta’s Project Sangam Is Strengthening Water Security Across Rural Kalahandi Industry Odisha",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMzdYRmdRS05weFphZ05zMC1fdkd2bEp3MjJzT0RUYzQzaFB0cFc1RFR3Vm5RSkl5NXlOSG51UTQ5bXNackpWR2h3ZjdFOHUyNEk0ekN4alBkem9BRDBwaEVCTU1DdFNRRkswVTd0djVoSzFYSG90WllPQ2xfY1VDRkpuZXp4QUd2eVJ3My1LYmg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "feed-4fdf48fc35",
+      "date": "2026-12-01",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Deutschland in der Krise: Flaute bei Konsum und Export – Wirtschaft wächst nur minimal - Lausitzer Rundschau",
+      "summary": "Deutschland in der Krise: Flaute bei Konsum und Export – Wirtschaft wächst nur minimal Lausitzer Rundschau",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1lxTHVkQ0hSdTAwMWtscUtwVW1MaHBJelFKYXo1WjQzU0VsYWRta1JqOTVvQ2I0Snpnc0dUa0ZRbEF1R2pjdjZVWk5pNDZTUGt5d2RVamhpMVRDOU5UYk9CVHdQNHN3T054NU4tVHpxaU55S3JPYk9YbkdXWXlFR3NLYm1GNUpsejR3VDhnbzh2WEVRVVJqckg5WUIyUHh3c255Wng1WXdqbjJULWVKNXFzMExiek0zdDRsUl92TktxeG01dlQzcmQ0Q3g1dE1reTg1VHN5OTAzaEtDSWs0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-03"
     }
   ]
 }
