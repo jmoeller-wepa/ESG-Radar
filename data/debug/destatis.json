@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T05:14:40",
+ "checked": "2026-12-04T06:06:05",
  "credentials": true,
  "indicators": {
   "de_rcp_102": {
@@ -3045,44 +3045,7 @@
     "content": "Wasseraufkommen, Betriebe mit Wasseraufkommen: Bundesländer, Jahre (bis 2019), Wassergewinnung und -bezug"
    }
   ],
-  "Arbeitskosten Wirtschaftszweige": [
-   {
-    "code": "62411-0001",
-    "content": "Arbeitskosten je Vollzeiteinheit: Deutschland, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
-   },
-   {
-    "code": "62411-0002",
-    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Deutschland, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
-   },
-   {
-    "code": "62411-0003",
-    "content": "Arbeitskosten je Vollzeiteinheit: Früheres Bundesgebiet/Neue Länder, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
-   },
-   {
-    "code": "62411-0004",
-    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Früheres Bundesgebiet/Neue Länder, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
-   },
-   {
-    "code": "62411-0005",
-    "content": "Arbeitskosten je Vollzeiteinheit: Bundesländer, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
-   },
-   {
-    "code": "62411-0006",
-    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Bundesländer, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
-   },
-   {
-    "code": "62421-0001",
-    "content": "Arbeitskostenindizes: Deutschland, Quartale, Wirtschaftsbereiche, Original- und bereinigte Daten"
-   },
-   {
-    "code": "62421-0010",
-    "content": "Gewichtung der Arbeitskostenindizes: Deutschland, Jahre, Wirtschaftsabschnitte"
-   },
-   {
-    "code": "62431-0001",
-    "content": "Arbeitskosten je geleistete Stunde (Jahresschätzung): Deutschland, Jahre, Wirtschaftsbereiche"
-   }
-  ],
+  "Arbeitskosten Wirtschaftszweige": "The read operation timed out",
   "Abfallmenge Wirtschaftszweige": [
    {
     "code": "32151-0001",
