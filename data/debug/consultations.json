@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-04T06:04:51+00:00",
+ "fetched": "2026-12-07T17:12:15+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -27,150 +27,28 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": 18853.0,
+    "id": 20057.0,
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2026)7185588",
-    "foreseenActType": "REG_IMPL",
-    "shortTitle": "European Health Data Space – Data Quality and Utility Label",
+    "reference": "Ares(2026)11362455",
+    "foreseenActType": "COMMUNIC",
+    "shortTitle": "2027 EU Justice Scoreboard",
     "currentStatuses": [
      {
-      "frontEndStage": "ISC_WORKFLOW",
+      "frontEndStage": "PLANNING_WORKFLOW",
       "receivingFeedbackStatus": "OPEN",
-      "feedbackStartDate": "2026/12/02 16:51:42",
+      "feedbackStartDate": "2026/12/07 14:17:00",
       "feedbackEndDate": "2027/01/04 23:59:59",
       "isCurrent": true
      }
     ],
-    "initiativeTranslations": [
-     {
-      "value": "Европейско пространство на здравни данни — етикет за качество и полезност на данните",
-      "language": "BG",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Evropský prostor pro zdravotní údaje – označení kvality a užitné hodnoty údajů",
-      "language": "CS",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Det europæiske sundhedsdataområde — datakvalitets- og dataudnyttelsesmærke",
-      "language": "DA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Europäischer Gesundheitsdatenraum – Datenqualitäts- und -nutzbarkeitskennzeichnung",
-      "language": "DE",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Ευρωπαϊκός χώρος δεδομένων για την υγεία — σήμα ποιότητας και χρηστικότητας δεδομένων",
-      "language": "EL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "European Health Data Space – Data Quality and Utility Label",
-      "language": "EN",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Espacio Europeo de Datos de Salud— Etiqueta de calidad y utilidad de los datos",
-      "language": "ES",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Euroopa terviseandmeruum – andmekvaliteedi ja andmete kasutatavuse märgis",
-      "language": "ET",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Espace européen des données de santé — étiquette de qualité et d’utilité des données",
-      "language": "FR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Spás Eorpach Sonraí Sláinte – Lipéad Cáilíochta agus Áirgiúlachta Sonraí",
-      "language": "GA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Europski prostor za zdravstvene podatke – oznaka kvalitete i korisnosti podataka",
-      "language": "HR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Spazio europeo dei dati sanitari - Marchio di qualità e di utilità dei dati",
-      "language": "IT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Eurooppalainen terveystietoalue – tietojen laatu- ja hyötymerkki",
-      "language": "FI",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Európai egészségügyi adattér – adatminőségi és használati címke",
-      "language": "HU",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Europos sveikatos duomenų erdvė. Duomenų kokybės ir naudingumo ženklas",
-      "language": "LT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Eiropas veselības datu telpa — datu kvalitātes un lietderības marķējums",
-      "language": "LV",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Spazju Ewropew tad-Data dwar is-Saħħa – Tikketta tal-Kwalità u tal-Utilità tad-Data",
-      "language": "MT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Europese ruimte voor gezondheidsgegevens — gegevenskwaliteits- en gegevensbruikbaarheidslabel",
-      "language": "NL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Europejska przestrzeń danych dotyczących zdrowia – znak jakości i użyteczności danych",
-      "language": "PL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Espaço Europeu de Dados de Saúde — rótulo de qualidade e utilidade dos dados",
-      "language": "PT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Spațiul european al datelor privind sănătatea – Eticheta de calitate și de utilitate a datelor",
-      "language": "RO",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Európsky priestor pre zdravotné údaje – označenie kvality a využiteľnosti údajov",
-      "language": "SK",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Evropski zdravstveni podatkovni prostor – oznaka kakovosti in koristnosti podatkov",
-      "language": "SL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Det europeiska hälsodataområdet – datakvalitets- och funktionalitetsmärkning",
-      "language": "SV",
-      "field": "SHORT_TITLE"
-     }
-    ],
     "topics": [
      {
-      "code": "HEALTH",
-      "label": "Public health"
+      "code": "JUST",
+      "label": "Justice and fundamental rights"
      }
     ]
    },
-   "openFound": 35,
+   "openFound": 37,
    "read": 300
   }
  ]

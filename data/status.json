@@ -3,103 +3,104 @@
   "feeds": {
    "label": "News feeds",
    "status": "ok",
-   "detail": "39 of 39 feeds · 53 new",
-   "at": "2026-12-04T06:04:51",
+   "detail": "39 of 39 feeds · 103 new",
+   "at": "2026-12-07T17:12:14",
    "order": 10
   },
   "consultations": {
    "label": "EU consultations",
    "status": "ok",
    "detail": "8 open and relevant",
-   "at": "2026-12-04T06:05:38",
+   "at": "2026-12-07T17:13:16",
    "order": 20
   },
   "procedures": {
    "label": "Regulation status",
    "status": "ok",
    "detail": "8 of 8 procedures",
-   "at": "2026-12-04T06:06:05",
+   "at": "2026-12-07T17:13:44",
    "order": 21
   },
   "market": {
    "label": "Market indicators",
-   "status": "ok",
-   "detail": "64 of 64 indicators",
-   "at": "2026-12-04T06:18:16",
-   "order": 30
+   "status": "warn",
+   "detail": "63 of 64 indicators · failed: de_prod_paper",
+   "at": "2026-12-07T17:27:04",
+   "order": 30,
+   "failingSince": "2026-12-07T17:27:04"
   },
   "ets": {
    "label": "Peer emissions (EU ETS)",
    "status": "ok",
    "detail": "Already processed this file with the same mapping – nothing to do.",
-   "at": "2026-12-04T06:28:05",
+   "at": "2026-12-07T17:35:12",
    "order": 40
   },
   "sbti": {
    "label": "SBTi targets",
    "status": "ok",
    "detail": "8 peers found · no changes",
-   "at": "2026-12-04T06:28:08",
+   "at": "2026-12-07T17:35:14",
    "order": 45
   },
   "fabric": {
    "label": "Fabric roadmap",
    "status": "ok",
    "detail": "114 planned features",
-   "at": "2026-12-04T06:28:13",
+   "at": "2026-12-07T17:35:20",
    "order": 50
   },
   "peernews": {
    "label": "Peer news",
    "status": "ok",
-   "detail": "43 headlines for 12 companies",
-   "at": "2026-12-04T06:28:12",
+   "detail": "42 headlines for 12 companies",
+   "at": "2026-12-07T17:35:19",
    "order": 46
   },
   "industry": {
    "label": "Industry statistics",
    "status": "ok",
    "detail": "Jan – Oct 2026: hygiene paper 1,105 kt (-1.9 %)",
-   "at": "2026-12-04T06:18:25",
+   "at": "2026-12-07T17:27:13",
    "order": 36
   },
   "water": {
    "label": "River levels & soil moisture",
    "status": "ok",
    "detail": "3 gauges · 5 sites",
-   "at": "2026-12-04T06:18:39",
+   "at": "2026-12-07T17:27:25",
    "order": 38
   },
   "weather": {
    "label": "Heat & rain at the mills (DWD)",
    "status": "ok",
    "detail": "5 sites",
-   "at": "2026-12-04T06:18:46",
+   "at": "2026-12-07T17:27:31",
    "order": 39
   },
   "gas": {
    "label": "Gas storage (AGSI+)",
    "status": "ok",
    "detail": "2 areas",
-   "at": "2026-12-04T06:19:03",
+   "at": "2026-12-07T17:27:33",
    "order": 37
   },
   "pulp_origin": {
    "label": "Pulp imports by origin (Comext)",
    "status": "ok",
    "detail": "3 products",
-   "at": "2026-12-04T06:19:07",
+   "at": "2026-12-07T17:27:37",
    "order": 36
   },
   "sites_intl": {
    "label": "Weather & rivers at mills abroad",
    "status": "ok",
    "detail": "11 sites with weather · 7 river gauges",
-   "at": "2026-12-04T06:28:04",
+   "at": "2026-12-07T17:35:11",
    "order": 40
   }
  },
- "lastRun": "2026-12-04T06:28:13",
- "runUrl": "https://github.com/jmoeller-wepa/ESG-Radar/actions/runs/47278485552",
+ "lastRun": "2026-12-07T17:35:20",
+ "runUrl": "https://github.com/jmoeller-wepa/ESG-Radar/actions/runs/47875770874",
  "actionsUrl": "https://github.com/jmoeller-wepa/ESG-Radar/actions"
 }

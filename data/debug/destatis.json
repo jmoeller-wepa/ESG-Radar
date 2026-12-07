@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T06:06:05",
+ "checked": "2026-12-07T17:13:44",
  "credentials": true,
  "indicators": {
   "de_rcp_102": {
@@ -195,23 +195,24 @@
    ]
   },
   "de_prod_paper": {
-   "table": "42153-0002",
-   "valueCount": 30,
+   "table": "42153-0001",
+   "tried": {
+    "42153-0002": "GENESIS: {\"Code\": 7000, \"Content\": \"Für die Teiltabelle mit der Metadatenkombination:\\nIndizes der Produktion im Verarbeitenden Gewerbe (42153)\\nProduktionsindex (PRO101)\\nDeutschland insge",
+    "42153-0003": "GENESIS: {\"Code\": 7000, \"Content\": \"Für die Teiltabelle mit der Metadatenkombination:\\nIndizes der Produktion im Verarbeitenden Gewerbe (42153)\\nProduktionsindex (PRO101)\\nDeutschland insge"
+   },
+   "valueCount": 55,
    "values": [
     {
-     "code": "WZ08-17",
-     "content": "Herstellung von Papier, Pappe und Waren daraus"
+     "code": "WZ08-17-01",
+     "content": "Herstellung v. Papier,Pappe,Druckerzeugnissen usw."
     }
    ],
    "classify": {
-    "var": "WZ08V2",
+    "var": "WZ08V1",
     "keys": [
-     "WZ08-17"
+     "WZ08-17-01"
     ]
-   },
-   "matched": [
-    "Deutschland · X13 JDemetra+  kalenderbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex"
-   ]
+   }
   },
   "de_retail_drug": {
    "table": "45212-0005",
@@ -780,7 +781,6 @@
   "de_ppi_power": "Deutschland · Elekt.Strom, b.Abgabe a.Sondervertragsk., Hochsp. | Erzeugerpreisindex gewerblicher Produkte",
   "de_ppi_diesel": "Deutschland · Gasöl | Erzeugerpreisindex gewerblicher Produkte",
   "de_labour_paper": "Deutschland · Verarbeitendes Gewerbe · X13 JDemetra+  kalender- und saisonbereinigt | Index der Arbeitskosten je geleistete Stunde",
-  "de_prod_paper": "Deutschland · X13 JDemetra+  kalenderbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex",
   "de_retail_drug": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. kosmet. Erzeugnissen und Körperpflegemitteln | Umsatzindex",
   "de_retail_food": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. Waren versch. Art, Hauptr. Nahrungsm. usw | Umsatzindex",
   "de_imp_tissue": "10 series (sum)",
@@ -1079,6 +1079,66 @@
    {
     "code": "WZ08V2",
     "content": "WZ2008 (2-Steller): Verarbeitendes Gewerbe"
+   }
+  ],
+  "42153-0003": [
+   {
+    "code": "42153",
+    "content": "Indizes der Produktion im Verarbeitenden Gewerbe"
+   },
+   {
+    "code": "DINSG",
+    "content": "Deutschland insgesamt"
+   },
+   {
+    "code": "PRO101",
+    "content": "Produktionsindex"
+   },
+   {
+    "code": "MONAT",
+    "content": "Monate"
+   },
+   {
+    "code": "WZ08V4",
+    "content": "WZ2008 (4-Steller): Verarbeitendes Gewerbe"
+   },
+   {
+    "code": "JAHR",
+    "content": "Jahr"
+   },
+   {
+    "code": "WERT03",
+    "content": "Original- und bereinigte Daten"
+   }
+  ],
+  "42153-0001": [
+   {
+    "code": "42153",
+    "content": "Indizes der Produktion im Verarbeitenden Gewerbe"
+   },
+   {
+    "code": "DINSG",
+    "content": "Deutschland insgesamt"
+   },
+   {
+    "code": "PRO101",
+    "content": "Produktionsindex"
+   },
+   {
+    "code": "WERT03",
+    "content": "Original- und bereinigte Daten"
+   },
+   {
+    "code": "JAHR",
+    "content": "Jahr"
+   },
+   {
+    "code": "MONAT",
+    "content": "Monate"
+   },
+   {
+    "code": "WZ08V1",
+    "content": "WZ2008 (Hauptgruppen, Aggregate): Verarb. Gewerbe"
    }
   ],
   "45212-0005": [
@@ -1922,124 +1982,82 @@
   ]
  },
  "42153-0002 · WZ08-17": {
-  "raw": "statistics_code;statistics_label;time_code;time_label;time;1_variable_code;1_variable_label;1_variable_attribute_code;1_variable_attribute_label;2_variable_code;2_variable_label;2_variable_attribute_code;2_variable_attribute_label;3_variable_code;3_variable_label;3_variable_attribute_code;3_variable_attribute_label;4_variable_code;4_variable_label;4_variable_attribute_code;4_variable_attribute_label;value;value_unit;value_variable_code;value_variable_label\n42153;Indizes der Produktion im Verarbeitenden Gewerbe;JAHR;Jahr;2023;MONAT;Monate;MONAT09;September;DINSG;Deutschland insgesamt;DG;Deutsch",
-  "columns": [
-   "statistics_code",
-   "statistics_label",
-   "time_code",
-   "time_label",
-   "time",
-   "1_variable_code",
-   "1_variable_label",
-   "1_variable_attribute_code",
-   "1_variable_attribute_label",
-   "2_variable_code",
-   "2_variable_label",
-   "2_variable_attribute_code",
-   "2_variable_attribute_label",
-   "3_variable_code",
-   "3_variable_label",
-   "3_variable_attribute_code",
-   "3_variable_attribute_label",
-   "4_variable_code",
-   "4_variable_label",
-   "4_variable_attribute_code",
-   "4_variable_attribute_label",
-   "value",
-   "value_unit",
-   "value_variable_code",
-   "value_variable_label"
-  ],
-  "sample": [
-   [
-    "42153",
-    "Indizes der Produktion im Verarbeitenden Gewerbe",
-    "JAHR",
-    "Jahr",
-    "2023",
-    "MONAT",
-    "Monate",
-    "MONAT09",
-    "September",
-    "DINSG",
-    "Deutschland insgesamt",
-    "DG",
-    "Deutschland",
-    "WERT03",
-    "Original- und bereinigte Daten",
-    "BV4KSB",
-    "BV4.1 kalender- und saisonbereinigt",
-    "WZ08V2",
-    "WZ2008 (2-Steller): Verarbeitendes Gewerbe",
-    "WZ08-17",
-    "Herstellung von Papier, Pappe und Waren daraus",
-    "-",
-    "2021=100",
-    "PRO101",
-    "Produktionsindex"
+  "answer": {
+   "Status": {
+    "Code": 7000,
+    "Content": "Für die Teiltabelle mit der Metadatenkombination:\nIndizes der Produktion im Verarbeitenden Gewerbe (42153)\nProduktionsindex (PRO101)\nDeutschland insgesamt (DINSG)\nMonate (MONAT)\nOriginal- und bereinigte Daten (WERT03)\nWZ2008 (2-Steller): Verarbeitendes Gewerbe (WZ08V2)\nJahr (JAHR)\nwurde kein Datenquader gefunden!\n(Keine Datenquader oder Zeitscheibe nach PTable)",
+    "Type": "Information"
+   },
+   "Ident": {
+    "Service": "data",
+    "Method": "tablefile"
+   }
+  },
+  "byYear": {
+   "emptyYears": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
    ],
-   [
-    "42153",
-    "Indizes der Produktion im Verarbeitenden Gewerbe",
-    "JAHR",
-    "Jahr",
-    "2025",
-    "MONAT",
-    "Monate",
-    "MONAT12",
-    "Dezember",
-    "DINSG",
-    "Deutschland insgesamt",
-    "DG",
-    "Deutschland",
-    "WERT03",
-    "Original- und bereinigte Daten",
-    "X13JDKB",
-    "X13 JDemetra+  kalenderbereinigt",
-    "WZ08V2",
-    "WZ2008 (2-Steller): Verarbeitendes Gewerbe",
-    "WZ08-17",
-    "Herstellung von Papier, Pappe und Waren daraus",
-    "68,7",
-    "2021=100",
-    "PRO101",
-    "Produktionsindex"
+   "rows": 0
+  }
+ },
+ "42153-0003 · WZ08-1712": {
+  "answer": {
+   "Status": {
+    "Code": 7000,
+    "Content": "Für die Teiltabelle mit der Metadatenkombination:\nIndizes der Produktion im Verarbeitenden Gewerbe (42153)\nProduktionsindex (PRO101)\nDeutschland insgesamt (DINSG)\nMonate (MONAT)\nOriginal- und bereinigte Daten (WERT03)\nWZ2008 (4-Steller): Verarbeitendes Gewerbe (WZ08V4)\nJahr (JAHR)\nwurde kein Datenquader gefunden!\n(Keine Datenquader oder Zeitscheibe nach PTable)",
+    "Type": "Information"
+   },
+   "Ident": {
+    "Service": "data",
+    "Method": "tablefile"
+   }
+  },
+  "byYear": {
+   "emptyYears": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
    ],
-   [
-    "42153",
-    "Indizes der Produktion im Verarbeitenden Gewerbe",
-    "JAHR",
-    "Jahr",
-    "2021",
-    "MONAT",
-    "Monate",
-    "MONAT05",
-    "Mai",
-    "DINSG",
-    "Deutschland insgesamt",
-    "DG",
-    "Deutschland",
-    "WERT03",
-    "Original- und bereinigte Daten",
-    "X13JDKSB",
-    "X13 JDemetra+  kalender- und saisonbereinigt",
-    "WZ08V2",
-    "WZ2008 (2-Steller): Verarbeitendes Gewerbe",
-    "WZ08-17",
-    "Herstellung von Papier, Pappe und Waren daraus",
-    "99,0",
-    "2021=100",
-    "PRO101",
-    "Produktionsindex"
-   ]
-  ],
-  "periodColumn": "1_variable_attribute_code",
-  "series": [
-   "Deutschland · BV4.1 Trend · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex [2021=100]",
-   "Deutschland · Originalwerte · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex [2021=100]",
-   "Deutschland · X13 JDemetra+  kalender- und saisonbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex [2021=100]",
-   "Deutschland · X13 JDemetra+  kalenderbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex [2021=100]"
-  ]
+   "rows": 0
+  }
+ },
+ "42153-0001 · WZ08-17-01": {
+  "answer": {
+   "Status": {
+    "Code": 7000,
+    "Content": "Für die Teiltabelle mit der Metadatenkombination:\nIndizes der Produktion im Verarbeitenden Gewerbe (42153)\nProduktionsindex (PRO101)\nDeutschland insgesamt (DINSG)\nMonate (MONAT)\nOriginal- und bereinigte Daten (WERT03)\nWZ2008 (Hauptgruppen, Aggregate): Verarb. Gewerbe (WZ08V1)\nJahr (JAHR)\nwurde kein Datenquader gefunden!\n(Keine Datenquader oder Zeitscheibe nach PTable)",
+    "Type": "Information"
+   },
+   "Ident": {
+    "Service": "data",
+    "Method": "tablefile"
+   }
+  },
+  "byYear": {
+   "emptyYears": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "rows": 0
+  }
  },
  "45212-0005 · WZ08-4775": {
   "raw": "statistics_code;statistics_label;time_code;time_label;time;1_variable_code;1_variable_label;1_variable_attribute_code;1_variable_attribute_label;2_variable_code;2_variable_label;2_variable_attribute_code;2_variable_attribute_label;3_variable_code;3_variable_label;3_variable_attribute_code;3_variable_attribute_label;4_variable_code;4_variable_label;4_variable_attribute_code;4_variable_attribute_label;5_variable_code;5_variable_label;5_variable_attribute_code;5_variable_attribute_label;value;value_unit;value_variable_code;value_variable_label\n45212;Monatsstatistik im Einzelhandel;JAHR;Jahr;2025;",
@@ -3045,7 +3063,44 @@
     "content": "Wasseraufkommen, Betriebe mit Wasseraufkommen: Bundesländer, Jahre (bis 2019), Wassergewinnung und -bezug"
    }
   ],
-  "Arbeitskosten Wirtschaftszweige": "The read operation timed out",
+  "Arbeitskosten Wirtschaftszweige": [
+   {
+    "code": "62411-0001",
+    "content": "Arbeitskosten je Vollzeiteinheit: Deutschland, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
+   },
+   {
+    "code": "62411-0002",
+    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Deutschland, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
+   },
+   {
+    "code": "62411-0003",
+    "content": "Arbeitskosten je Vollzeiteinheit: Früheres Bundesgebiet/Neue Länder, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
+   },
+   {
+    "code": "62411-0004",
+    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Früheres Bundesgebiet/Neue Länder, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
+   },
+   {
+    "code": "62411-0005",
+    "content": "Arbeitskosten je Vollzeiteinheit: Bundesländer, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige, Arbeitskostenarten"
+   },
+   {
+    "code": "62411-0006",
+    "content": "Bruttoarbeitskosten je Vollzeiteinheit, Nettoarbeitskosten je geleistete Stunde: Bundesländer, Jahre, Unternehmensgrößenklassen, Wirtschaftszweige"
+   },
+   {
+    "code": "62421-0001",
+    "content": "Arbeitskostenindizes: Deutschland, Quartale, Wirtschaftsbereiche, Original- und bereinigte Daten"
+   },
+   {
+    "code": "62421-0010",
+    "content": "Gewichtung der Arbeitskostenindizes: Deutschland, Jahre, Wirtschaftsabschnitte"
+   },
+   {
+    "code": "62431-0001",
+    "content": "Arbeitskosten je geleistete Stunde (Jahresschätzung): Deutschland, Jahre, Wirtschaftsbereiche"
+   }
+  ],
   "Abfallmenge Wirtschaftszweige": [
    {
     "code": "32151-0001",
