@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:35:19",
+ "updated": "2026-12-08T17:12:39",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
@@ -30,6 +30,18 @@
   ],
   "essity": [
    {
+    "title": "Essity stock: company repurchases 42,850 Class B shares",
+    "source": "ad-hoc-news.de",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1hQengwWmxuRUdmaksxN1ktbUxYWlJzTS1vdEJsbFQtbzNtUThfeHlZTTJjT014RUVvdHFQZjYyenJ4Um5USE16SkpnakwxZFZabTU5SkJ6cTM5UWFULXZsVWFxb3hIaXp5TnNqSno1eFFMYlI3SkRaN1hwWTNjMW5CUEVYNktxZWhOYzJlbTVUeTQ5YjdadHluN3VyZ09JbUVadzduWFJyR08wZVh2WVdPR21IOWVh?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Essity Repurchases 42,850 Class B Shares",
+    "source": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmlKSWRSdkRaM05BbkQtczQzeXV3WWpLYTJ1Sk8tZGY2c3hMU2dMTklTWVRkbFJ5Tnk3Y3k1WThXNVp5aXVOT0VodnJXTDVsQmUzNGRzUE43Tm1xYjdPeDU2b1RoMnU0aW9uRFdBd0IwU2JzbWdmWFY1d0xCS2k4MDd1QW1HdEU?oc=5",
+    "date": "2026-12-08"
+   },
+   {
     "title": "Essity Repurchases 42,850 Class B Shares in Week 49",
     "source": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZUcGVqaHotbUFfdndPRVlieEtlem5RLXAzY2xHN3dEQlZVYUVGXzc3MzFuV29SR1h2RWZGanJZUFc2c295UWpXS01IMWRHNXZvSmNJeUdVRWhxRkV3QkhPTEFfbWRsNE5yS3BJM2QwVFBEY3RiSEEwT0hjaFlZYWVuZFNtU1FXSlhoMEJnSTltMXdBYmlJR1Z0dEdad1FnUlZmeg?oc=5",
@@ -40,18 +52,6 @@
     "source": "Yahoo! Finance Canada",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXRmF0TlhjNHJRaFExWDdUdTl1c2xDZ2pIT2xjQzE0ekVpSldPUk5JUzVSNGkwUmFNdjZZelVVb1ltTHgxTExubmJUSVVsUWREb1lxbjl2MEktdVlkcWlZWW9TUTlrdUg0Um5V?oc=5",
     "date": "2026-12-04"
-   },
-   {
-    "title": "Essity Aktiebolag (publ) (ESSITY-B.ST) Seasonal returns chart",
-    "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZTGMySHBGR09QbTdhRFpjOHFPeHlISFZrMm10RVlDdEx6MzdPZzRabVloS1NtcnFGMzB3ZHh4WDBnd2hJQjVfZ1h5czZRNnhTQzlwUm9Nb3NzaVJ3ZXYwVGUtSEJpemJBa2dJ?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "title": "Essity fibre sourcing earns CDP Forests A List recognition",
-    "source": "Papnews",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03M3RxeDIwdXJGTGotRVhqTlEwMy11WXFacS15QUx4V1ZfQjBza3NmZS01NzlSOUZqdHUzcHFhNW5XZFVCQm1POW5idVpxR0FlcjhpYV9nNHFQVlE5dEVCTTM4OXhvaWF3NVE?oc=5",
-    "date": "2026-12-03"
    }
   ],
   "sofidel": [
@@ -88,12 +88,6 @@
     "date": "2026-11-26"
    },
    {
-    "title": "Metsä Tissue abandons plans for £240 million tissue mill in the UK",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUZrQVlSN2JzX2pxY3RXbVdSNkFTSmw1NG5WWnBWRUVQUmNOTHd5al94U3ZiY1hlUFkyOTZkd2lXTXRfaHZqaU5fWURsS29JbjNDNTBuU0NMRkFIeldMazBQbWhfdEF5TVExYlF2RWNKY0pHbEZSQjhCeDJCYjZibzFtdmhHeTBlTmdkXzM4Y1NHRjd3dElaaXRiRU1zT1dWdURtT3hB?oc=5",
-    "date": "2026-11-24"
-   },
-   {
     "title": "Metsä Tissue abandons planned 240,000-tonne Goole tissue mill",
     "source": "Papnews",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbExNSmtybTFLZUpSaFdfTFZqR1MyRHhHTDFrTzBlVjUxbGwyS1BOY2Q3UjNFOEtlRk0wWVdFTTVLeFR0ZV85OXBhRnNIMmNvLVIxUnJaQzhwMHdyeUFHYnlBRVQ5TUE2NjFaY3BXVFRuVkNqSG5QRjF2aWZwVzg?oc=5",
@@ -104,10 +98,22 @@
     "source": "PULPAPERnews.com",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkEyaloyeWVlVHQyWWMtY2x6XzFTeVgwSFh2dG1hblJKTmFaQUtqVEZ1V1loWGIxX1J5Wmp1S1c1Vmd5RmxhbkdKLTFwTTJnX3VCX2E3V2Mwd0k5NnJRbUQ2VUhYUF9ucU0xekZhNUxZdkJPdkJoa2JHdEtCaWViaGoxQk9wb1gxQTVxTC0tdVN4UEQyc3kweFZqWHdyNWZmM2N3UQ?oc=5",
     "date": "2026-11-16"
+   },
+   {
+    "title": "Metsä Tissue cancels major tissue mill investment in Goole, UK",
+    "source": "METissue",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDJsTjN0UU81dmVKV2hOZmVUMDc5d2RFaU5wMkoyY1FYVGxOQVJSXzBKMExpRWxwY1VpNjBCeEFnNjNMemtCNkNxWDhZakRNSllmcmhQMTFnWklsYXhpT0tVMEpHaE1iOW5fRVJSbTczQkNRZVpuOFZIUXNiQmpXT2kwS3pEdFlUTFdSVnAxYmFJOEh4OGc?oc=5",
+    "date": "2026-11-14"
    }
   ],
   "lucart": [],
   "kimberly-clark": [
+   {
+    "title": "Suzano X Kimberly-Clark Introduce Arbex",
+    "source": "Supermarket News",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2dqc2E1cXhHM1FETGluVm16T25NZ01RX2c2Skk0LS02S0NPR09kbUVqM3NRTVdSUmZDSUZyTmVQSFU4cnRYWjVuYUtxOUsxS2dtT2Z3dlh6d1BmNTJfYjM0R05uNjRWaGVIajVoMDhNMERmQko0cmQ4akphX1NrRTlfbw?oc=5",
+    "date": "2026-12-08"
+   },
    {
     "title": "Kimberly-Clark expects to capture 80% of Kenvue cost synergies within two years",
     "source": "METissue",
@@ -115,9 +121,9 @@
     "date": "2026-12-07"
    },
    {
-    "title": "Suzano X Kimberly-Clark Introduce Arbex",
-    "source": "Supermarket News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2dqc2E1cXhHM1FETGluVm16T25NZ01RX2c2Skk0LS02S0NPR09kbUVqM3NRTVdSUmZDSUZyTmVQSFU4cnRYWjVuYUtxOUsxS2dtT2Z3dlh6d1BmNTJfYjM0R05uNjRWaGVIajVoMDhNMERmQko0cmQ4akphX1NrRTlfbw?oc=5",
+    "title": "Kimberly-Clark Corporation (KMB) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTngwV3E0MFU5VjBUcUlkMDd6ejl3LXA3c1BTVXJVaXlaMGgxamgzMDBOZTUzUUo3TVBBMXZYejRKXy1tNlVrOWhBeG80cVFE?oc=5",
     "date": "2026-12-06"
    },
    {
@@ -125,41 +131,41 @@
     "source": "www.sharewise.com",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2lGTGlYVF83aXM2QTJNNmw4bi1fZG93VUdGajlBRWhzQmw1cGpwZzdrX3Mwa2owZ2VWWGhJMFFsVEpQc1JySG1QQmxCWVNTRWdnMk5xTno3R2FxMkEtZk5aU0s4SWJ0TV9aSzFydmFmRGxXREtTYzAwU2pNenNMZUE2RHJSekZUOHlDbUtnTEFfbDFGOEZ1VE8ySnJBOG00MHhfalR0bzZlRVF6WDVCQ0VWN3ktNTFselVvS2FfMUpkaFBPZHFIRGhINm13Q1U?oc=5",
     "date": "2026-12-06"
-   },
-   {
-    "title": "Kimberly-Clark Targets $1.9 Billion in Savings as Kenvue Integration Takes Shape",
-    "source": "TradingView",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY1FvY0tqTWVzYk5aUGllbVpTUlE3Sjl1b3Y1UEZ1enByRld6c2lNMUlHWkl6OWpQcXdCMzhRS3ltbWlncjBZMFIxdFdJall0ZGZIZWpNSjJ5MUFtNUVzM0xMRmc0YlhkZ041SlYyM25ZaUp3WXpQSUc1Sk5kUXA1VS0wdWpxSE9jRTdEUkVSdF9QQnV5MnhCekhNUlhIMVktSjdJcDdBQUd0SDNKdWVsX1lJOW1zaGw0NnZYQm5wVHEwTEJOMmxaM1ZFUjQ5aVA1VzIycEpfTQ?oc=5",
-    "date": "2026-12-05"
    }
   ],
   "pg": [
    {
-    "title": "Oral health: investing in prevention to ensure the sustainability of the public health system",
-    "source": "Il Sole 24 ORE",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUgyaC1fN0Zwd1ZtWGFqZF9LOFFZdEFqbUJldEUtRGZPc2Fvd1hyT0V6Rk51Y2xsQWRrNjIybl9pM2kzRTc5N3lwLWYtaW9lQ080Y1ZTcl9TQ3dQNDRod0NUNUNvM3h3MndaX2pXN1BGUS10TnlMUUljWjJNTndUQXBmVFFJWFk2R2QxNGcxOUpyaEVNUUhWUWZRaVJNNDR4aElGZQ?oc=5",
+    "title": "The Procter & Gamble Company (PG) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EQ0RfZHRkYzVkZTRtX2g4TXQ4NGNXQ2MzeGhkTTA4Skp2WWd6YlJ6cHdQQ2RHTzdGcE5RMmZHd0ViSnp1WVJGQm5GQVc0SEE?oc=5",
     "date": "2026-12-07"
    },
    {
-    "title": "Laundry Detergent Refill Market To 2035: Sustainability and Savings Drive Forward Growth - News and Statistics",
-    "source": "IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc3pFZm9WaHRxTFE2TERRYzZyZ19NSVY4ZlNPVktWSURDRVZQcmdfeWh4Wm9fVnJXOVM4ZG0tZHpKWTh0MUlWUlBucG9oVWpSdk9yTGszSWg1RVY5WmgtbjZPa3h5MW0tcERramo5MkdSd3BENklEU05QckNTOV9oSkdMd3VyeWFjbDA5SnJlMFh0UzQzNDZUaVFidnlOWFV4WFVvNjNzdGNtVWZqaXRSQkZQVkZ5ZmdmcDU4amJYX21Od0wteE1RbG1LaEFkWXl4eE1ESg?oc=5",
-    "date": "2026-12-06"
+    "title": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQUZQR3ExSDRtSDBoY1Fid0d5U1RHNk5fcjhDbTYxUzlyTFBDcnlkM00tWHFHMGhSTW4tRUVLVW5uamRlR3o5ODY1OS1Eb1JjTVNGNXBJVU1kbTdvZGxOVjZ0LXk4TDN3WnVnNm5WZnZBVGdRMjEzcWl6T0hOM2FWVlRScWFxeDk5aWN3SGhsTEVtbHdMR3YyaTU3cm9BWDZLMWdybm9tME5oR0NIRUZfZGJxX0FEVnZZZEVqVWVwS2p6VGtWVklpc3BCQ2l4QWdvbW9rLU45cC1aZlNkR1JzMzk4Ul9wb0QxNEIxcHpOS3hlSk9VQ252OFZnNjUzdzNO?oc=5",
+    "date": "2026-12-07"
    },
    {
-    "title": "Laundry Detergent Liquid Market To 2035: Premiumization and E-Commerce Drive Growth - News and Statistics",
-    "source": "IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2dxM3JIdkJ3WUFFZkpVX0tRdDN4QlowYzNkdDd1YzFBR25qMXVqUFJvNWJJUEY2ZTVnMUE2a1ZMVl9lME10TUNGbU5xRzQwdFJIel9vcV9maHFOOHo2Ulp6ekQ0NUdCWEowRUYycmZpWk1mVHBIWnk4T09BSUNmbkJ2TURLMGtPaElQM2xMTWo0NnlJS0tLNlVTVE9CWXJ6UkhhZVpqUFRYbFVJczdlalIzcG1EcklkRU1CQ1JwUFhOSjVBS0d3?oc=5",
-    "date": "2026-12-06"
+    "title": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
+    "source": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRldKakNrTk8tb3dHeWh4OUhjX05qOXZFSHdQNFdkMnpES01OWWlEYjM2WGdsNzF1d1dHTjdlU2NsM1k3SVEteE5XWHFyTnIyeEpOVjFsLXNmb1hHYTFXeENRRk9fU2kzUXYtY1FBRlFGRjU2eWlaOXl4Mk1BUk8yQXFfbUc3WFpFNmJUQnBzVFJyb1I3cndpMi1qYjVTaGFfOF9qYjhTVGhKYl85WlBpTDZadF84dV9JeE1QNlk3ZjNTSmZMcWVVV1hwLUs2cnZjZ3duYTc1RQ?oc=5",
+    "date": "2026-12-07"
    },
    {
-    "title": "P&G, Nestlé & CDP: This Week's Top Five in Sustainability",
-    "source": "Sustainability Magazine",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGtueXpMektZUDBuNVpzU0NDNzFuZE9za2lWdVE5aHdIajRSN0FiZnNQRHM5WUlxSi1Ld19PZ01iOE1sLUh4M2dBMjlja0U0X1pTYlB4NkxUT0R0RUh3ZWkwcUJfSXR1SkNXQVBYcXRKMWJFTWFNQ0FXLXlDSHpPWGJNUU15c3ZhR2VocXpqTQ?oc=5",
-    "date": "2026-12-05"
+    "title": "Fabric Conditioners Market To 2035: Growth Driven by Convenience and Sustainability - News and Statistics",
+    "source": "IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSXZBMTlPNE1kTlYxdFFoVXhzUGJ6OG5WUWc4RkQ2S0lKZEVSamZqWHdqNndwcEtvRHVqSGtENHh3bGZ3RUNUQjRhd01jV00wdV9yYUhHTU16Nkk3bFFHS200NThvNDFTMDFzV1NORXhscElSNW9HemhEMkFvQnZXVFdwS04xdnNNT0QwNFRHV2UxcjIwWkpuODlRbzdCUW1tQTFNeHVLbTEzLU5rVFdfMWVjclhKN0VpOWp1MUpteXJDNHlreWhDNFJyMGk?oc=5",
+    "date": "2026-12-07"
    }
   ],
   "georgia-pacific": [
+   {
+    "title": "Taylor County fights to rebuild economy after losing 650 jobs, surviving 3 hurricanes",
+    "source": "WTXL ABC 27 Tallahassee News",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVkZiZjdHQmFFajh3bFI4ZlZYY3VSTHBTZVdNVXh5UUNlVUhxY1pzc2JmcnUwYUtfaDMxYmx5dFp4aFlrZzFQeGdZRGYwZnpHcXMtQ3pBdW1PMEJVQmlscHpxdG5uWGsxUXdhUmxvc2luOEp5YXZhczNLa28zQ1M5M0J4d3M2TDFqTmJWOEUyeDlVNE1Edm5oR2pVcHU3cmxvM2V6NlZPbHlkbzFyR0ZNaXNhakhQRW8wZnBIbVpmY2NYQThpRzdtdmF1NklaM0xkTmwwNTVyVk9uNWp2RWF0MmpqdDJmLTZSQzc1Uw?oc=5",
+    "date": "2026-12-08"
+   },
    {
     "title": "Georgia-Pacific appoints Nate Medina as president of GP PRO",
     "source": "Tissue Online North America",
@@ -177,15 +183,15 @@
     "source": "METissue",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUGs5Ujl1UGIwbTlIZ01PTUNNVzVhbTRfcUlpQnNJUl92MTAxMzdfOWw1TXBzYTEyXzFjZ2dWbXJHdlZtLUZ4T3JtUF9vOVNzVC1rQ0lRMTFRcjhZMU1VMGtwZkIxcndlZEt2d183azZLeVBvdUp2T21lMEp3cFNlWHJIbHdseHR4cDh6cDRJcmpOdFJGX3NWWU5PWFlQUGc?oc=5",
     "date": "2026-11-22"
-   },
-   {
-    "title": "Georgia Pacific holds planned implosion of structures at Taylor County Foley Mill",
-    "source": "WCTV",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMC0xNEtqVnZ2TkVyRUVFUzluaGliQ1JPNEd2OUNzZl9ldUNGTThtS2RWcVlUeEVHdlBNLVJsVGtnZ3JBUGUzNnFrY0pfdjd3VUZlZFVpa3hYM1RIdk1pVmdOT2F6NFl0ZkNZVlZiNThJMmFaXzdZWDhpOTZQbzVkWXF6SWtmUEJ2QVFWZWtIUzN6ZkZnUEh3YWdIeFJIMXl1VUZQcUZNTlB2VFnSAb8BQVVfeXFMTUxUc3p4bHRMNU1nczBZWnZFal9WV2ZJYzZyS3I5UFZXM2tfaVZuVGFRRDdOdS1STFE3VVZaNFZtTHZKTkVORWlLWjFSc1p1UmZCQXBZMnlfb0p1YnAyeTgtMDlvaV9mb0JQTzhORWpwZGMyNGZTRWpmeFNpSlpwMVJWblJkdVlhM29scTB6TlZsUEc4a1RDdGM5Z1ptVUZPaHNGZ0JBNzNITUtxcS14S1ROemktNmVQZ1Z0X2ZfTGc?oc=5",
-    "date": "2026-11-21"
    }
   ],
   "app": [
+   {
+    "title": "WhatsApp Adds Cross-App Group Chats in Europe: What Users Need to Know",
+    "source": "TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpETm9tXzZzS1pSa2prTDkwNjJURDNMZFJ3anhhNk1IT29KaERaQ0w5YTZnQ09VcE1MOGoxWWRTbUdHTVJIQ3dPZVM0bk0xOVdEdml6MVZXWW9iQndGaGZHbTZRWnNleC13QjhPa2c2NnJjX1BfT3U1X2EzUmFLQ0lUeFNCSjhadmc?oc=5",
+    "date": "2026-12-07"
+   },
    {
     "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
     "source": "Egypt Independent",
@@ -193,22 +199,16 @@
     "date": "2026-12-06"
    },
    {
+    "title": "WhatsApp launches third-party group chats in Europe with Balsio as first partner",
+    "source": "news.lavx.hu",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlhlS2F2d085Vk8xRWtMUmVlYVp5MXUxVVZUTk5EdGZLbTFxZ3NBVDN0UFI3LUVCMzVIR2NxRW9XYkdfSDZNU0tMbTdGcnpvY3dPTzFBODRVUmgyLTA4SmJJWTNVT3A2akhPMk1GbVUtYVpMMXd1Z2FnYVZpVnk0Q1JuWV9DcHZrRnFpclZTa0NHdE1kbDgxekFFVWR1ZUk2NnVfQU01U0tXVjZrUkE?oc=5",
+    "date": "2026-12-06"
+   },
+   {
     "title": "Indonesia's Pulp Industry Risks Reversing Deforestation Gains",
     "source": "Nature World News",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTDZZUWhNNEVSb3pqNEpHOThjZFlEZ25zVnVSdDdZbUctRWlUbTRhLWRZNk1WQmtySDZyXzVDdk5DTmhLTG5ZbmxQTjdKQmRzY0puUDUyNWpKNTBDTElBSWJTeF9oU214aWl1UnROb094SHZ5ZnJuQWFBcTdjTHF0SXBFM1BvNHBsVERnWW44RndlaGI1X01La0ptXzBoTUpSVm9BY2dINVoycGhJZnBDRTV6aU9INTRhVDdUODd4bVV3YkpvTGttODBURDZJWHMtdkN5MHRDMFFNREpYSTd1NFFsX25vdw?oc=5",
     "date": "2026-11-20"
-   },
-   {
-    "title": "Cover Story 1: Only 3.1% of burned land cover in forest fires within planted oil palm area — Nusantara Atlas",
-    "source": "KLSE Screener",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXpYUmdSLUdFZWwtYUQ1eENTVmxpcVhRSU1pcUp4NTBoWl9leTAyUkFMWV9nUGdrUnNlQkVXNkEyUzdmeVNLWXJXQVpiVDhXbmdBc2hQY0ZKUXVCVVpEYWJBNnM5cWdOaU9VcjJWcElDcGlSel94anYwY2RaNUxTQ0VFcy1OdHNoZWlsclhPVUo3Qko0STFES0dadE9sREptRkR4bW1FQXN5Smd2cVpZQWVlYTc5bGFnUlVDc1kybjdYekRleGdTenlzR0xWc3BNSklDb0g0UnhuSGdUTV9PYmNXbDNlRVEwcnc?oc=5",
-    "date": "2026-11-19"
-   },
-   {
-    "title": "iPhone Sandbox Escape worse_query Puts Wallet Data at Risk",
-    "source": "DigitBin",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGLW5aUlUyZk5OeGlKR0ZyVjZnT1J5ZVprV0s4NElTdnlUeFZtSWtSb3dGSTlPQng1VVpoMjk5T1Q2VU5zOWMyb01aaWM3U2RwVEtJSjdudWJ3MXJ4WDN0Q0RhY3Z2b04xdk1n?oc=5",
-    "date": "2026-11-14"
    }
   ],
   "hengan": [
@@ -253,6 +253,18 @@
   ],
   "kruger": [
    {
+    "title": "Corporate Knights Private 25 ranks five paper sector companies",
+    "source": "Papnews",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ycnZYZE5aMGY3X2lKU2UzRUpuYTVmRV9IUS1tamxaX29ETEJVeF9KaWFUUWhXTmpMMld6eVdIamF2a3FyNlB2am1CZ3pPUHVlVTI3QzJLUEsybTFuUTJVMEc4UQ?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "title": "Michael Kang joins Kruger Products as director, business development, Western Canada",
+    "source": "🇨🇦 Grocery Business Canada",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFBaLUI3NXZwNElNd2h1Rm0zeFBkNXlnckRnTWdzejJnMUtlZ0ZiMTVqM19ReDFGME5QRzk2eHFNOTlteGtGTWNrNVBYS2dKbmQtNWZSSFp0NTgwMW0xcWdQWUpvMzI4amtJMjlrTVQ5UXNKc0Q2SmdlUUdYREhpNk9LSUlqeFVlRHBYNkY2LXlRMXVYNEpmT3JLRldCSERwSGNMYTFFd0ZXX3c2RzEtQTYwTnQ?oc=5",
+    "date": "2026-12-07"
+   },
+   {
     "title": "Corporate Knights ranks Kruger and Domtar among world's 25 most sustainable private companies",
     "source": "Pulp and Paper Canada",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1lQRGloNUYwbjR5R0hZNkQ5UHFqTFFKQWp6Q3lCZThLbWd1UkNqMjZjbG1EVEo0aDNtRXFmd2ZxclQ1NlJmZmNSaUNQdE1rZXpMOU1yVUh1Q0xtWXJxNTA2eDM0Q2diMWhxRWNEOTZHQmVYMnVTTzNHSTBWVWlaSWZJaG1vRjJTSmJNTmxWUG5UaGNURVJ5S2ZMaFlXam1JZUlVLUlPdVpyQVgzcGhJd3ZxSUw2QzJiSGtMS1daNlVJaG1EMlYw?oc=5",
@@ -263,18 +275,6 @@
     "source": "Tissue Online North America",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzNHeTNvZVh0VXlQOU9LazEwRUF6bGNFZkc0ZmdSUlBCenZ0TFA3VXFtcmhSSlNpelprYllhZk9uelFfWXBwYlkxRjFQSXNxTENfaF9WWnNoSHI0emNCbFVtcFlBSVdTZ0RoSUhpbmYxcmQ3T3o1V05ZVWdlNVoyc0ZUM1l6U19WOWJuM3A1N016cnFkTDUtOWF1X0oxZXFXOXlDbGI4UGMzVlQyUU9rVW9PaDFLWHIz?oc=5",
     "date": "2026-11-30"
-   },
-   {
-    "title": "Kruger’s Brompton biomass plant remains idle in Québec",
-    "source": "Papnews",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUUw0eWhXTXhwQl9USDI1b3NGODN0SXgybkpMdWpYNm9xallSVEVBT25aLTFJYkJsYkdSTmNMQ1NoXzlJcGJTcU40MWJkOHljWFc0YUNHOUNjQ0RUcDJSTldRbmtQSXRIbkdwRzI2dEdWQ1IzUHdF?oc=5",
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Kruger Products postpones planned TAD tissue plant in the US",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3hWNFlmek54WlRtOW9sQWZ3X1ZVRVRmNmtVS2RaWERjS0xjcExuTmxWMEJFVlBEdnNEUWNjMnh6T0FCX0Z0b2FMZnM5Rkk5a012LWlJTVVXMERaWDcxOUR4dkdjTkloX3E3N0FuQWpEWm1rdkVkdGo5UVZTYVpqU19ac3FCMlp6dHRHZDAtRU56YTNQOHZMaFJ2Wm9zSFU?oc=5",
-    "date": "2026-11-24"
    }
   ]
  }

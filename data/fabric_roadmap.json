@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:35:20",
+ "updated": "2026-12-08T17:12:40",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -107,36 +107,6 @@
    "url": "https://www.fabric-gps.com/release/f3579085-8c20-f011-998a-0022480939f0"
   },
   {
-   "id": "1f2fe2c0-3535-f111-88b3-000d3a376c0f",
-   "name": "Dataflows - New Data Destination: AWS S3",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "We are introducing Amazon S3 as a new data destination for Dataflow Gen2 in Preview, enabling customers to publish transformed data from Microsoft Fabric directly into Amazon S3 using Dataflow Gen2's low-code Power Query experience.This pre",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-dataflow-gen2-data-destinations-and-experience-improvements/5172568"
-  },
-  {
-   "id": "8ea01c69-98a1-f111-b8db-0022480b837b",
-   "name": "Dataflows - New Destination: Google BigQuery",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "We are introducing Google BigQuery as a new data destination for Dataflow Gen2 in Preview, enabling customers to publish transformed data from Microsoft Fabric directly into BigQuery tables using Dataflow Gen2's low-code Power Query experie",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/a-wave-of-new-dataflow-gen2-capabilities-at-fabcon-atlanta-2026/5172175"
-  },
-  {
-   "id": "9cc12116-6ec2-f111-aaad-70a8a5b194d8",
-   "name": "Dataflows - New Destination: HTML Document",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "We plan to introduce HTML Document as a new data destination for Dataflow Gen2, enabling customers to turn data prepared in Microsoft Fabric into shareable, browser-friendly documents using the low-code Power Query experience. Designed for ",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/a-wave-of-new-dataflow-gen2-capabilities-at-fabcon-atlanta-2026/5172175"
-  },
-  {
    "id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
    "name": "Dataflows - New Destination: PostgreSQL",
    "product": "Data Factory",
@@ -147,26 +117,6 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-dataflow-gen2-data-destinations-and-experience-improvements/5172568"
   },
   {
-   "id": "2650603c-6fc2-f111-aaad-70a8a5b194d8",
-   "name": "Dataflows - Send Email with HTML Formatting",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "We are enhancing the previously released Send Email action in Dataflow Gen2 with rich HTML formatting, enabling customers to create more readable, data-driven emails with query results--such as tables--embedded directly in the message body.",
-   "url": "https://www.fabric-gps.com/release/2650603c-6fc2-f111-aaad-70a8a5b194d8"
-  },
-  {
-   "id": "2f052713-3235-f111-88b4-6045bd006301",
-   "name": "Dataflows - Support for Mapping Data Flow transformations in Dataflow Gen2",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "Mapping Data Flows transformations will become generally available in Dataflow Gen2, bringing the proven, low-code, Spark-based transformation capabilities of Azure Data Factory and Azure Synapse directly into Microsoft Fabric.With this rel",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Dataflow-Gen2-and-Power-Query-innovations-at-Microsoft-Build-Low/ba-p/5189028"
-  },
-  {
    "id": "e7abebd0-9aa5-f111-b8dd-6045bd0194ef",
    "name": "Outbound Access Protection for dbt job",
    "product": "Data Factory",
@@ -175,16 +125,6 @@
    "quarter": "Q4 2026",
    "desc": "Outbound access protection is supported by dbt job items. When OAP is enabled on a workspace, dbt jobs run under the workspace's outbound access policy -- outbound network calls from the dbt job are blocked unless explicitly allowed.Preview",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/outbound-access-protection-for-data-factory-generally-available/5172006"
-  },
-  {
-   "id": "9f3c0884-71c2-f111-aaad-70a8a5b194d8",
-   "name": "Power Query - Browse SharePoint in Modern Get Data",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "We are enhancing Power Query's Modern Get Data experience with SharePoint browsing, enabling customers to discover and select files and folders directly from their SharePoint sites instead of manually finding and copying URLs.This improveme",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/sharepoint-site-picker-for-easily-connecting-sharepoint-data-in-microsoft-fabric/5172133"
   },
   {
    "id": "11c809b6-6563-f111-a826-6045bd0a8ec1",
@@ -244,7 +184,7 @@
    "type": "GA",
    "quarter": "Q4 2026",
    "desc": "See how much compute your SQL pools use, directly in T-SQL. The queryinsights.sql_pool_insights view now includes vnode utilization for all pools: vnodes_used shows how many vnodes a pool used, max_vnodes_available shows the most it can use",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing%C2%A0sql-pool-insights-in-microsoft-fabric-data-warehouse-%E2%80%AF%C2%A0/5172285"
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Understand-how-much-compute-your-SQL-pools-use-with-SQL-Pool/ba-p/5449414"
   },
   {
    "id": "be34d186-0cb9-f011-bbd3-6045bd05dd14",
@@ -777,6 +717,26 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/automate-your-cicd-pipelines-with-microsoft-fabric-git-rest-apis/5172016"
   },
   {
+   "id": "2a543dc3-74db-f011-8544-000d3a3740cc",
+   "name": "Ontology item GA",
+   "product": "IQ",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "General availability of the ontology in Microsoft Fabric IQ item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and pr",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/whats-next-for-fabric-iq-ontology-the-operational-context-that-powers-your-ai-ag/5172145"
+  },
+  {
+   "id": "71757b56-6bf2-f111-84e9-6045bd033c2e",
+   "name": "Databricks Mirroring Catalog Tenant and Workspace PL and OAP",
+   "product": "OneLake",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "Tenant and Workspace level private link and OAP support for OneLake's Databricks Mirrored Catalog item.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/secure-mirrored-azure-databricks-datanbspin-fabric-with-onelake-securitynbsp/5172719"
+  },
+  {
    "id": "dd026247-931f-f011-998a-0022480939f0",
    "name": "OneLake security - dynamic and multi-table RLS",
    "product": "OneLake",
@@ -1095,16 +1055,6 @@
    "quarter": "Q2 2027",
    "desc": "We are introducing Ontology Health in Microsoft Fabric to help modelers quickly assess whether an ontology is ready for real-world use. With this capability, ontology quality is continuously evaluated across three core areas--foundation, va",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-iq-the-semantic-foundation-for-enterprise-ai/5172473"
-  },
-  {
-   "id": "2a543dc3-74db-f011-8544-000d3a3740cc",
-   "name": "Ontology item GA",
-   "product": "IQ",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q2 2027",
-   "desc": "General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provi",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/whats-next-for-fabric-iq-ontology-the-operational-context-that-powers-your-ai-ag/5172145"
   },
   {
    "id": "419cfd8b-face-f011-bbd3-000d3a30273e",
