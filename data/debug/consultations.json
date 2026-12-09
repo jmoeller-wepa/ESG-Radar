@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08T16:51:30+00:00",
+ "fetched": "2026-12-09T19:05:43+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -12,9 +12,9 @@
     "initiativeResultDtoPage": [
      "content",
      "pageable",
-     "totalElements",
-     "totalPages",
      "last",
+     "totalPages",
+     "totalElements",
      "sort",
      "numberOfElements",
      "size",
@@ -27,150 +27,16 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": 17992.0,
+    "id": "18579.0",
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2026)4361554",
-    "foreseenActType": "REPORT",
-    "shortTitle": "Evaluation of the EU rules on health technology assessment",
-    "currentStatuses": [
-     {
-      "frontEndStage": "PLANNING_WORKFLOW",
-      "receivingFeedbackStatus": "OPEN",
-      "feedbackStartDate": "2026/12/07 18:51:00",
-      "feedbackEndDate": "2027/01/18 23:59:59",
-      "isCurrent": true
-     }
-    ],
-    "topics": [
-     {
-      "code": "HEALTH",
-      "label": "Public health"
-     }
-    ],
-    "initiativeTranslations": [
-     {
-      "value": "Оценка на здравните технологии — оценка на правилата на ЕС",
-      "language": "BG",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Přezkum předpisů EU o hodnocení zdravotnických technologií",
-      "language": "CS",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Medicinsk teknologivurdering – evaluering af EU's regler",
-      "language": "DA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Bewertung von Gesundheitstechnologien – Evaluierung der EU-Vorschriften",
-      "language": "DE",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Αξιολόγηση των τεχνολογιών υγείας — αξιολόγηση των κανόνων της ΕΕ",
-      "language": "EL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Health technology assessment – evaluation of EU rules",
-      "language": "EN",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Evaluación de las tecnologías sanitarias: evaluación de las normas de la UE",
-      "language": "ES",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Tervisetehnoloogia hindamine – ELi eeskirjade hindamine",
-      "language": "ET",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Évaluation des technologies de la santé — examen des règles de l’UE",
-      "language": "FR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Measúnú ar theicneolaíocht sláinte – meastóireacht ar rialacha an Aontais",
-      "language": "GA",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Procjena zdravstvenih tehnologija – evaluacija pravila EU-a",
-      "language": "HR",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Valutazione delle tecnologie sanitarie - valutazione delle norme dell'UE",
-      "language": "IT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Terveysteknologian arviointi – EU:n sääntöjen arviointi",
-      "language": "FI",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Egészségügyitechnológia-értékelés – az uniós szabályok értékelése",
-      "language": "HU",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Sveikatos technologijų vertinimas. ES taisyklių vertinimas",
-      "language": "LT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Veselības aprūpes tehnoloģiju novērtēšana – ES noteikumu izvērtēšana",
-      "language": "LV",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Valutazzjoni tat-teknoloġija tas-saħħa – evalwazzjoni tar-regoli tal-UE",
-      "language": "MT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Evaluatie van gezondheidstechnologie – beoordeling van de EU-regels",
-      "language": "NL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Ocena technologii medycznych – ocena przepisów UE",
-      "language": "PL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Avaliação das tecnologias da saúde: avaliação das regras da UE",
-      "language": "PT",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Evaluarea tehnologiilor medicale – examinarea normelor UE",
-      "language": "RO",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Hodnotenie zdravotníckych technológií – preskúmanie pravidiel EÚ",
-      "language": "SK",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Vrednotenje zdravstvenih tehnologij – ocena pravil EU",
-      "language": "SL",
-      "field": "SHORT_TITLE"
-     },
-     {
-      "value": "Utvärdering av medicinsk teknik – bedömning av EU:s regler",
-      "language": "SV",
-      "field": "SHORT_TITLE"
-     }
-    ]
+    "reference": "Ares(2026)6383199",
+    "foreseenActType": "REG_IMPL",
+    "shortTitle": "European Health Data Space – common specifications for the harmonised software components of EHR systems",
+    "currentStatuses": "[{'frontEndStage': 'ISC_WORKFLOW', 'receivingFeedbackStatus': 'OPEN', 'feedbackStartDate': '2026/12/09 17:17:19', 'feedbackEndDate': '2027/01/20 23:59:59', 'isCurrent': True}]",
+    "topics": "[{'code': 'HEALTH', 'label': 'Public health'}]",
+    "initiativeTranslations": "[{'value': 'Европейско пространство на здравни данни — общи спецификации за софтуерните компоненти на системите за електронни здравни досиета', 'language': 'BG', 'field': 'SHORT_TITLE'}, {'value': 'Evropský prostor pro zdravotní data – společné specifikace pro softwarové komponenty systémů elektroni"
    },
-   "openFound": 37,
+   "openFound": 38,
    "read": 300
   }
  ]

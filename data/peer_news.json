@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-08T17:12:39",
+ "updated": "2026-12-09T19:27:52",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
    {
-    "title": "Aldi-Eigenmarke Kokett: Diese Hersteller produzieren das Toilettenpapier",
+    "title": "Aldi-Toilettenpapier von Kokett: Diese Hersteller produzieren das Toilettenpapier",
     "source": "Giga",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1loeXN4WTRwVElpZXY0cWprYktaalNhdTIwckJyaTlobnctQzcwWkRvdTR2NUo2WjJ3VlJKZFdjU1pGZ2dpa0s1NEZQbDl3ODQxT1h6YW0xR1gxMzB6TFNZcmpGU1hkZ182Q2pnd3VFQWJKMzAtc3U4ZkptUG9ocUM2MmpadVU3WFk0RERWUmEzYUIxWTItWThUcEZSNDY2WG8yNktkMW05YXNXNDhwUTlCdjE0cU13djdaLUpzMTRjZw?oc=5",
-    "date": "2026-11-30"
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3pLZHpUdFFvbERka2hnVnMzWThiQmpJRlJaT0FUb3ZtSXBybklJekZKT0RQOTNVWEVURDFQT0NxQjZrTnlheG9ER1JobVQwYkdGVmIwbmF5SHRiTFVFWG5xcGlPQzhxdjZvVnEwTElESWJXU1JrdDlkUHhmcHZkUm9qdzlxdk1aMVNjOXZ3NGlRRzFvakV2TWVLZ0drU1MwcWJ1dDVLMVU0SFh1MjJyenBfWHBCa2FYeGVudm9US0pUOExTVG1OSWR1MUVoUQ?oc=5",
+    "date": "2026-12-08"
    },
    {
     "title": "WEPA & WWF: Hygienepapiere aus Recyclingfasern",
@@ -30,13 +30,19 @@
   ],
   "essity": [
    {
+    "title": "Essity stock: company invests SEK 850m in Lilla Edet",
+    "source": "ad-hoc-news.de",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDAtMV82LUJORkdpVWZXVnZwUHMzR3JnOU44WkNwc3h3VmdHQVJxSmtsd2RDUURfUkQ3Rk9vVlRxMnhIREhaa3dtV3ZrLVl2SlNSelpMdndPbmstT2Q0M3FqMm1mZlN1YllDYWE0SzhZb3lEOFhhNWhPa2tmYnV1ZkxuVGtBNjRWbi1uckt5eTdvWndaSXRhY0l2cTNDMEQ2eW5UUzBaODk3UFJPcTc1a3FTa28?oc=5",
+    "date": "2026-12-09"
+   },
+   {
     "title": "Essity stock: company repurchases 42,850 Class B shares",
     "source": "ad-hoc-news.de",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ1hQengwWmxuRUdmaksxN1ktbUxYWlJzTS1vdEJsbFQtbzNtUThfeHlZTTJjT014RUVvdHFQZjYyenJ4Um5USE16SkpnakwxZFZabTU5SkJ6cTM5UWFULXZsVWFxb3hIaXp5TnNqSno1eFFMYlI3SkRaN1hwWTNjMW5CUEVYNktxZWhOYzJlbTVUeTQ5YjdadHluN3VyZ09JbUVadzduWFJyR08wZVh2WVdPR21IOWVh?oc=5",
     "date": "2026-12-08"
    },
    {
-    "title": "Essity Repurchases 42,850 Class B Shares",
+    "title": "Essity Repurchases 42,850 Class B Shares in Buyback",
     "source": "Wisevoter",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmlKSWRSdkRaM05BbkQtczQzeXV3WWpLYTJ1Sk8tZGY2c3hMU2dMTklTWVRkbFJ5Tnk3Y3k1WThXNVp5aXVOT0VodnJXTDVsQmUzNGRzUE43Tm1xYjdPeDU2b1RoMnU0aW9uRFdBd0IwU2JzbWdmWFY1d0xCS2k4MDd1QW1HdEU?oc=5",
     "date": "2026-12-08"
@@ -46,12 +52,6 @@
     "source": "TipRanks",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZUcGVqaHotbUFfdndPRVlieEtlem5RLXAzY2xHN3dEQlZVYUVGXzc3MzFuV29SR1h2RWZGanJZUFc2c295UWpXS01IMWRHNXZvSmNJeUdVRWhxRkV3QkhPTEFfbWRsNE5yS3BJM2QwVFBEY3RiSEEwT0hjaFlZYWVuZFNtU1FXSlhoMEJnSTltMXdBYmlJR1Z0dEdad1FnUlZmeg?oc=5",
     "date": "2026-12-07"
-   },
-   {
-    "title": "Essity AB (publ) (ESSITY-B.ST) Seasonal Returns Chart - Yahoo Finance",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXRmF0TlhjNHJRaFExWDdUdTl1c2xDZ2pIT2xjQzE0ekVpSldPUk5JUzVSNGkwUmFNdjZZelVVb1ltTHgxTExubmJUSVVsUWREb1lxbjl2MEktdVlkcWlZWW9TUTlrdUg0Um5V?oc=5",
-    "date": "2026-12-04"
    }
   ],
   "sofidel": [
@@ -74,19 +74,13 @@
     "date": "2026-11-30"
    },
    {
-    "title": "Sofidel announces further prices increases in Europe",
-    "source": "PULPAPERnews.com",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTVKZC1QalNVMFFWUENBS1R2elhYem5mUzV6eFl0Rlk5dnI0TVN0ZXhudjRDRzFMcUQydTNDZXlITUFudkVyeTF2SFl0Nno0NFg0Z1BKRlJYbmI4dVZUVXBYWTBaOVZ1Xy1Cc253dV9fNUN1d1l1dW1lb0JUdTJSTXlxcVg5dzIwQkx3bkdsaEZiRFF0bVdYaw?oc=5",
-    "date": "2026-11-27"
+    "title": "Sofidel announces double-digit price increases across European markets for 2027",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3NiNktWa1VuZVpHTWx6OFNpVjY5VVF0YWFFdTV3OGZnNy0xVHdkRmRpcjl2eDNwdm96N0N5bzlnQ3doVVRfYUx2T0p4bEtjRWVhRzBFTFdWc0h1Z3otQmdGV1J3VWtLZGpNZXVZcXdKaDNLUjBLX1d2UG84dTl2dmtHd0hlWWFONkthM0FfRE5SenpwMzlVOEs4VlFfaVlUODJaOEE4eFk1emFHUE9UMHFZeHRmTWRD?oc=5",
+    "date": "2026-11-26"
    }
   ],
   "metsa-tissue": [
-   {
-    "title": "TENTO recognised as Slovakia’s Most Trusted Brand in the Paper Program category for sixth consecutive year",
-    "source": "Cision News",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdjZsWUh6U3djdGdqb3JFYVFSanJhSEgtUUYtY2RwSlo0dVBHMi1MSVpWMkNqWFh4eDU3ZXR3ZG14ZWJWclNYUERoOVFiMjdiMVlVWDAxb1kwOE9lR0xLTlVTNzdFMW9OeVFUTm1FdEJpSFk3MGo0T3ktZkZRbTN0WHVwSFBVVnFxa0JxdTM2NkRMQVpSd2picVhlRHFGWExnVVA0N3hQYVpNLTV1WkdJaTJ3U3VhbEU1M04zaVZucE9ZQnpCd1hHaHdjajlPMUF3cko2WV9GMXBhcmZnS3hhUg?oc=5",
-    "date": "2026-11-26"
-   },
    {
     "title": "Metsä Tissue abandons planned 240,000-tonne Goole tissue mill",
     "source": "Papnews",
@@ -104,15 +98,27 @@
     "source": "METissue",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDJsTjN0UU81dmVKV2hOZmVUMDc5d2RFaU5wMkoyY1FYVGxOQVJSXzBKMExpRWxwY1VpNjBCeEFnNjNMemtCNkNxWDhZakRNSllmcmhQMTFnWklsYXhpT0tVMEpHaE1iOW5fRVJSbTczQkNRZVpuOFZIUXNiQmpXT2kwS3pEdFlUTFdSVnAxYmFJOEh4OGc?oc=5",
     "date": "2026-11-14"
+   },
+   {
+    "title": "Metsä Tissue abandons plans for new tissue mill in Goole",
+    "source": "EUWID Pulp and Paper",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGZVcUNfcUhqdjNOYzhKcmEwSlZlcy1vWDJydm1SYXNpWVdPbk1LbVdHaVRVeEs2Z21PT3JMcW9HdWZRUVBHak9XWjk1SWduMC0wM0FxVXJSOE1CVzlBcFNKSUFzZzhfWnYyUEFaQzJKQWxEV0V5MHhGM1JYcE5wNElPN0EwUzhFZHQ5eG9kbE5lQ2pfdExfTWFUWVNOZTBfTnNB?oc=5",
+    "date": "2026-11-13"
    }
   ],
   "lucart": [],
   "kimberly-clark": [
    {
+    "title": "Kleenex Professional refreshes facial tissue packaging across its portfolio",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2JYRGhhZVUxcWVUeERTX1pfcFhoR090NWNpaGYtUXBjR29IMDhfSXRKYzhxN0FxU3V3d0xKbFFxV1p6ZzBlcjRGZ1VpQUlNSlhFSzgzbFNKNG51MWZOdXlRY09fVl9JX3lwWUF2ZXYzVXBSc1Z1dHUwMVBCdjN6Rms3bUxpM21uNFN2V0Ytc2xPb0tRRG9ySjdXY01aUTd2YWxVRjVPeEJfSzd6X0RiRUxYWQ?oc=5",
+    "date": "2026-12-09"
+   },
+   {
     "title": "Suzano X Kimberly-Clark Introduce Arbex",
     "source": "Supermarket News",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2dqc2E1cXhHM1FETGluVm16T25NZ01RX2c2Skk0LS02S0NPR09kbUVqM3NRTVdSUmZDSUZyTmVQSFU4cnRYWjVuYUtxOUsxS2dtT2Z3dlh6d1BmNTJfYjM0R05uNjRWaGVIajVoMDhNMERmQko0cmQ4akphX1NrRTlfbw?oc=5",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
    },
    {
     "title": "Kimberly-Clark expects to capture 80% of Kenvue cost synergies within two years",
@@ -121,50 +127,50 @@
     "date": "2026-12-07"
    },
    {
-    "title": "Kimberly-Clark Corporation (KMB) Stock Price, News, Quote & History",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTngwV3E0MFU5VjBUcUlkMDd6ejl3LXA3c1BTVXJVaXlaMGgxamgzMDBOZTUzUUo3TVBBMXZYejRKXy1tNlVrOWhBeG80cVFE?oc=5",
-    "date": "2026-12-06"
-   },
-   {
-    "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027? (Dec 6, 2026)",
-    "source": "www.sharewise.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2lGTGlYVF83aXM2QTJNNmw4bi1fZG93VUdGajlBRWhzQmw1cGpwZzdrX3Mwa2owZ2VWWGhJMFFsVEpQc1JySG1QQmxCWVNTRWdnMk5xTno3R2FxMkEtZk5aU0s4SWJ0TV9aSzFydmFmRGxXREtTYzAwU2pNenNMZUE2RHJSekZUOHlDbUtnTEFfbDFGOEZ1VE8ySnJBOG00MHhfalR0bzZlRVF6WDVCQ0VWN3ktNTFselVvS2FfMUpkaFBPZHFIRGhINm13Q1U?oc=5",
+    "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVZ0X1B1dmhiS2MwZXM1MUc0WVNWeWJjR1dNOHMtVWI0ajhWWjdvY3ZfdnlweXNNS0F2T3NTNkNmR2xKajE5X3dxcExkb0pWU001MTNVQnZ5djZPVElqTS03MkZNQzN0TUd2TlNGZ1o2U2l4SGc5M1EtUHR6V2RlZURKZXdpbWJtNDVPR2UwVDVhb2I1TU9IanBfdkVlNk0?oc=5",
     "date": "2026-12-06"
    }
   ],
   "pg": [
    {
+    "title": "Downy and Meijer Commit Another $100,000 to Operation Warm, Powering More Winter Coat Donations in Grand Rapids and Cincinnati",
+    "source": "Procter & Gamble",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZFBKRXM0RXJiRVJ1WkFicEMtR085NFJIZHNCS1BYVUZNb3ppV1VqblVBM0lHd05FakloMHNaN0NhOG91d3k2SUdzaGlwQ0RDTm9oTGp0Mk8tWjhJRDJfYkN1UFcwQjBEdHZEVUt3MmN2MmpJMEdyLUYyMi1SUnBVYmkzOHhldjRPVHJZNDJsZ0hfUmxHcVhQM0FZTURXMS1LU3RMVFF5YzM3YkppRV9raGJma2V5bW5MWHh2eElicDI5SDFvSmRna09qUlNtREROd0wtN0haTjRjQ3RsYzdSQ09XcmVtUlVxTWRBWlo1eUhuZHZoZE5SXw?oc=5",
+    "date": "2026-12-09"
+   },
+   {
+    "title": "Build your own sustainability messaging assistant in five steps",
+    "source": "Trellis Group",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WUlUzWkdyV1NKY3VDOUc1Nnd3Qm9wMC1PaXJ1SWxuajNZVFQwTmU4cDRlNjFRU2p0dERneGwtTEY3RFVrTmtYZXlnRnhkaTFEckJodzRiN0k4ZlJqZHpCQk1fQlFMWTk4UXNwV3NpSVNteEVpenI3bC1DYVdBTWs?oc=5",
+    "date": "2026-12-08"
+   },
+   {
     "title": "The Procter & Gamble Company (PG) Stock Price, News, Quote & History",
     "source": "Yahoo! Finance Canada",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EQ0RfZHRkYzVkZTRtX2g4TXQ4NGNXQ2MzeGhkTTA4Skp2WWd6YlJ6cHdQQ2RHTzdGcE5RMmZHd0ViSnp1WVJGQm5GQVc0SEE?oc=5",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
    },
    {
     "title": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
-    "source": "The Motley Fool",
-    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQUZQR3ExSDRtSDBoY1Fid0d5U1RHNk5fcjhDbTYxUzlyTFBDcnlkM00tWHFHMGhSTW4tRUVLVW5uamRlR3o5ODY1OS1Eb1JjTVNGNXBJVU1kbTdvZGxOVjZ0LXk4TDN3WnVnNm5WZnZBVGdRMjEzcWl6T0hOM2FWVlRScWFxeDk5aWN3SGhsTEVtbHdMR3YyaTU3cm9BWDZLMWdybm9tME5oR0NIRUZfZGJxX0FEVnZZZEVqVWVwS2p6VGtWVklpc3BCQ2l4QWdvbW9rLU45cC1aZlNkR1JzMzk4Ul9wb0QxNEIxcHpOS3hlSk9VQ252OFZnNjUzdzNO?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
-    "source": "The Globe and Mail",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRldKakNrTk8tb3dHeWh4OUhjX05qOXZFSHdQNFdkMnpES01OWWlEYjM2WGdsNzF1d1dHTjdlU2NsM1k3SVEteE5XWHFyTnIyeEpOVjFsLXNmb1hHYTFXeENRRk9fU2kzUXYtY1FBRlFGRjU2eWlaOXl4Mk1BUk8yQXFfbUc3WFpFNmJUQnBzVFJyb1I3cndpMi1qYjVTaGFfOF9qYjhTVGhKYl85WlBpTDZadF84dV9JeE1QNlk3ZjNTSmZMcWVVV1hwLUs2cnZjZ3duYTc1RQ?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "Fabric Conditioners Market To 2035: Growth Driven by Convenience and Sustainability - News and Statistics",
-    "source": "IndexBox",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSXZBMTlPNE1kTlYxdFFoVXhzUGJ6OG5WUWc4RkQ2S0lKZEVSamZqWHdqNndwcEtvRHVqSGtENHh3bGZ3RUNUQjRhd01jV00wdV9yYUhHTU16Nkk3bFFHS200NThvNDFTMDFzV1NORXhscElSNW9HemhEMkFvQnZXVFdwS04xdnNNT0QwNFRHV2UxcjIwWkpuODlRbzdCUW1tQTFNeHVLbTEzLU5rVFdfMWVjclhKN0VpOWp1MUpteXJDNHlreWhDNFJyMGk?oc=5",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjVKdHRFN3NpMGNjNVJJUzJkMW5LaEJLY2xEMUpyYWl1TzFjWUIzcXc4Vy11akVZc0xlR3FwWUJha1hITzRadlNRbEEzUE11WlJyRmZJM0pULWRuclZVMmJReDF1Sk9DY1haRGpycjFQRnU4TVZ2c1Zkb3M2ODV0OEFHeDVacXhlMGxXSUcxMnVoWGJRalgzOVJwUDhzUQ?oc=5",
     "date": "2026-12-07"
    }
   ],
   "georgia-pacific": [
    {
-    "title": "Taylor County fights to rebuild economy after losing 650 jobs, surviving 3 hurricanes",
+    "title": "ON THE ROAD: Taylor County fights to rebuild economy after losing 650 jobs, surviving 3 hurricanes",
     "source": "WTXL ABC 27 Tallahassee News",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVkZiZjdHQmFFajh3bFI4ZlZYY3VSTHBTZVdNVXh5UUNlVUhxY1pzc2JmcnUwYUtfaDMxYmx5dFp4aFlrZzFQeGdZRGYwZnpHcXMtQ3pBdW1PMEJVQmlscHpxdG5uWGsxUXdhUmxvc2luOEp5YXZhczNLa28zQ1M5M0J4d3M2TDFqTmJWOEUyeDlVNE1Edm5oR2pVcHU3cmxvM2V6NlZPbHlkbzFyR0ZNaXNhakhQRW8wZnBIbVpmY2NYQThpRzdtdmF1NklaM0xkTmwwNTVyVk9uNWp2RWF0MmpqdDJmLTZSQzc1Uw?oc=5",
     "date": "2026-12-08"
+   },
+   {
+    "title": "Georgia-Pacific appoints Nate Medina GP PRO president",
+    "source": "Papnews",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qTTkwRk9YRndobkc5SkFBNVlVbGxyNi1uT0Fzd3VremZ3Ul9EQUk2SUh2N2RhZS1MXzBFWktNd3BkOXdiWUozS3dJNDBvRWpEZFMzb0VkNW55RF9OUDE4U2V1cw?oc=5",
+    "date": "2026-12-04"
    },
    {
     "title": "Georgia-Pacific appoints Nate Medina as president of GP PRO",
@@ -177,21 +183,9 @@
     "source": "Georgia-Pacific",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81T1hOd19heVRYVFp5eE1oNDJhR2pzN3hmUFMtUG5yZk1MdVozU0Zpekp0eHRRXzhacy03a3Y4YlZsWE92RmhTb0pJVFBqZFJSbTYyNEk3WE9NY2h4cEViR2h6azg0Z2NuaXVoN1JxVlVDY1BXM1JRRF9nZFFJdw?oc=5",
     "date": "2026-12-02"
-   },
-   {
-    "title": "Georgia-Pacific Demolishes Structures at Former Foley Cellulose Mill",
-    "source": "METissue",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUGs5Ujl1UGIwbTlIZ01PTUNNVzVhbTRfcUlpQnNJUl92MTAxMzdfOWw1TXBzYTEyXzFjZ2dWbXJHdlZtLUZ4T3JtUF9vOVNzVC1rQ0lRMTFRcjhZMU1VMGtwZkIxcndlZEt2d183azZLeVBvdUp2T21lMEp3cFNlWHJIbHdseHR4cDh6cDRJcmpOdFJGX3NWWU5PWFlQUGc?oc=5",
-    "date": "2026-11-22"
    }
   ],
   "app": [
-   {
-    "title": "WhatsApp Adds Cross-App Group Chats in Europe: What Users Need to Know",
-    "source": "TechRepublic",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpETm9tXzZzS1pSa2prTDkwNjJURDNMZFJ3anhhNk1IT29KaERaQ0w5YTZnQ09VcE1MOGoxWWRTbUdHTVJIQ3dPZVM0bk0xOVdEdml6MVZXWW9iQndGaGZHbTZRWnNleC13QjhPa2c2NnJjX1BfT3U1X2EzUmFLQ0lUeFNCSjhadmc?oc=5",
-    "date": "2026-12-07"
-   },
    {
     "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
     "source": "Egypt Independent",
@@ -199,25 +193,25 @@
     "date": "2026-12-06"
    },
    {
-    "title": "WhatsApp launches third-party group chats in Europe with Balsio as first partner",
-    "source": "news.lavx.hu",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlhlS2F2d085Vk8xRWtMUmVlYVp5MXUxVVZUTk5EdGZLbTFxZ3NBVDN0UFI3LUVCMzVIR2NxRW9XYkdfSDZNU0tMbTdGcnpvY3dPTzFBODRVUmgyLTA4SmJJWTNVT3A2akhPMk1GbVUtYVpMMXd1Z2FnYVZpVnk0Q1JuWV9DcHZrRnFpclZTa0NHdE1kbDgxekFFVWR1ZUk2NnVfQU01U0tXVjZrUkE?oc=5",
-    "date": "2026-12-06"
-   },
-   {
     "title": "Indonesia's Pulp Industry Risks Reversing Deforestation Gains",
     "source": "Nature World News",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTDZZUWhNNEVSb3pqNEpHOThjZFlEZ25zVnVSdDdZbUctRWlUbTRhLWRZNk1WQmtySDZyXzVDdk5DTmhLTG5ZbmxQTjdKQmRzY0puUDUyNWpKNTBDTElBSWJTeF9oU214aWl1UnROb094SHZ5ZnJuQWFBcTdjTHF0SXBFM1BvNHBsVERnWW44RndlaGI1X01La0ptXzBoTUpSVm9BY2dINVoycGhJZnBDRTV6aU9INTRhVDdUODd4bVV3YkpvTGttODBURDZJWHMtdkN5MHRDMFFNREpYSTd1NFFsX25vdw?oc=5",
     "date": "2026-11-20"
+   },
+   {
+    "title": "Cover Story 1: Only 3.1% of burned land cover in forest fires within planted oil palm area — Nusantara Atlas",
+    "source": "KLSE Screener",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXpYUmdSLUdFZWwtYUQ1eENTVmxpcVhRSU1pcUp4NTBoWl9leTAyUkFMWV9nUGdrUnNlQkVXNkEyUzdmeVNLWXJXQVpiVDhXbmdBc2hQY0ZKUXVCVVpEYWJBNnM5cWdOaU9VcjJWcElDcGlSel94anYwY2RaNUxTQ0VFcy1OdHNoZWlsclhPVUo3Qko0STFES0dadE9sREptRkR4bW1FQXN5Smd2cVpZQWVlYTc5bGFnUlVDc1kybjdYekRleGdTenlzR0xWc3BNSklDb0g0UnhuSGdUTV9PYmNXbDNlRVEwcnc?oc=5",
+    "date": "2026-11-19"
+   },
+   {
+    "title": "iPhone Sandbox Escape worse_query Puts Wallet Data at Risk",
+    "source": "DigitBin",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGLW5aUlUyZk5OeGlKR0ZyVjZnT1J5ZVprV0s4NElTdnlUeFZtSWtSb3dGSTlPQng1VVpoMjk5T1Q2VU5zOWMyb01aaWM3U2RwVEtJSjdudWJ3MXJ4WDN0Q0RhY3Z2b04xdk1n?oc=5",
+    "date": "2026-11-14"
    }
   ],
   "hengan": [
-   {
-    "title": "Sze Man Bok Net Worth",
-    "source": "Celebrity Net Worth",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGdpMG9PMEU5WVBxbEJza2FocDZVS2FUX0Etc3kzWUwyNElxdk5hLVE3Tk5vbFRHazB3c2VkM0xLZWViSTI5N0ZFRjFSdUM4bUFmbm9GaVExdVNzOEs4dHFqWVdsbFM2ZmRqODZkc0lLRks1LUlyQWF2emN5aGo2MjZ2V21URUI1XzluQzQ0VmRoZFZPYWZLX0Y3b19jQQ?oc=5",
-    "date": "2026-11-24"
-   },
    {
     "title": "Did Chairman And CEO Merger Just Shift Hengan's (SEHK:1044) Investment Narrative?",
     "source": "Yahoo Finance Singapore",
@@ -245,10 +239,10 @@
     "date": "2026-11-20"
    },
    {
-    "title": "Guillermo Turner tapped to lead Chile’s Salmon Council, replacing Loreto Seguel",
-    "source": "SeafoodSource",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdDgzRjlUTXlzOFBpeWlSaHZnRlB2aWlYcldndGtGNWZwY0hCUGFncnRXdEJUbGs5d0xmNUdOYlFmUDh5S3ZfOGxWV1BfbjVFOXV1SmZqeFZCRnk2TjhWQnI5Wnhka2pselBxbXVFQVI5NXltY05LOEo0ZU1EWHFaT0pZVkZHbnZJZFJOcWZhMkRwU1hTWkR6SlNZTUdwbjVfTm9NQlA1cWR2a002ajUtN1JoRQ?oc=5",
-    "date": "2026-11-12"
+    "title": "EMPRESAS CMPC S.A. (CMPC.SN) Q3 FY2026 earnings call transcript",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDRUUkc1V2JIN2UyZDZPa3V2RlBJZmlHWnVmUnJ4VzFUZGNkMHBxZk1zMDFqZkVZYng0bklSNGs5V0hnUjlGQ0hKMUVWcVlDUTJCZDk1VzJIekgzRmd1TkhPSl9QTkVOTlpoRWtGV2pCT1Nrb0JFX2VocGJJdFdQa1dPcElIdkU3NlJhbWdZbzBDSm1w?oc=5",
+    "date": "2026-11-06"
    }
   ],
   "kruger": [

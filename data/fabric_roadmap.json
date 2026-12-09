@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:12:40",
+ "updated": "2026-12-09T19:27:53",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -64,17 +64,7 @@
    "type": "Preview",
    "quarter": "Q4 2026",
    "desc": "Query Templates are parameterized example queries for SQL databases and Semantic Models that teach Data Agents how to answer common business questions. By providing trusted query patterns with reusable parameters, Query Templates help agent",
-   "url": "https://www.fabric-gps.com/release/04b9f8e4-acac-f111-aaab-7ced8d70ff57"
-  },
-  {
-   "id": "f4f6862a-e001-f111-8406-6045bd00f798",
-   "name": "CI/CD: notebook resources in git and deployment pipeline and support for API",
-   "product": "Data Engineering",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-notebooks-resources-folder-support-in-git/5172099"
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Query-templates-in-Fabric-data-agents-Faster-more-consistent/ba-p/5462763"
   },
   {
    "id": "f0f360ab-3350-f111-bec7-6045bd00fc61",
@@ -105,16 +95,6 @@
    "quarter": "Q4 2026",
    "desc": "To enhance security, we aim to prevent the sharing of Microsoft account credentials across collaborators. The new connection-sharing model will encourage each collaborator to sign in with their own Microsoft account.",
    "url": "https://www.fabric-gps.com/release/f3579085-8c20-f011-998a-0022480939f0"
-  },
-  {
-   "id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
-   "name": "Dataflows - New Destination: PostgreSQL",
-   "product": "Data Factory",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "The PostgreSQL data destination in Dataflow Gen2 will become generally available, enabling customers to prepare and transform data in Microsoft Fabric and publish the results directly into PostgreSQL tables using the low-code Power Query ex",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-dataflow-gen2-data-destinations-and-experience-improvements/5172568"
   },
   {
    "id": "e7abebd0-9aa5-f111-b8dd-6045bd0194ef",
@@ -385,6 +365,16 @@
    "quarter": "Q1 2027",
    "desc": "Fabric Data Agent supports service principal (SPN) authentication, enabling agent-to-agent scenarios such as Microsoft Foundry calling a Data Agent using an SPN. However, SPN-based access is not currently supported with Row-Level Security (",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Service-Principal-Support-for-Data-Agents-in-Fabric-Preview/ba-p/5181634"
+  },
+  {
+   "id": "f4f6862a-e001-f111-8406-6045bd00f798",
+   "name": "CI/CD: notebook resources in git and deployment pipeline and support for API",
+   "product": "Data Engineering",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-notebooks-resources-folder-support-in-git/5172099"
   },
   {
    "id": "f5495e72-de01-f111-8406-6045bd00f798",
