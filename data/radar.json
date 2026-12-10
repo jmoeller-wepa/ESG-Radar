@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-12-09T19:05:22",
+    "lastFeedRun": "2026-12-10T20:58:57",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -33967,6 +33967,1564 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOEYwdXdVd2hOZDZLaXZvVzRMZG9iTklUMXdWS0NzVmlPVGpIT211STdOS194dzY1NkNscklTODdGUko2WS10UnJFZDV0QjB4WXJYM2hpRzR3LUY0RDV3c3VUZFI2V2dJY0lYNnNwTnItUVpJb2Z4TndnRTR2RkNndXZZM3JrYnFJUnIycl95WXhXaG5JcmlxZl96ZHJ6ZVZvSTZ4SWJNYVZwWWloZmxWWjg2NC1rODlVTTd3bkNnVG1xR1dheFdFZkExSFQ4NnBPWVRBVnJXV3ppdExTMzFjeF9DNXpnX1E?oc=5",
       "origin": "feed",
       "added": "2026-12-09"
+    },
+    {
+      "id": "feed-84b41e3b58",
+      "date": "2026-12-10",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Work has a new rhythm with Claude Duet",
+      "summary": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9567689201",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "The political economy of multi-agent governance",
+      "summary": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-7f620094f3",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Find and build on artifacts your coworkers share",
+      "summary": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-dda5784839",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Keep agents working while they wait for tools",
+      "summary": "Keep agents working while they wait for tools",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-550e879ddd",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt"
+      ],
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-e76431827b",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt",
+        "Codex"
+      ],
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9487813611",
+      "date": "2026-12-10",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Hand off more to-dos with new connected apps in Gemini. - blog.google",
+      "summary": "Hand off more to-dos with new connected apps in Gemini. blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdGh6V244NmI1MkpfdEk1c2FJR2tJd3RRM0hQang5VkpLeV9WSGJnTi0ybjhEdWZlRlRKZTRZelg2VHJDWmlKNmpjOE5ibVhtRjRyd0M2akVZZFk3cllEYXQ3dDc3WkxXcFFRWVc3Z0d4YjdXYWNDMEstZV9XQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a72ac2bbfe",
+      "date": "2026-12-09",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Raising the bar on quality in Gemini Notebook - blog.google",
+      "summary": "Raising the bar on quality in Gemini Notebook blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFF5dXJteS13YnBhZkdoSUkwRDdCZHdsOExacTlNRVpnMVF0YmpZbzIyR282NFJtQWlnd191LXBkRks2bmhUSWdENUVtZklIUGVjWGZ5NnVjZDVjQjBGUGdIamdIQjFMVC1iMWtISFl1WFBJZ3V4M2duc09Nb3pmM1VEdmZkTHFqMjFkY19FMDNWMGhUZ0dTeEtDN3J6TkFseGc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a1d0506d75",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "forests",
+        "reporting"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [
+        "ISSB",
+        "TNFD"
+      ],
+      "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
+      "summary": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss&utm_medium=rss&utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-c13a72c915",
+      "date": "2026-12-09",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Now endorsed in the EU: IFRS 19 Subsidiaries without Public Accountability: Disclosures and related amendments - EFRAG",
+      "summary": "Now endorsed in the EU: IFRS 19 Subsidiaries without Public Accountability: Disclosures and related amendments EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORFpRb2FfYnBPdWtLQ043c1Z1azdtbloxZ0swdzVLSkg5XzdCOXduMlVwazdhOUxQZjlKTG51SHFDVG5PeWR0am12NFhrLWU2SW9xakswdWRDcVc1aUNVMFUxYWx6U1VpR0hzUENRMFFFTTlFM1RlOTcxWkFOT3NKcnlsMkVPWjA3cUpzMkVGUU9uMGVGSkhUbzhqOG5RSUc2Ymx3bFgzcXVscDB3YmdHWXNxc0R6TlRpTXExbmVRd01FWW9xZEFLZlh5YnpYY1RxOElNVHBTc3lhdWhISmc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-70cf705194",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EFRAG FRB & EFRAG SRB Online Meeting - 15 December 2026 - EFRAG",
+      "summary": "EFRAG FRB & EFRAG SRB Online Meeting - 15 December 2026 EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVloMUQzVDNiRzFNbUZFR0hZODZTWEVEd1Qwd3FLVXpwNXRnNHVCeDR1eHp1QTRIUldTWnc1ZElsZVdKb2UwSjFCM3dpdV9ETzJVeXRub2FpX1hiX3RkUjhsQkJEZHQ0WHJlZnBMdHhyOHM4NkkyOVdiM3FwOExQLXVXYXg2UXRhOWpMUWt5QlV4VjRZN2EwbTJ2empUYnJmTkxBbHBDVmJXaGt4aTlPUG53?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-6339839153",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "European Parliament to Weigh Vehicle, Emissions and Trade Measures at December Plenary - Wisevoter",
+      "summary": "European Parliament to Weigh Vehicle, Emissions and Trade Measures at December Plenary Wisevoter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrial emissions & BAT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTlSV3V2YmlmSnd2bUZQWlhUdGt4LW1sV2RTMzdyNk9NeWpuY2twLXZOWDhNTlM2dmo4QlBvQWRoeG9HLVVCdWVVLWowZVNfMVMwd0pkcWxQSFFJeGtNM0dWOWhST3dIUkc4b3hEeUhrNDFpck50MnlTTFhCTEZMdzRGZV96Nms5QWFkTHZkU18?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9898b6d59e",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Entlastungen für Rechenzentren durch EnEfG-Novelle - CMS.law",
+      "summary": "Entlastungen für Rechenzentren durch EnEfG-Novelle CMS.law",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQak1pVzBqZWhCZU5SV3dQNUt1aXRpSEgyRnNaOHlUeGs1VzM1QTh2dDBUUFR3ZGF1QmlBQklHSWlmZjVNYjRxd1JQMWtMQjM4VUQ4WURLMjlQcVVNYVdZUkJQc042aFNsRmN0OUdYLTUwYWphcEZnRmFJVmdGLXozYk5DcHZjM2RYLVBtZThvaGx0dmxxR0ZTNG9LOXJBZDZxd1VFUWR0RnRWcTVuNTVVbVIwb3BEV0hGR1dkbVBB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-3d595e4fbf",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Strompreiszone: Länder wollen Deutschland nicht teilen – was heißt das für E.ON Aktie, RWE Aktie und die Netzbetreiber? - AktienCheck.de",
+      "summary": "Strompreiszone: Länder wollen Deutschland nicht teilen – was heißt das für E.ON Aktie, RWE Aktie und die Netzbetreiber? AktienCheck.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEFBdVBzclNpMEVBV3NQejVSVzk0WmN0eXM1NWtzTmtZZm9qVk1USmwwWXotU3FhTTZMWkVWdDNPQ09GN0ZHeEhkNDc4Q1hFd1k4Z3F4V2UyZ1hJaXFFM05wa0x0bG8tbE54enFwSFU5S3QtcXZkZDg3U3ZubDViczlpcUdNemU0eDloMlY2b1paTVNkWEZmZG51LUJtX21SaUNmWHc5UWpCR2RkWFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a3955e9118",
+      "date": "2026-12-09",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Bundestagsausschuss billigt Energieeffizienzgesetz zur Entlastung energieintensiver Unternehmen - Traders Union",
+      "summary": "Bundestagsausschuss billigt Energieeffizienzgesetz zur Entlastung energieintensiver Unternehmen Traders Union",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOU5MT2sxa3dSY0pQZ2g3QjZtLVZ6SUx4dXJ0dFJIQk9DbEN5bVJOc2o4WUIzaUlnLXQ3XzU5R3ZFQi1SejRYdkdGZ0ZqUVp4WkdnTm1mUjg3cngtSTBfU3g5OHotV1hMeEFLZmhrQXkyeTYycXlsalRkRjVRTmNxN1VXQWtna1k1U3ZkUkRaMHNDWG13cDdrOG5kY08zZVZUX2pIVTNDWHhjT2s?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-bab33eabab",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Missouri higher education board approves plan to shift state aid among public colleges - Missouri Independent",
+      "summary": "Missouri higher education board approves plan to shift state aid among public colleges Missouri Independent",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPLWdpMGZpNmtsVlpSaXRkNlh5TlZmMFpjb0lXak9yWWlvZnBiRlpRb2I3VGs4Z3hCMm1Rb2VKZmJYN0VSdTRPX2xNdE1xd09Ta0QzV2FjMGx2Y0R5RUFrTzAweGVCdl9MelFLZmVoZG50T2tleHlTMnh0WGhWU25nZG9DMVhJemdJRHZjck85Z1l5LTh0QVUtT3F3M1kydlJpY3RzeV9ULS01RHlEOVdQLWVVdnNnZEhTT2lmWkFyTW93ckdlRkROcmR3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-0fdf03a85c",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "France’s Nuclear Revival Tests Europe’s Approach to Energy Sovereignty and State Aid - EU Today",
+      "summary": "France’s Nuclear Revival Tests Europe’s Approach to Energy Sovereignty and State Aid EU Today",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaEhVQzBrMWNJM0hJZlE1V2hIaHRqLUxLSUdFZUpGT0ZyUUxPaEV1QjUxcGZFc0tHYXJXSzZkYzI4YmhNYXdSU2JRNTQ3SXRKN0xZYlc0UE93TE5heldONjNlUjZYdS00Mld5Vm5MSmZ4cnF1aUg1aW05SmhpcnhfbVJCSQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9e906e9417",
+      "date": "2026-12-09",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Horizon Scanner: Energy Planning Infrastructure And Construction December 2026 - State Aid - Legal 500",
+      "summary": "Horizon Scanner: Energy Planning Infrastructure And Construction December 2026 - State Aid Legal 500",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHpOaExxYVp2SHdVSlJfZ3ktQjROS0JrOWZfN1hCcEtrUUpFTVVkU2hEUW5MdkVNcVR1bVJfLUFNNDJWbWFYcG1QMEU2WU9mNXN3bkRMelZUY0N3TzlySWd4MTFSUlBVa1hUTU5ETG53RmR5MXBjUDhzVEVDV0pWcXdSNlc5NHJGdXM3bGFhUUdGaUEtMTdyMHJXSlhZMmU1ZzJhZnRSTGtJdUZNQ2h1bnNic21BTVBWV1RiZER3Nm9JSlN6aEp4WjUtN1I2RVVtblg5R0k3S3FjYWMxa1Vyc09ER01WSFU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-dc7f0cfb5e",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Pol Gibert: \"If state aid for the electric car were not to continue, we would activate an equivalent resource from Catalonia\" - The New Barcelona Post",
+      "summary": "Pol Gibert: \"If state aid for the electric car were not to continue, we would activate an equivalent resource from Catalonia\" The New Barcelona Post",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaXA0ay0xVS1BdmJrWVc0V1Z0ajNGV09hcHFSbWsxcDJCdWJIdUlCajNlNW5EazQzMkNRbC12SmhqcUxvWmlMdXRsb3RRWFQxdW0xeUpqZThYYm4wUkxCQnZLREtwbUVaRVhzUkdTelVMUFExME5mNkUtNnVxNjRqeUtvYno4VmgyUTF2MUhaS0dEVjV0X3BkU0JJMA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-fb7c44533d",
+      "date": "2026-12-08",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Land lease signed for $1.5bn green hydrogen-based iron project in Oman - Hydrogen Insight",
+      "summary": "Land lease signed for $1.5bn green hydrogen-based iron project in Oman Hydrogen Insight",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSzluLTV3VkFZNWpZYXVLUk80UEphTUhHY0wwbllVR2RhNGc5SmJYRkRJazBveVl3aEltN1JzTEVUM0hPOHg5TjUyaUJMeXh2dEpfSGNXbWxhVlF2cjRFbnVQNlhtZTY5RXdLWXdPbng2bFFTQkY3dWs1SW9JMXBsTUpEOTh6THFYSWxvelp1QnA2QmpIYWhtZ0xfaS1kNU1iaWhpU0Q0TFpHVDR0c3VNNDBJcGh6NmpFeHVheFVlM29mQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9dda29fc73",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Belgium sets date for relaunch of 700MW offshore wind tender - Splash247",
+      "summary": "Belgium sets date for relaunch of 700MW offshore wind tender Splash247",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHc2UGhzenNfaDQzSjFzMTdYZUNkNHVfTHpQMXdOTzdydHUtOGQ4Zmg3eFo3QkcwNzYyakZPR3NHY1FsbDlWWVhSMmIwMUtBM1VvbWRtTUJ1UUg2RlRoMTBPTTExMHBwSlVhd0xGVmlWVTVEeTV4ZHloN09ZclpsVFFqWEVCcXVSU3I4?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-c551a8afc3",
+      "date": "2026-12-09",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Sarawak polls: State aid continues regardless of who voters pick, says DAP’s Dr Kelvin Yii - Malay Mail",
+      "summary": "Sarawak polls: State aid continues regardless of who voters pick, says DAP’s Dr Kelvin Yii Malay Mail",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNm1uZlpGMXNZZmJJUDJBNUQybVkwYW5vNk1ON0M1ME83QS15VEtDLXp4ZFNBVWtiRTcxQl9GaV9GR1FpRGtiU1lUTnVuTmF6OXNpSG9hWHdWWTBjU29IYWo0WHdQWXJmMkpCaGY1Q0tKODhtTkVUQ2dvWDNaaFV1MVBLSElfV2VuQUFxZTVFUkVISURvWHVVb2hpczZKTUptM1hrWGswTmFFQldCSTJ3YThwbW41WXZwSTZySl9yQWhfQl9VeThtcS02LWxQbkVacTVuM19XNnpTLTF3N2fSAeMBQVVfeXFMTVNGR1VRN0k3MThhM0x1Vnpfa2JseVB1UV9QMTM4MmtfOFJ3VUV2MFkwcndnMDZKSmRKUVlUQV9KWFFjSDdxNWpwcW94Nkg1aUV4RWVJUVlzMmlMd2FxLXN6NFdFc0pyQ3hwdzZwU082bnpOZGlwUDZPc1NhZW5aZURvUjBOelVudjJneDJrUEJ1WWc2MFFlUmJlQTZUOVpwMC1wLVVIVGlEQzV5ZFM4a0djSTdtWTBtOE5YSjNsQ3RvMUtVR1hqeEtnWEZwU0tlVllfcjhsY1NSTjFlZ3lzOWhiTVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a347e31ba0",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Five EU Countries Seek to Redirect Unspent Funds to Industrial Electricity Subsidies - IndexBox",
+      "summary": "Five EU Countries Seek to Redirect Unspent Funds to Industrial Electricity Subsidies IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHJPRkp4THhBNzBqRlZMOU0zTlNYell2Z1JSbzh1dDlxWEFQX2YwRUpsaGp5NkROWnpGWUtEekE0d2VzTlBGeS1aZnVZOEtzNVJ5SmJvWU0yWWlIOUttODFERW81eWlSYm1YR0NmbWxiejgyZmtMeC1jS3k1V1VIYVc0bWt2QXp5ZzZHa193cEZZeVdpTTlZNDlLbWZYR0pPWC1wTWJ0MzVFX2RBdFN1NXB0c2o?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-be78336546",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Five EU countries push to use unspent EU funds to cut industrial electricity bills - Newswav",
+      "summary": "Five EU countries push to use unspent EU funds to cut industrial electricity bills Newswav",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUFHRzduN2tuenJsanREME8wWXlUd1NudnNHOXk1b3Rzam1oQXdfOURMY0tQWFNTWnFGSkh6S25UU0pYdkZ1MHdyTEJhd3FTNk5QQ2V2OFhDenBrLWhkRUgwcGVZby1pbHpNcWRiOTNZV05DbmtyUzZmWTgyRVMwZXRxS1doWmlOUTExZXBUbmJtdGxucTRJM2pTUTNRYVB2b3BfcktCX0JmbnRRdk05encwZ2NycUk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-e60939b2a8",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Bulgaria Joins Push to Redirect EU Funds Toward Lower Industrial Electricity Costs - Novinite.com",
+      "summary": "Bulgaria Joins Push to Redirect EU Funds Toward Lower Industrial Electricity Costs Novinite.com",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXFtc3gyRk9lNVlGeUxIbU40TkhkamJwRXhRZldjRDdrLUw2a21QU0RhMmEwSUllZFZBS0lBTFJNMWJTRUJCQ05uM2gtdmY3Unk3bHpIY1dYektvNzhOczBvbG9fejVDZFFqeDhlVHlhMEtjZGNHQlRid2FqOEhQYlpEQ1FaQXpQZWFWMEoxUjRxTmtlVWpBTng0WmtHaEt2VEdPM2o2cnZjUE1jM3dIUWdQWTZvOEU4LUM1LVdSWlk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-329e0e1d4f",
+      "date": "2026-12-09",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Mondi launches enhanced inkjet paper portfolio - Print Monthly",
+      "summary": "Mondi launches enhanced inkjet paper portfolio Print Monthly",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Ecolabels for tissue (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNFltVmN2bHJXWldBV1NIWHRRdlBqM1pVUl9FVWxaYlJQWGZhYlo2djZSRk5LcnF6SGpHXzlqV2xIYld2RnFORjdqN2haam9IR0hEX2RTbktpT2MzblZCbnU2U2NCQXAxLWJLa0JWVHpiSThlNUxNMHVEOGJDYUhEQUtIc2dob21QeVdMT2lIZmtyNnJaUE54Nw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-527f3bf479",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Geschenke umweltfreundlich verpacken: Tipps für nachhaltige Feiertage - WW-Kurier",
+      "summary": "Geschenke umweltfreundlich verpacken: Tipps für nachhaltige Feiertage WW-Kurier",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Blauer Engel & Ecolabel – deutsch (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYzNFUzRjaWxKa3lmbzhDQUJxcVRlZE1FUTVNOHlQSDBnZ29ucG1rWGRjRXItRV9ZZEI1Wm1BQmJaOGotZnl1dlp3ZF9wUGlNMVQzOVV2UlR6VlJEeHFXeDcxWHAzSVA1cm1wdThQSGI3cl9MemRlS25yelhmQlFncHAwamRUQ0xuMXRPaUxhMThLTGFkV1I0c2xnVjRoQ1JFNGNSTURvc3BxUjhCdl93?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-fe5e8bcc6e",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "products"
+      ],
+      "tags": [],
+      "title": "Beyond business: What does forest certification mean for forests and biodiversity? - Forest Stewardship Council (FSC)",
+      "summary": "Beyond business: What does forest certification mean for forests and biodiversity? Forest Stewardship Council (FSC)",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcHdsRElnRlZXMWZ3V1gxNThZLVBLQkpQYWZoR0Z4NGEwVHRXbFkzODRKa2tLQzFIN05jQnVFQXZLUGZLR3g4alc3LVF1Q1UwdXB5WW1aMUJmclhUazlxUzhuOEhKTm5MbGdjSUp6MmsxQVFKV0xoNG4yODBZWmNPMUJqZ2xEU2s3MnhBLWtZQzN1eG5Ua0hKQ0tDYUxGNVN3Rkw0QzhfOGJXUHlFQXd1YnQwdVZmbDV2anc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-958488bb5f",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "products"
+      ],
+      "tags": [],
+      "title": "PEFC New Zealand Moves to Cut Certification Costs for Small Growers - Wood Central",
+      "summary": "PEFC New Zealand Moves to Cut Certification Costs for Small Growers Wood Central",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5a1lSNndYaWxraF9NVTNjdDFMQmJ6LThCZDRRWWdhbWlPUWs5My1sOVhxUjIwUldWTW1Ya0lsX0pYM2JaTzhvelJVNmt3Wm9sOEZiZ3l1QTdneU8xeVNKM21QYUZMNkFzSHc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-2f447a0e99",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi-Tiefkühltorte: Dieser bekannte Marken-Bäcker steckt laut Experte dahinter - CHIP",
+      "summary": "Aldi-Tiefkühltorte: Dieser bekannte Marken-Bäcker steckt laut Experte dahinter CHIP",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPSEtlRU5kMXNvWjZ2S3c0MWU2ZmVSWkR3M3ZBMHVpN2lKVFpaSVZJVDR3bzJFdVdTZW96ZGxrS2pRX0dwb1l1bDRfRUNqQlBpWXBlcUNrckZxb0oxS0JFSnI4eFhNMXVYSEFEY3VaeXVFNkpaQ1h0UkFWNm03UXdmWkpJQ0FIQURqVWZMTGpRMTgzN1ZrbVkydl9xZVlpZGxMbmNtcUpIWU5vc2RYOU8xU2trbW1VT2VzTUN3TUYySjV0c2FRU0szMjVINUZXT01MU05RbVRDNGRfRDZJbGN1SzBQZ2I3ei16UTFNZ1gzTE5aNkNfSE90WlU0SkdSeGJ1ZHc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-eb6e6fb6bf",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi-Kunde macht seinem Ärger Luft: „Hätte ich es gewusst, dann hätte ich das nicht gekauft“ - Giga",
+      "summary": "Aldi-Kunde macht seinem Ärger Luft: „Hätte ich es gewusst, dann hätte ich das nicht gekauft“ Giga",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSHBoQ0I5NFFNNXkwcVpHYW4yanZaeUlTNUR1em9DUWwxZVZrOXVWcmJsNkx6N0lZZFNyWUJ2clgyRHVjZ2JmaExHcW9jOEFRS0RBX1B3NGNxdmxUNmF0NTY4TnY4WjhZVEZ4NVVIcjZMbWw3NExLLVhPczJ4XzhQaHhjb2EwSGVMSU1paTBLMGpaZ1ViY0hMbVh2Q3B6a3dJNE9WS0lFM19NMnRUMXM2U2kxYTJaTWp0bzBDSm9QSGNoOFlvV3JVSDlTcDJKMXpNSFRSMnBtY2N1c1pr?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-b090d450d7",
+      "date": "2026-12-09",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Woher kommt Aldis „Quellbrunn“? Die Herkunft des Discounter-Wassers im Check - Giga",
+      "summary": "Woher kommt Aldis „Quellbrunn“? Die Herkunft des Discounter-Wassers im Check Giga",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ283XzVSQloyRkNNRHVDTVBPZXJtUTVZbDNNbDYxNzZ1UG5qdTUzYzhtTHVmZzR6RFU1TmdkcDVWNHlZSHU1ZExSZ2xqZUx6YzNSUjk3SFp6MUtvaEdYejZsaHlSUm5BTEVsVzdsZWxLS1lrN090dS1BVTM1Z0RLTmsyRnRpaldkX3NIMVhQZWxhRk0yY2s0R0YwRnZxYTk5NXNqM0ZjOVNDWDEyQ2tJSHZieEpUN3B4N21RcHp3dm4tMTE5?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-6f30ca59b5",
+      "date": "2026-12-09",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Action gegen Aldi und Lidl: Wo der Discounter-Neuling die Platzhirsche alt aussehen lässt – und wo nicht - DerWesten",
+      "summary": "Action gegen Aldi und Lidl: Wo der Discounter-Neuling die Platzhirsche alt aussehen lässt – und wo nicht DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVRiRzdXbjllVlpKYTd5YXN6UHg1bWhpdUswUDd5bVhaMlB0RWpTZklWSlpMVEtQYnJSTWhBdmlvdllMZXpNd0lDM1RPTHZIRk5QSTNXUVhSZm9vN0JiV1RxLUw0OUhxRkJTTGxWUWVTTU4yenQzdkIycVg0Ykt6UGhMQUNQS0FjUkhSanVVWk1ZaHNUZHVxbUJMdGM3bVpRcjZBOVV1UTkxWWRGV1JpWVZXeUxjTWNKdGZPdHpIMzRwMUtL?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-543df78786",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidl-Streichfett darf nicht „No Butter“ heißen - mobiFlip",
+      "summary": "Lidl-Streichfett darf nicht „No Butter“ heißen mobiFlip",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oQVNqME1IZXc1NzJaeWk1RHlYODZuSWV6dUlzcFZ0NTRQeUhtdXF2WVhTTUlzQ3NIU0dTXzlQX2FGU1A0cWtYa1RCelExSlZWemhrOENEVWFmYVNsQ1MtSGFPMy1jLTNtVGZ2R3VBVlFHTElYQ3h3SVlR0gF_QVVfeXFMTnpyUWQ1X1ZvUGVkdmttbTZodTl2VExQOFp6Ujh3MExQczI2eGFKcW1JU05OdWNucF8tdDd4SHc2VjQ4OGgxRDFPNFNFZ3h3OVhXZnNqUXcyd3NsYjZRZEkwT1lid2dFYV85UEQxODV4SWx2NWEtNVZkS3hqaHpYbw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-00de85c354",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? - DerWesten",
+      "summary": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3I0dFhPU1ZaNnZFanZ2QXpRcG95aTU0V1R5UWxKbHkxanY1czV1dlhpUFNvSWg3XzItWElNaUJHa0JMaTNlSjhlVEVDYTUyNHBPM1dsNzkyMUtUTUt5a1ZjNWNRbDc0OXJlZ0RCSUkxU1c1bzRDajdXSnR3LTFXdzhObFctMjdYNGpmQzExSG1CQi1QRHdVSzV2N2Y3SmtncEdSNldscFk0aUk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-54cde2d3ea",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Wer steckt eigentlich hinter Milbona, dem Milchprodukt-Giganten von Lidl? - DerWesten",
+      "summary": "Wer steckt eigentlich hinter Milbona, dem Milchprodukt-Giganten von Lidl? DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHFiR3ZVdjFnZ1dMcEtDOUNLaWVSem4wLWN0aWdKOUlhbFFaOEdVcmFPakMwd1BSREE0VFRIYll1bzlwbDZSbEhhbHFneXpMVVhSLXIxSm1adXVWcHhGeFBVUll2RHpJUWRhMGd4Mkpmd1NVVDM1SGVYSklac0h2VHlueEZUUlZEa1F6V3RSS2VWYWl0aEFKOVU0ZHktVk8zYnZsM24waF92RzlQeld1U1RqS0hVSVlZdGVyLU1PWWJnQ1RL?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-dba96c06cf",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Zürich fliegt mehr, baut Emissionen aber bei Strassenverkehr und Gebäuden ab - Limmattaler Zeitung",
+      "summary": "Zürich fliegt mehr, baut Emissionen aber bei Strassenverkehr und Gebäuden ab Limmattaler Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ083aWJBM1diRFZSWTJ6U0J5U0xUUGJTVEViWE1Ndk1VQVJYdE5NckFEMVNPYXU2QlRKNjlnS1dyNmRaYk1PSkh6NlBTQjV1MnRoZXlNMnpnN01FUnRMa05EM0p2VGM1VzFlVlJJNDFCWEZZeWJnVUR3ekZlcXNQRmJEeTRmWjJKTjhTRVVZU1h3SGNsSlhlYUVwQ2xTUDRFbUdJQWJQTUlIa1lncDA5V010eDU1aGl6TzVr?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-55fab7e189",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Exklusiv-Interview : Chefs der Rossmann-Apotheke: \"Wir werden früh laut sein\" - Lebensmittel Zeitung",
+      "summary": "Exklusiv-Interview : Chefs der Rossmann-Apotheke: \"Wir werden früh laut sein\" Lebensmittel Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmZkalR0bWpoTUxtbWg1N1gtaW5vZmNpRjBsZWdGbXpYcFdvV0FRVk1YWkdlUy1ScjZpOFBwU1I3QzBySm9ObXo1aVBLMEZ5LW90LUdCQ0NpdGJELTRuQ2tLUWJqa2IyTUFZTE9sSzRUQWVMZEltbldkMGI1YWxzcnBELXNGaURZd1RqS2V5TzhweVFNenFXYmxkYmozd19Qc2JCeU44YjBwUnNwLVRzaTVldUFsaEVScXBIQUNZbkNtZlFLXy1aa0ZqeHlmVUxu?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-e4ec367946",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Von Rossmann: 5 Dezember-Neuheiten, die sofort in meinen Warenkorb wandern - gofeminin",
+      "summary": "Von Rossmann: 5 Dezember-Neuheiten, die sofort in meinen Warenkorb wandern gofeminin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQak14cVZJTVJnaS1NazlvY2ZreWpwV0J3RktpQ2JjLUwzZFBYNFpvanVscnBxalFVMEFOV2psa3dWNHUxSlZ4WC1TMGlkeUxqWTJnQjJja3F0NU9OdWJMcTdIREE1eWU3UlhveHRkQl9KcGFZX2I0WFNLREY5QkFLaE1RN0pYSGJWU3ZfOWNKMjQyQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-ab9e381352",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Bei dm & Rossmann entdeckt: Das beste Feuchtigkeits-Fluid mit Hyaluron - gofeminin",
+      "summary": "Bei dm & Rossmann entdeckt: Das beste Feuchtigkeits-Fluid mit Hyaluron gofeminin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZERCZ2pJaWtPZUYyeDk4c2Ezb0NtTW0tNjBBNEczZS15YnUyOHdVUDVFSzd6M0JmWDNOdkR0cmhWYlNNay1FeHZPYTNRRGZDVVJ6c0taWVVscnpGV1dGQVFHUnBHYlh3dk81bEphbVpuM0h3Qi00MFBJMk95d2k3LWFneDVmRjBodFNaSFFtdHNDQ184UDNqS3BkUkYxdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-ac33588e8d",
+      "date": "2026-12-09",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nutri-Score, Yuka : les oukases de Carrefour et Leclerc - Lineaires",
+      "summary": "Nutri-Score, Yuka : les oukases de Carrefour et Leclerc Lineaires",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORHY1Z3JkQmI5TGV2eFBYc3dLeW1idUNDUWRsMG9LdHowOHM4SUwwSHBwOUxZOWZaVDlXSTI5SXEyc1lzQUxfUWN2dVpla2FjSlFObTVGbFlRVFNUWUhRLW1ndVNUaHZCU0hnTkRtV21sMmtRNDdsanA4RlBzQUFXNVFYVy1ON2hyLTJlaWVvLTlmbWk4eUk2bldR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-1f26166a0d",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Carrefour va afficher le score Yuka sur tous ses produits en ligne - 20 Minutes",
+      "summary": "Carrefour va afficher le score Yuka sur tous ses produits en ligne 20 Minutes",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNktkWWZ1YWpmYlFCNEIzck8xX3pNM1A2eUZiM2QtaGZ6eUNzQkJrdFBObnZqaEN5MExXXzQxYnJyUGlMdnJNRmtqa0MtQ1NGMjVaYV9MSExxSFowT0YyNWxjTmNLRDNPS1dSSWRXUUtWUmpIVnJ5QktWMUs0b1E2ZS1ydHI2WkpWcHBvb3FYNnI1eHg4Y3g2UXB1ZzdiTzdyYU9Yc1dn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-478649acc2",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Cadeau de Noël pour enfant : cette Barbie collector profite de -25 % chez Carrefour - CNews",
+      "summary": "Cadeau de Noël pour enfant : cette Barbie collector profite de -25 % chez Carrefour CNews",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNVROazVNdmdjUWV1cEwtcTVvTlQ5SFRLTUFKQ0lrdkFWa0pkbjUxd3N4TUIzWGx6NzhqRllsQnhtQjByOXNlcUdKYkF3eG4xTzVUNEd6WHNaU3dpZ1NUMlBqYUZ2X1NiMDgyZU1fVE11dDZyRkVUNWFGNXJPazNpSTJHTnk1Y1dCOUpDbkZTVXFEaEdtczFrWGFsRVlYeGJ3Mm95TDJjZWhrbWFuTDI2d0dVV3FhS2F6cFdr?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-7f88b95779",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Saint-Benoît : les Ancristes investis au côté du Père Noël - lanouvellerepublique.fr",
+      "summary": "Saint-Benoît : les Ancristes investis au côté du Père Noël lanouvellerepublique.fr",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2ZFeDJwWmd0ZEZIa0swLUpKMmJXcHF4bjNtcFVHdEs4M2RvLU9SaGJ2eDd5M0hwczZnQTI0UEhzZ3Y5dW9BX21rVGJORkpkTl9TLWVCU2wxa19OaWoyY2hvMTBsQ29obDZaRzY5S1hVZXpKeXlvODBlSmFidWQ0U1NCREpCRHdCaWpHSTFJcndHQVRTd1NVZDgxeHJ3NjZGeXMyVE40S3YyM0FNOVBJTjhscVAtZnVPNm84bExYY2FUTGkyQllpaDRLaw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-0142df5176",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "« Comment je justifie 5 euros de plus ? » : le patron d'Intermarché dénonce les hausses de prix réclamée par les industriels - Econostrum.info",
+      "summary": "« Comment je justifie 5 euros de plus ? » : le patron d'Intermarché dénonce les hausses de prix réclamée par les industriels Econostrum.info",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hSUFWMURBOHlaemhkQWZaZU51Mks3Zzh2dkdwZTVnYVhldzd5WnlrOTlxYmhMRmE4RjJNUGpWR2xXQWVXTW40VTdwaXFsRGhlUFVwN1ZRYzNTd1dhVmpXTFJ3Ty05ODN3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-98fd31b285",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Rappel conso : chez Carrefour, ne consommez surtout pas ces biscuits pour l’apéritif vendus partout en France - Marie France, magazine féminin",
+      "summary": "Rappel conso : chez Carrefour, ne consommez surtout pas ces biscuits pour l’apéritif vendus partout en France Marie France, magazine féminin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMEdtbUhVZ1lEYUJpZnFHVTBzazVWcFBDY1cyRlV5czNuMUFXOFJyMlRhYmZqdG5CNkIxT1dvZlZCMTdjc1BWMDZKOXRHTi03UVlUOXdRdzJKUjVISVlmMlNBaHpHLTdISkVIQmhRRHVHbjA0RXNaNWRyWGNObXQxdWRjdnRrYk1HWlRmOXRKZ0JZeklXcFhQS3k0S2g3dklKOTZFWU9BYmZZRFNHWlhGWUFDM0hfU0xRVnFmZWdDOTN0dDU0b00yS2o3VVB3N0FTdXNHaktITXZUaXAwN2ZoNE1LRGhtSUdnYmZkSndFWQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-962cf6f97a",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Asda to offer UK's lowest-priced Christmas veg at just 7p per pack - ASDA Groceries",
+      "summary": "Asda to offer UK's lowest-priced Christmas veg at just 7p per pack ASDA Groceries",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd0pFQlUyWVUyZER5WW9LMFpBWWVUbUtrZFJ4MWQ3QU9mSEE5c21RWnd2THdYd2tjWXVNU2dYSkhzUXhlLU9oc2xSY0VRQy1ndEwtYmFkcFNWNDYxS3hHU3NvQ0FPMUlFTVlVMlJESnFPRlpoelJmekJ5SFVsYVpjenBQQXJoZDFvSUx5cU5oc0RFR01UWWJTUERoSFBLTnhsZ1VVaHBFaGFOakJjWjRoY1Rn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-9ea5769a04",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Tesco issues warning to customers as Whoosh delivery supplier hit by data breach - AOL.co.uk",
+      "summary": "Tesco issues warning to customers as Whoosh delivery supplier hit by data breach AOL.co.uk",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXY4TEtnX2dmb0xFUmtrUkU2bnJBZm01SXVfSDFSZTZJcmpSY0lHeWxxVmJoNE12bFFSNnVBWHlieGtSamJUUEhSVkt1STVRcFQzOGJKM3o5WW41X2k5aGhJTnVBWDctV2p6Q1Y5cDJ5ZzhtUHY2eldKelF6b1NSUG9nYmoyYWdGcVIw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-205bac00bd",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Now Tesco customer details are stolen in cyber attack - just a day after Hargreaves Lansdown hit - This is Money",
+      "summary": "Now Tesco customer details are stolen in cyber attack - just a day after Hargreaves Lansdown hit This is Money",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXE1VUtYTFZKU1RMTmpZZE50ejlIcGlNUEZ4bkZZcHFRTGhvQjRuaS1WdXRucGpHeGdtaVBhcGZ1b1diUWhNM2JGalQtRXBlc1NfRHcybFdyUWtIZWZpNjZQaEltMTVYSFJYYmx1clphbGV0OExRYmNleS1rajJoQTIxWjNSUm5mVndKUUJvR0xlc2Fnd1NLZzhZUFBQazN0cVo3NlBQMHhGeVBkdE02UmQxUDhtSG4wNDZNdEpRaXM0MXYtM2dfN1ZxZHF5QVE5enBv?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a66811703a",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Kerry co-op expels members who moved milk supply - Agriland",
+      "summary": "Kerry co-op expels members who moved milk supply Agriland",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy12ZWFjTDJqenlqQWEyVDByV0xpNEFFTTRfN1JfdUVIX1dmekw4QUVXWXZsVUt0bzdpU05VRHNUWjRod1hlVzA3bFFBSWZUZW1GSmg0cWY0dUF3MUZsRVFzM0w4MFQ4a2tJTW5kSm5TSGFCVTkyVmxWQi1ISFpDQXVMYkw1N0tfQUFvUjVYRQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-5845e1d138",
+      "date": "2026-12-09",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Kalmar achieves top global sustainability recognition with EcoVadis Platinum medal and consecutive CDP Climate A List placement - Cyprus Shipping News",
+      "summary": "Kalmar achieves top global sustainability recognition with EcoVadis Platinum medal and consecutive CDP Climate A List placement Cyprus Shipping News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSW1objRhbGVCMUJYRjQwOEowTDNrSnhhaWZtaUtRazNhdUQ1bEU1UHZVNmFmaC1GVlQ2amNmTkNIZ3dBRk9WM25hU3phM1dNVm5RdGFFYnpHZmVoRVNxSFJEMGZ2bTZXenVodXRpaGpERWNwYlpXNHU4SVJCMC1sRlVMS1hsZEdXX3NNWXhtZ2pJX09UVmI1X1hFTTBDM3U5QnBTcEU5LWFmTXo0S3ZvbS1TRTFHeDB6UW1IZ2lIUFBGWTdyZDZOVHNWZDFYbFlhZ25ZdVRnQkJWUVpVeU1tMnNyVm1mZ3J1THF4cjlCR21GTGRQLW5RdmlWanh3aDQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-899a8b888e",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "GC Biopharma earns CDP A grade and EcoVadis silver medal - Chosunbiz",
+      "summary": "GC Biopharma earns CDP A grade and EcoVadis silver medal Chosunbiz",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGFCalk4d24tN2ppeVVmN0JVcVRrb0VCUDRZN29sZzFjdGFXNFdIRlNVWWI0Y1MzRHVZZmN6bWFrZURvYWJFRzJXejBhMUVTN2NmN0dWNFRKVXF1c0hYMHppY0tzU0cyMmJnci1YSEE2OElBd05PVllXMXNDMmd5dW5rbVlHVFdSYjlJMTZzUFZWcGc30gGUAUFVX3lxTE0wYUJqWTh3bi03aml5VWY3QlVxVGtvRUJQNFk3b2xnMWN0YVc0V0hGU1VZYjRjUzNEdVlmY3ptYWtlRG9hYkVHMld6MGExRVM3Y2Y3R1Y0VEpVcXVzSFgwemljS3NTRzIyYmdyLVhIQTY4SUF3Tk9WWVcxc0MyZ3l1bmttWUdUV1JiOUkxNnNQVlZwZzc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-e0335750e5",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Digital Garage Group Receives Leadership-Level “A-” Score in the CDP 2026 Climate Change Category - 株式会社デジタルガレージ（Digital Garage, Inc.）",
+      "summary": "Digital Garage Group Receives Leadership-Level “A-” Score in the CDP 2026 Climate Change Category 株式会社デジタルガレージ（Digital Garage, Inc.）",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SRDNmUmhHdDJ3ajZzUmlzazFKdnEtZXEya2FuZF9VdlBZV3lFZWlqR1B6aEkxMDd0eGRYNkRLVGx1NlBBOU9HU19OdHdPTEN0bHVxdExyVkRGanVo?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-27bfb3a35d",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Arkema Achieves Highest CDP Rating & EcoVadis Gold - Ink World Magazine -",
+      "summary": "Arkema Achieves Highest CDP Rating & EcoVadis Gold Ink World Magazine -",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnZ2U053REhKc1F1dGVjRUFQUUVkUkpXSDVrQ01oVG4xUlRXNk1KYkZhTUEwNjJ2UVR6X0RXZmxuaWFxQUtYcUlzYUpoajJYRlc0RFVvS0x6TGxCajRLWS0zeG5lX3EwUGNYOEhKaGpUQndOUnJBWXBqTk5YbnVRS2hMLXV6MzRNcmh6ZG1TZXlNVXVoeGlNbE9GNXU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-ee1d347d79",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Arkema Receives CDP’s Highest Ratings for Climate and Water - TipRanks",
+      "summary": "Arkema Receives CDP’s Highest Ratings for Climate and Water TipRanks",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOFVsRmg3MmVCd0t6QXhoRHg1alMtQVpCN3pNdkplLVZzTEYyMlA2ZGRBMU5ZbExVWG94czBtZ2FIempXalVaQXJKbGRzeHFEODc2SWN1VVFPRmFtTEtDQktoZklFSE9yWVpYaVhIbm90OFp1QnQyREJPYUZyVFZtSWRCSGpIZXVTb2FHX0ZLRWxhUWdmZWxSTUc5LUw3UkRTeGxlR2ZJeTJZdEUxWlN3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-b8474b0ec2",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Rexel Wins EcoVadis Gold Medal for Fifth Straight Year With 87/100 Score - Wisevoter",
+      "summary": "Rexel Wins EcoVadis Gold Medal for Fifth Straight Year With 87/100 Score Wisevoter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWttVlQyeHFVNEV1UjZ0YmR6NGtjVU4td1U5Q29HOEdYaGFmQlhmSkdXM0swUGtid3lXSS0yU0dQY2FlLTcyMWRQTm5XdTFuSENGOEp2TlFIbWlfcjBNRlNSLUc2T3NITVNBdjVWcUFaU3BLazFaaXNtcV9BU0VGcHBqN25XQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-517df268f2",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Taking action against water scarcity - Hortidaily",
+      "summary": "Taking action against water scarcity Hortidaily",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORlZrQXpEVEpjNnd1bGMwSkp5dGM4T2paUVJXRzJKVWZZMjRKbnRZWjlTLUFJbjVNTFJvQTdoRFFQWjUzbktqaHBTR0Z3eGJvNGtNUGdMQkZQdWlRRU9teVotMjJWOEM0QTFUSWVnaHhfMTh0MG01Y1ZJTzF5VG5JRWYxaXBreTQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-a4ebb77be5",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "A Strong ETS for Europe’s Climate and Industrial Future - WWF EU",
+      "summary": "A Strong ETS for Europe’s Climate and Industrial Future WWF EU",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xcDF5OWY5NTd1V3Q0aGhOZnNHM2hzSUhzVFpzSHBRQ2tnRkJEY0hscEx0THRmeVRfS1dOSTJyT3Jfc0dma01pQlBrMzR6UTlyT21YR3IySUtWTUdGMnZqZ3BWTUNqNFhK?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-f07f343379",
+      "date": "2026-12-09",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Sheikh Mohammed bin Rashid announces Dh250 million drive to tackle global water scarcity - The National",
+      "summary": "Sheikh Mohammed bin Rashid announces Dh250 million drive to tackle global water scarcity The National",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDZjdzNYZlYtRTBocldmUkpGVWItbjRmY0ZqVnd2ZlFFdDBQVHJBX3NQNmpHc0ZkV1BONnNyV2ZwRXFsRklVNjZTMTF4YlA3RmpHck03czFkZll2SnZ2ODFEanVKSDFFYmtQazlCNkpFdUFYR1h4Y3BjQlliTHBSeWV4RTlhV29UdVk3M2pCM2pJbkR6VzUzdDNLbWlsOVF4dXBFSlppQnFhYy14YXZwRDVmYkl3S0xVdHZiU19LbHZRenNxamxBUXNqVE1QYjZSanFHNW9n?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-f90eea4ba6",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Balochistan’s water scarcity worsens as women block roads, residents protest - ANI News",
+      "summary": "Balochistan’s water scarcity worsens as women block roads, residents protest ANI News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzFQczFqd0FGWG5IcEVLaVl1ZFp6bnVPZEFDQVdoV2hiclQ3VS1HdzdZaDNVaGVOQ2ZWNW1wQWM0LXZCX0FEQ2J0QnhEZmctaEtUWml1bHg4VnJrVGJqZWxISzZqbF93NkZMc3pxQUFzUEdLamNDRmFlelczMDk2RUhyTVlvVlBwV2I4aDd4OE5Fd2hEVUdoTDkwd1MzMjJoQ2xLSm9vR2lPTjN4UGVlT2JYaXJjY2hvakpNQXBCVXY1YTRZNWNZSjVqN2M?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-650dbb0a37",
+      "date": "2026-12-08",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Government Accelerates 16.4 Trillion Won in Corporate Investment in AI Data Centers and Semiconductors... Steps Up New Industry Development - 아시아경제",
+      "summary": "Government Accelerates 16.4 Trillion Won in Corporate Investment in AI Data Centers and Semiconductors... Steps Up New Industry Development 아시아경제",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlWXVRREJJLU5jblptWGxxSXBiQVR4Q2JxRks3X19JQThQd3ZkOUdOZ1ctc3JRcURXWW9YemZuQVNZTUgtRlRWdEpIVjVUZmVfbmNGYnF1M3FkeW5lb1VKU0dpVmo?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-3fbc710d64",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Business Stream Partners With edie and Utility Week to Raise Water Scarcity Awareness Among UK Businesses - Wisevoter",
+      "summary": "Business Stream Partners With edie and Utility Week to Raise Water Scarcity Awareness Among UK Businesses Wisevoter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM2k1QkpnTG1nU0d6Mm9TSFROTjRLV2czdUtETGJZN0c4SlQ1VUZiaHl1MlpNV2lTODNieGMyaXZaZFVTUDdEdjVwenI1bEVpaWo1X1NhdThiMnBPc3pCaHd6LV9iR2d4bXVhNDh6RllINlF2b2lwRUNha3JmQzA2aElqbU9PdEJGVFdLOQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-df6617117b",
+      "date": "2026-12-10",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Greek Study Puts Pharmaceuticals at 7% of Wastewater Toxic Load, Versus EU's 66% - Wisevoter",
+      "summary": "Greek Study Puts Pharmaceuticals at 7% of Wastewater Toxic Load, Versus EU's 66% Wisevoter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRG5HaU5KY096LWZURTR6cEJRQ3poaldxOG1VbGU2YzFoM3JiWDJzb3BFdWl0Z1Bxa25mS2xJQ1VWU2ljUDVCUUpXeHF4cms3N2RUVWo4UGtrcXF3Q1ZWVjFhcWpkUWEwNlFWVTN6WVpKUUpHY2NuLUtPamFUNUtINExLeWxLbU5XQ3oyZlp2aHdEZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-49fe1ea6dc",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Industrie - RWI senkt Wachstumsprognose - UNTERNEHMEN-HEUTE.de",
+      "summary": "Industrie - RWI senkt Wachstumsprognose UNTERNEHMEN-HEUTE.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52MXV5Z3BRbXVNZEtnUEFIRG9PTlFhYURHbUdlTzRidjhMUDZUUlUxTHhfYWFuX3pGWkFCM1JZSzZIMVgxaG4wQ3IyMzlvRGVxTjZ1emJjaGpuTFlYT0FWQ2N3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-d8e27bc52f",
+      "date": "2026-12-08",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Wasserstoff braucht keine Visionen mehr – sondern funktionierende Projekte - Recyclingportal",
+      "summary": "Wasserstoff braucht keine Visionen mehr – sondern funktionierende Projekte Recyclingportal",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMQWZBSjltaTFZck45ejBEc2p1UUtTRHE0Sk1LWk1aOXFkODhIbDJWYVNWYk0yaHB6Z0luLXJJMVRWNnM5LXZsY0RRNFptT241anc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "feed-7f666bc470",
+      "date": "2026-12-10",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Die wichtigsten Wirtschaftsnachrichten aus Vietnam vom 10. Dezember 2026 - Vietnam.vn",
+      "summary": "Die wichtigsten Wirtschaftsnachrichten aus Vietnam vom 10. Dezember 2026 Vietnam.vn",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVZKVjZWUFdmMGdZQUVRMWtLdnE5RkplNXJDQVRJaVF3UHBNeVhqcEhEMmdEanZMVXdFZFBQSTNZV01rYWdDeFFtUU5QcUtGOWNBLVVXczFGYW1Vb3F0VzRWZE03ZVZqTnpCcW1zSkpjeTZ3UUJlRld3MURKWnFoeQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-10"
     }
   ]
 }

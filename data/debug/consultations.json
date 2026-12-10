@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T19:05:43+00:00",
+ "fetched": "2026-12-10T20:59:16+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -27,16 +27,32 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": "18579.0",
+    "id": 20097.0,
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2026)6383199",
-    "foreseenActType": "REG_IMPL",
-    "shortTitle": "European Health Data Space – common specifications for the harmonised software components of EHR systems",
-    "currentStatuses": "[{'frontEndStage': 'ISC_WORKFLOW', 'receivingFeedbackStatus': 'OPEN', 'feedbackStartDate': '2026/12/09 17:17:19', 'feedbackEndDate': '2027/01/20 23:59:59', 'isCurrent': True}]",
-    "topics": "[{'code': 'HEALTH', 'label': 'Public health'}]",
-    "initiativeTranslations": "[{'value': 'Европейско пространство на здравни данни — общи спецификации за софтуерните компоненти на системите за електронни здравни досиета', 'language': 'BG', 'field': 'SHORT_TITLE'}, {'value': 'Evropský prostor pro zdravotní data – společné specifikace pro softwarové komponenty systémů elektroni"
+    "reference": "Ares(2026)11465874",
+    "foreseenActType": "PROP_REG",
+    "shortTitle": "Digitalisation of asylum and reception case management systems",
+    "currentStatuses": [
+     {
+      "frontEndStage": "PLANNING_WORKFLOW",
+      "receivingFeedbackStatus": "OPEN",
+      "feedbackStartDate": "2026/12/10 15:35:59",
+      "feedbackEndDate": "2027/01/07 23:59:59",
+      "isCurrent": true
+     }
+    ],
+    "topics": [
+     {
+      "code": "ASYL",
+      "label": "Migration and asylum"
+     },
+     {
+      "code": "HOME",
+      "label": "Home affairs"
+     }
+    ]
    },
-   "openFound": 38,
+   "openFound": 37,
    "read": 300
   }
  ]

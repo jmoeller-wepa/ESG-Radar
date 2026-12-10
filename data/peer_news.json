@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:27:52",
+ "updated": "2026-12-10T21:25:22",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
@@ -30,6 +30,12 @@
   ],
   "essity": [
    {
+    "title": "Essity AB (publ) (ESSITY-B.ST) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kTnlmM29zTy1mRDF0RTlTRGtRdkZpei1Vd0hPbVB5Rkp1SHdNSzBEeDBRTXFfcHkwckNkOFhVVDJBSkcxUVYwM21LYV92aWtVSkVfMGRQaUNjY3c?oc=5",
+    "date": "2026-12-09"
+   },
+   {
     "title": "Essity stock: company invests SEK 850m in Lilla Edet",
     "source": "ad-hoc-news.de",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDAtMV82LUJORkdpVWZXVnZwUHMzR3JnOU44WkNwc3h3VmdHQVJxSmtsd2RDUURfUkQ3Rk9vVlRxMnhIREhaa3dtV3ZrLVl2SlNSelpMdndPbmstT2Q0M3FqMm1mZlN1YllDYWE0SzhZb3lEOFhhNWhPa2tmYnV1ZkxuVGtBNjRWbi1uckt5eTdvWndaSXRhY0l2cTNDMEQ2eW5UUzBaODk3UFJPcTc1a3FTa28?oc=5",
@@ -42,16 +48,10 @@
     "date": "2026-12-08"
    },
    {
-    "title": "Essity Repurchases 42,850 Class B Shares in Buyback",
+    "title": "Essity Repurchases 42,850 Class B Shares",
     "source": "Wisevoter",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmlKSWRSdkRaM05BbkQtczQzeXV3WWpLYTJ1Sk8tZGY2c3hMU2dMTklTWVRkbFJ5Tnk3Y3k1WThXNVp5aXVOT0VodnJXTDVsQmUzNGRzUE43Tm1xYjdPeDU2b1RoMnU0aW9uRFdBd0IwU2JzbWdmWFY1d0xCS2k4MDd1QW1HdEU?oc=5",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Essity Repurchases 42,850 Class B Shares in Week 49",
-    "source": "TipRanks",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczZUcGVqaHotbUFfdndPRVlieEtlem5RLXAzY2xHN3dEQlZVYUVGXzc3MzFuV29SR1h2RWZGanJZUFc2c295UWpXS01IMWRHNXZvSmNJeUdVRWhxRkV3QkhPTEFfbWRsNE5yS3BJM2QwVFBEY3RiSEEwT0hjaFlZYWVuZFNtU1FXSlhoMEJnSTltMXdBYmlJR1Z0dEdad1FnUlZmeg?oc=5",
-    "date": "2026-12-07"
    }
   ],
   "sofidel": [
@@ -106,8 +106,27 @@
     "date": "2026-11-13"
    }
   ],
-  "lucart": [],
+  "lucart": [
+   {
+    "title": "Lucart earns fifth consecutive EcoVadis Platinum rating with 93/100",
+    "source": "Papnews",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUkpfajdYOVAwU3FabkxzZjRpUWE3MmJzWksxbEd6RTBCSkNYVDdtMmlZZDV4RWtGX2ppSTh1MWEtSUdTeE84TW1ZNjFJU291Z0ctVnJuQVY4YjZzOXp2S3dxdkkzUldINkkyTFJXVEdSbEZncUUyMlhsUEtITVgxQThXblkxcWlPcEM2bmJ6TlowSUlsOC1j?oc=5",
+    "date": "2026-10-14"
+   }
+  ],
   "kimberly-clark": [
+   {
+    "title": "Kimberly-Clark Corporation (KMB) Stock Price, News, Quote & History",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTngwV3E0MFU5VjBUcUlkMDd6ejl3LXA3c1BTVXJVaXlaMGgxamgzMDBOZTUzUUo3TVBBMXZYejRKXy1tNlVrOWhBeG80cVFE?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Kimberly-Clark targets 80% of Kenvue acquisition cost synergies within two years",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3JmTHA5REtBeGpDRWFKUnR1eGZfc0JaMzI1aTBsbHJhOFRPY2w0bGZyVEJfdGptQ0pTUXdLbEI0NUh6MlV1eXhtMHQxeG5GWk1LLUNaWnFVTTZSdU9EUTBrT2loY3FCOXZDV0E1SnNmd2F0ejBQZHc0TXNDd3AzM19wbktOMFVRaHhHNHN1UFMxZndNeURfYUpuTzJFczJuSE1hc09ETlNXd1Q3YkNkYy1FbmpDSmVl?oc=5",
+    "date": "2026-12-10"
+   },
    {
     "title": "Kleenex Professional refreshes facial tissue packaging across its portfolio",
     "source": "Tissue Online North America",
@@ -115,25 +134,25 @@
     "date": "2026-12-09"
    },
    {
-    "title": "Suzano X Kimberly-Clark Introduce Arbex",
-    "source": "Supermarket News",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2dqc2E1cXhHM1FETGluVm16T25NZ01RX2c2Skk0LS02S0NPR09kbUVqM3NRTVdSUmZDSUZyTmVQSFU4cnRYWjVuYUtxOUsxS2dtT2Z3dlh6d1BmNTJfYjM0R05uNjRWaGVIajVoMDhNMERmQko0cmQ4akphX1NrRTlfbw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
     "title": "Kimberly-Clark expects to capture 80% of Kenvue cost synergies within two years",
     "source": "METissue",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE50a3cyTWlxZml0c1gyR1picF93MzlIbzNhbkJMMGVjVXZSRFowNnpJMkc2eWIwOTM2QUM2SEtFb1NPaXRYVjlXWE5VTzhDaTREOWt3ZFFXc1V6aHpiWmVacnM2bWVTcV9oZ0tEQ04tYi1YbTFCS2FoaEc4NlQzYVRoR1NVdkRFNkpubkxhVUF3V1Y3ZzBZTEo5ZW9ybWR5QW5zOA?oc=5",
     "date": "2026-12-07"
-   },
-   {
-    "title": "Kimberly-Clark vs. Starbucks: Which Stock Is a Better Buy for 2027?",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVZ0X1B1dmhiS2MwZXM1MUc0WVNWeWJjR1dNOHMtVWI0ajhWWjdvY3ZfdnlweXNNS0F2T3NTNkNmR2xKajE5X3dxcExkb0pWU001MTNVQnZ5djZPVElqTS03MkZNQzN0TUd2TlNGZ1o2U2l4SGc5M1EtUHR6V2RlZURKZXdpbWJtNDVPR2UwVDVhb2I1TU9IanBfdkVlNk0?oc=5",
-    "date": "2026-12-06"
    }
   ],
   "pg": [
+   {
+    "title": "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure",
+    "source": "Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlMtUWRlYlJwM1QycFljLWYtR1VXUWZkYXlVMHNoRUc1VTNrN0I2RzY4Z0VNVFFCV3pabG1WRThBQ0Q5TF9EQXMxTlJQMEx0WGJCUjAtckxDV2ZPREg4WExjeEpiaDJmT2U3NVB5SWNveUthX1RXaEVIc2M0WFZSbGFhMzNzR1k?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Head & Shoulders and the Dallas Cowboys Cheerleaders Team Up to Bring Confidence and Healthy-Looking Hair to Game Day",
+    "source": "Procter & Gamble",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFN0ekExNWNVUHhNZEpNcVBEWFBrN2pzRVE4cXpWNV9rdXVzZGFfMkpUNFRDSTFmUUxJN2g3dEtIODJFVjc1dUwxR1ZfbGRMaUxGcldjaXByTVljTHZHTE9WdmJfMmlueUFlZWNxZkdCQzRBQVY4aUh2MUFIbElwRVNyclFrdWZHWlFhSS1FSlpsMks2SEc1cGRhQ0FQNHlkSUc5aGdDLUx5Q256enFldDl5WTNXS1FZcU1ubV9TSjk3bDFzSnFvRXB5XzNhbk43NF9EOVo4dnAya014NndXWHVjVWV0aE1UX2ZfM3ZrOA?oc=5",
+    "date": "2026-12-10"
+   },
    {
     "title": "Downy and Meijer Commit Another $100,000 to Operation Warm, Powering More Winter Coat Donations in Grand Rapids and Cincinnati",
     "source": "Procter & Gamble",
@@ -141,22 +160,10 @@
     "date": "2026-12-09"
    },
    {
-    "title": "Build your own sustainability messaging assistant in five steps",
-    "source": "Trellis Group",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WUlUzWkdyV1NKY3VDOUc1Nnd3Qm9wMC1PaXJ1SWxuajNZVFQwTmU4cDRlNjFRU2p0dERneGwtTEY3RFVrTmtYZXlnRnhkaTFEckJodzRiN0k4ZlJqZHpCQk1fQlFMWTk4UXNwV3NpSVNteEVpenI3bC1DYVdBTWs?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "The Procter & Gamble Company (PG) Stock Price, News, Quote & History",
+    "title": "Church & Dwight Co Inc (CXU.HA) Stock Price, News, Quote & History",
     "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EQ0RfZHRkYzVkZTRtX2g4TXQ4NGNXQ2MzeGhkTTA4Skp2WWd6YlJ6cHdQQ2RHTzdGcE5RMmZHd0ViSnp1WVJGQm5GQVc0SEE?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "title": "Coca-Cola, Procter & Gamble, and Colgate-Palmolive All Hit 52-Week Highs in November. Here's the Price I'd Pay for Each Right Now.",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjVKdHRFN3NpMGNjNVJJUzJkMW5LaEJLY2xEMUpyYWl1TzFjWUIzcXc4Vy11akVZc0xlR3FwWUJha1hITzRadlNRbEEzUE11WlJyRmZJM0pULWRuclZVMmJReDF1Sk9DY1haRGpycjFQRnU4TVZ2c1Zkb3M2ODV0OEFHeDVacXhlMGxXSUcxMnVoWGJRalgzOVJwUDhzUQ?oc=5",
-    "date": "2026-12-07"
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xcTY4a2xiWjVoWWpNM1ctQkpGX0hsVWowU0xvSmZrVXRlaXg3M1dudE9lNTQtUHp1YzJIRmNiOEhkSzNsN1hES1NmQlVVd29yVUJyZ2h1aGNUcGRCWnRLQmlULWtOSXlw?oc=5",
+    "date": "2026-12-09"
    }
   ],
   "georgia-pacific": [
@@ -187,6 +194,12 @@
   ],
   "app": [
    {
+    "title": "WhatsApp Adds Cross-App Group Chats in Europe: What Users Need to Know",
+    "source": "TechRepublic",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpETm9tXzZzS1pSa2prTDkwNjJURDNMZFJ3anhhNk1IT29KaERaQ0w5YTZnQ09VcE1MOGoxWWRTbUdHTVJIQ3dPZVM0bk0xOVdEdml6MVZXWW9iQndGaGZHbTZRWnNleC13QjhPa2c2NnJjX1BfT3U1X2EzUmFLQ0lUeFNCSjhadmc?oc=5",
+    "date": "2026-12-07"
+   },
+   {
     "title": "Trump names UN ambassador Mike Waltz as next White House press secretary",
     "source": "Egypt Independent",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcHV6emZOaTZ2RnZZa0x2cXZzU2Z6dGhVa3Fvc1RLd1JqeUdoZ18tdjJOU2JfT0dpVlhCTUl6ZE5CcnZDck11NjVZTnVFcEk5cHMzaXBiOVNwX1JDM0lHUm10bi1ydzQxMWg1cWthOWxVY1RkY2swTU56OVBmV2RnUmJKUWJaMjhlTS1MdEhnSXNBVDZFdXJtZ3JlWGV2a1dBalRWSHY0R1B0QQ?oc=5",
@@ -203,12 +216,6 @@
     "source": "KLSE Screener",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXpYUmdSLUdFZWwtYUQ1eENTVmxpcVhRSU1pcUp4NTBoWl9leTAyUkFMWV9nUGdrUnNlQkVXNkEyUzdmeVNLWXJXQVpiVDhXbmdBc2hQY0ZKUXVCVVpEYWJBNnM5cWdOaU9VcjJWcElDcGlSel94anYwY2RaNUxTQ0VFcy1OdHNoZWlsclhPVUo3Qko0STFES0dadE9sREptRkR4bW1FQXN5Smd2cVpZQWVlYTc5bGFnUlVDc1kybjdYekRleGdTenlzR0xWc3BNSklDb0g0UnhuSGdUTV9PYmNXbDNlRVEwcnc?oc=5",
     "date": "2026-11-19"
-   },
-   {
-    "title": "iPhone Sandbox Escape worse_query Puts Wallet Data at Risk",
-    "source": "DigitBin",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGLW5aUlUyZk5OeGlKR0ZyVjZnT1J5ZVprV0s4NElTdnlUeFZtSWtSb3dGSTlPQng1VVpoMjk5T1Q2VU5zOWMyb01aaWM3U2RwVEtJSjdudWJ3MXJ4WDN0Q0RhY3Z2b04xdk1n?oc=5",
-    "date": "2026-11-14"
    }
   ],
   "hengan": [
@@ -221,6 +228,18 @@
   ],
   "softys": [
    {
+    "title": "CMPC Completes US$170 Million Sale of Argentine Forestry Operations to Grupo Faro Verde",
+    "source": "METissue",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXFhTTZRSzRLVTJxU1FiRlBlODJJTVFpcDNybzR2WHZfcDRvQ2cxUzhydGxRb1FVb1VmS08zeVhXVHJZS0J0R2t3V3RwQUxLNmJibzEtUVY4aWhIZ2F2UkJuZUM3d3pxeWpTZksxZFhmMzByamxrSk1TTS1QSzA0bEVzMVBsUHJ1NXA0eHlwTVhLZlFUOTNqSm81UmZUR0VWcU4tcg?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Softy's thoughts on College Football Playoff rankings | Ultimate Seattle Sports Show",
+    "source": "KING5.com",
+    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPM280akdiR3JLeUZ6RjFiS3F0N0w1OXRLdzdhRjUzc1JONkxldVVhN19WTm9HYy1KSDRxNkpad2xSMW0xVnZjOHdUWHZyejdDT3d6eGxnZmFXRGZvbU5Da3RGOTRXWlFCbFFLN3lxYU1SVlg3bWxhWWZVMWMxU0RDRHdPT3l1aVdObzlMMklqb3dYd0RhZDdUYmx2ZXlDeTllSGh5aTBWUURxQlR1ZW84S1RkYTN1c0s0TWlKb0NrQUtFXzZkV3JvMVlFVzZVeXpaQWNicDBEN0ZPeU5GcWpOenpkR0o0ajVlaFpUeXhIM0U3U01abmNMdUp2S0Q3d2FDanFHS3NMNTY2NGZmbk85SHJBQXdiSkpBc0kzUGNMTEU?oc=5",
+    "date": "2026-12-09"
+   },
+   {
     "title": "CMPC: Targeting ~US$300–400m in value creation through efficiency, mix gains and disciplined growth",
     "source": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZjhtWDE2ME1iQVJ6S1NadE9wZ3hkUXltdXFJejBfclR4ZTlzN3FvNEJmempnTFRPSTB4bjdRMkNocUdTMVlMMHJqLUNabGUyRnY3VlVIcVFSMmFlS1RIeWY5Uy1MdTdXamVSbjNGRkNULUxVeEpicW5UOUJweDM3SjYzeXVOTE1HZGVEWll0ckdOdFNub2pWVVp2ZDJJT0x3MG5vZEwtaUR4ZHBJMlhvaTlwR0FQYjFxRWpUYld6ZUczWW92VDBPRVljay1fYmo1bmRpcG1udWtQWktCZVRNeHpIRExmeXZZbnNoMDJsbDVPNFJLVnFMYWM1elJHU3VQQjQ1WlVsQXJWX2c?oc=5",
@@ -231,18 +250,6 @@
     "source": "Celebrity Net Worth",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1lJMDk5aTZnN1UyYWtsTDlXTEdHMU9NMnhwc1NVMV9PUHVjenYtSDVrdzhyNDBfb3pPZVY5TmMtU2hrbkdEX09JZnFCZFFsVDJVME5nTVBRRFZ1YlNtNU5lbktWaVY2WEVxYjItakVXS08yNHRac1I5VnJvOFE1X0JuR3pmT3pvb3drYWkzbXduTXVkYnNzQ1l2TnBSOWhiSk9tZWhYTXI3NHFpaXMtT1lScnBiZnVUSWc?oc=5",
     "date": "2026-11-24"
-   },
-   {
-    "title": "Chilean pulp maker CMPC completes $670 million upgrade of Brazil mill",
-    "source": "Lesprom Network",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdnJ3b1ZWQTdkbjgzdXV5QjIwZzdRVUhfbmcxTWFuV0poN25MWTJTdFR1WEdfMXd1SU1aSExfTlE4Y1RfZDlsb0RXQXBVdlZjWGRINGRpajh3UkRSeU1BcXY5Z1VKRzhpSlVjMVZQeHc2UUlrWXl4S3V6UlFqcDRwN19vT3k2VERTUTdLYXpGN2FOWG9iYng1S0sydVJFd0VkMWQ3RUJTYjUweUZy?oc=5",
-    "date": "2026-11-20"
-   },
-   {
-    "title": "EMPRESAS CMPC S.A. (CMPC.SN) Q3 FY2026 earnings call transcript",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDRUUkc1V2JIN2UyZDZPa3V2RlBJZmlHWnVmUnJ4VzFUZGNkMHBxZk1zMDFqZkVZYng0bklSNGs5V0hnUjlGQ0hKMUVWcVlDUTJCZDk1VzJIekgzRmd1TkhPSl9QTkVOTlpoRWtGV2pCT1Nrb0JFX2VocGJJdFdQa1dPcElIdkU3NlJhbWdZbzBDSm1w?oc=5",
-    "date": "2026-11-06"
    }
   ],
   "kruger": [
@@ -259,16 +266,16 @@
     "date": "2026-12-07"
    },
    {
+    "title": "KP Tissue (TSX:KPT) - Stock Analysis",
+    "source": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53RnBkZmhjTEMxRFprdDE5SVhhRVFiQnhaRzl1MzFaRFBsdnVtaUxMNGJBTDlFSzRhbVE4S1NkbnVMTzZQZ2FXamR2WXpsV3Ewdk1BMjRqdnRLbEV2UEJ6ZlZWR1REOHphNDgyNVVhVkFwRDFU?oc=5",
+    "date": "2026-12-07"
+   },
+   {
     "title": "Corporate Knights ranks Kruger and Domtar among world's 25 most sustainable private companies",
     "source": "Pulp and Paper Canada",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1lQRGloNUYwbjR5R0hZNkQ5UHFqTFFKQWp6Q3lCZThLbWd1UkNqMjZjbG1EVEo0aDNtRXFmd2ZxclQ1NlJmZmNSaUNQdE1rZXpMOU1yVUh1Q0xtWXJxNTA2eDM0Q2diMWhxRWNEOTZHQmVYMnVTTzNHSTBWVWlaSWZJaG1vRjJTSmJNTmxWUG5UaGNURVJ5S2ZMaFlXam1JZUlVLUlPdVpyQVgzcGhJd3ZxSUw2QzJiSGtMS1daNlVJaG1EMlYw?oc=5",
     "date": "2026-12-06"
-   },
-   {
-    "title": "Kruger indefinitely suspends operations at biomass cogeneration plant in Canada",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzNHeTNvZVh0VXlQOU9LazEwRUF6bGNFZkc0ZmdSUlBCenZ0TFA3VXFtcmhSSlNpelprYllhZk9uelFfWXBwYlkxRjFQSXNxTENfaF9WWnNoSHI0emNCbFVtcFlBSVdTZ0RoSUhpbmYxcmQ3T3o1V05ZVWdlNVoyc0ZUM1l6U19WOWJuM3A1N016cnFkTDUtOWF1X0oxZXFXOXlDbGI4UGMzVlQyUU9rVW9PaDFLWHIz?oc=5",
-    "date": "2026-11-30"
    }
   ]
  }

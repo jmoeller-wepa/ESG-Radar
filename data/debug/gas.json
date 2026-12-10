@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T19:19:41",
+ "at": "2026-12-10T21:17:36",
  "failed": [],
  "details": [
   {
@@ -9,7 +9,7 @@
    },
    "pages": 1,
    "points": 60,
-   "url": "https://agsi.gie.eu/api?type=eu&from=2026-10-10&to=2026-12-09&page=1&size=300"
+   "url": "https://agsi.gie.eu/api?type=eu&from=2026-10-11&to=2026-12-10&page=1&size=300"
   },
   {
    "area": "de",
@@ -18,7 +18,7 @@
    },
    "pages": 1,
    "points": 60,
-   "url": "https://agsi.gie.eu/api?country=de&from=2026-10-10&to=2026-12-09&page=1&size=300"
+   "url": "https://agsi.gie.eu/api?country=de&from=2026-10-11&to=2026-12-10&page=1&size=300"
   }
  ]
 }

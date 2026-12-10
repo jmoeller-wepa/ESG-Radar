@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:27:53",
+ "updated": "2026-12-10T21:25:23",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -275,16 +275,6 @@
    "quarter": "Q4 2026",
    "desc": "We are bringing TMDL View in the web",
    "url": "https://www.fabric-gps.com/release/58e4e1b5-83c5-f011-bbd3-00224808fcf0"
-  },
-  {
-   "id": "409987af-d649-f111-bec7-6045bd00f506",
-   "name": "Lakehouse Delta table change feed connector for Eventstream",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q4 2026",
-   "desc": "Eventstream now reads change records directly from change-enabled Delta tables in a Lakehouse and streams them in real time. This lets teams act on data changes as they happen.With this capability, you can:- Stream inserts, updates, and del",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/eventhouse-onelake-availability-is-generally-available/5173170"
   },
   {
    "id": "a9abe16a-7faf-f011-bbd3-000d3a3740cc",
@@ -925,6 +915,16 @@
    "quarter": "Q1 2027",
    "desc": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this cap",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
+  },
+  {
+   "id": "409987af-d649-f111-bec7-6045bd00f506",
+   "name": "Lakehouse Delta table change feed connector for Eventstream",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Eventstream now reads change records directly from change-enabled Delta tables in a Lakehouse and streams them in real time. This lets teams act on data changes as they happen.With this capability, you can:- Stream inserts, updates, and del",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/eventhouse-onelake-availability-is-generally-available/5173170"
   },
   {
    "id": "8790f16d-f23f-f111-88b5-6045bd00f798",
