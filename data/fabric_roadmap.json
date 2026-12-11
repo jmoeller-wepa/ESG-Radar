@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:25:23",
+ "updated": "2026-12-11T22:26:27",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -897,26 +897,6 @@
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Supercharge-your-real-time-data-ingestion-What-s-new-in-Fabric/ba-p/5260314"
   },
   {
-   "id": "6457e054-8d3f-f111-88b5-6045bd00f798",
-   "name": "JDBC source connector for Eventstream",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q1 2027",
-   "desc": "Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:- Stream data from JDBC-compatible databases into Eventstream.- Customize the open-source connector for",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing-the-http-and-mongodb-cdc-connectors-for-eventstream-%E2%80%94-inspired-by-yo/5172439"
-  },
-  {
-   "id": "eb22e174-8e3f-f111-88b5-6045bd00f798",
-   "name": "JMS Eventstream connector",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "Preview",
-   "quarter": "Q1 2027",
-   "desc": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this cap",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
-  },
-  {
    "id": "409987af-d649-f111-bec7-6045bd00f506",
    "name": "Lakehouse Delta table change feed connector for Eventstream",
    "product": "Real-Time Intelligence",
@@ -1065,6 +1045,26 @@
    "quarter": "Q2 2027",
    "desc": "Copilot agentic experience that allows users to create and model an eventhouse, connect it to Eventstream or create OneLake shortcuts all in natural language interactive way.",
    "url": "https://www.fabric-gps.com/release/3253d652-cf9c-f111-b8db-6045bd02b37f"
+  },
+  {
+   "id": "6457e054-8d3f-f111-88b5-6045bd00f798",
+   "name": "JDBC source connector for Eventstream",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q2 2027",
+   "desc": "Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:- Stream data from JDBC-compatible databases into Eventstream.- Customize the open-source connector for",
+   "url": "https://www.fabric-gps.com/release/6457e054-8d3f-f111-88b5-6045bd00f798"
+  },
+  {
+   "id": "eb22e174-8e3f-f111-88b5-6045bd00f798",
+   "name": "JMS Eventstream connector",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q2 2027",
+   "desc": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this cap",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
   },
   {
    "id": "e15d3bcf-0db6-f111-aaab-7ced8d70bf41",

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T20:59:16+00:00",
+ "fetched": "2026-12-11T22:05:21+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -12,9 +12,9 @@
     "initiativeResultDtoPage": [
      "content",
      "pageable",
-     "last",
-     "totalPages",
      "totalElements",
+     "totalPages",
+     "last",
      "sort",
      "numberOfElements",
      "size",
@@ -52,7 +52,7 @@
      }
     ]
    },
-   "openFound": 37,
+   "openFound": 33,
    "read": 300
   }
  ]

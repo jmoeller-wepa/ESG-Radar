@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T21:25:22",
+ "updated": "2026-12-11T22:26:25",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
    {
-    "title": "Aldi-Toilettenpapier von Kokett: Diese Hersteller produzieren das Toilettenpapier",
+    "title": "Aldi-Eigenmarke Kokett: Diese Hersteller produzieren das Toilettenpapier",
     "source": "Giga",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3pLZHpUdFFvbERka2hnVnMzWThiQmpJRlJaT0FUb3ZtSXBybklJekZKT0RQOTNVWEVURDFQT0NxQjZrTnlheG9ER1JobVQwYkdGVmIwbmF5SHRiTFVFWG5xcGlPQzhxdjZvVnEwTElESWJXU1JrdDlkUHhmcHZkUm9qdzlxdk1aMVNjOXZ3NGlRRzFvakV2TWVLZ0drU1MwcWJ1dDVLMVU0SFh1MjJyenBfWHBCa2FYeGVudm9US0pUOExTVG1OSWR1MUVoUQ?oc=5",
-    "date": "2026-12-08"
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1loeXN4WTRwVElpZXY0cWprYktaalNhdTIwckJyaTlobnctQzcwWkRvdTR2NUo2WjJ3VlJKZFdjU1pGZ2dpa0s1NEZQbDl3ODQxT1h6YW0xR1gxMzB6TFNZcmpGU1hkZ182Q2pnd3VFQWJKMzAtc3U4ZkptUG9ocUM2MmpadVU3WFk0RERWUmEzYUIxWTItWThUcEZSNDY2WG8yNktkMW05YXNXNDhwUTlCdjE0cU13djdaLUpzMTRjZw?oc=5",
+    "date": "2026-11-30"
    },
    {
     "title": "WEPA & WWF: Hygienepapiere aus Recyclingfasern",
@@ -48,10 +48,10 @@
     "date": "2026-12-08"
    },
    {
-    "title": "Essity Repurchases 42,850 Class B Shares",
-    "source": "Wisevoter",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmlKSWRSdkRaM05BbkQtczQzeXV3WWpLYTJ1Sk8tZGY2c3hMU2dMTklTWVRkbFJ5Tnk3Y3k1WThXNVp5aXVOT0VodnJXTDVsQmUzNGRzUE43Tm1xYjdPeDU2b1RoMnU0aW9uRFdBd0IwU2JzbWdmWFY1d0xCS2k4MDd1QW1HdEU?oc=5",
-    "date": "2026-12-08"
+    "title": "Essity AB (publ) (ESSITY-B.ST) Seasonal Returns Chart - Yahoo Finance",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXRmF0TlhjNHJRaFExWDdUdTl1c2xDZ2pIT2xjQzE0ekVpSldPUk5JUzVSNGkwUmFNdjZZelVVb1ltTHgxTExubmJUSVVsUWREb1lxbjl2MEktdVlkcWlZWW9TUTlrdUg0Um5V?oc=5",
+    "date": "2026-12-07"
    }
   ],
   "sofidel": [
@@ -62,16 +62,16 @@
     "date": "2026-12-07"
    },
    {
-    "title": "Sofidel Reports 100% Certified Virgin Fiber Supply, Advances EUDR Compliance",
-    "source": "METissue",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFFNb3RNVFdFOEZoQ3JnbFpLZl9wTkVmSFVod3dZVmpuZGNiSjlNWUJsbE9sZ3d5ZzNFOEtWSDVmVVRKdFdsdnRzWTlZS3B2Z2QwdV9pNGZYeURKUkkzMDVNWlhCMWd4V1dBOU1sQ09nT0lsUFBuODVXQkhTcWRPMXVOdnpfQWxCblladGE0VzJJVlZuZ0hRQzJseHJhckF2dVNHRFNCbw?oc=5",
-    "date": "2026-12-02"
-   },
-   {
     "title": "Sofidel Integrated Report 2025: Biodiversity and Ecosystems",
     "source": "Yahoo Finance",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2dPaGYwMERRMWpjSXBSWnQtNzlPZm5oc3RyQWNlS292T21FRktwUXk1bjNPX0NaYjVlWXkwclk2S3FCYVNKQTlTTjc4Wk9SdlgtRHBJeldPamNxRWpILUNRSkQ3a0JsYW5rRXFTOVJxbHVJazNzYmtaaEstZlowQlppSVVpSDhrWFNUUURmVnVSNUtFZC03eHBGeHJzOUV4RHc?oc=5",
     "date": "2026-11-30"
+   },
+   {
+    "title": "Sofidel to hike prices for tissue products in Europe",
+    "source": "EUWID Pulp and Paper",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTh0YVU3WGlFWWVRV1JtbE1XaHFQU0wtdUdlYTRYSU43SWZZdnZOR2hNbVNIVjhzZlByRW5BbXRyYXpIdkwtLWNUc2lTeWNOOGw2VDdGNU1uY3kwTXFNSmEwdEkwLVlFaXppSGZkLXNablpXMmtIcldDdmkzVmN5eURtS2stNVRoUHNQbENyMDRmWEt5T2ZLbjliUGRyYWJwT1FnZVFR?oc=5",
+    "date": "2026-11-26"
    },
    {
     "title": "Sofidel announces double-digit price increases across European markets for 2027",
@@ -81,6 +81,12 @@
    }
   ],
   "metsa-tissue": [
+   {
+    "title": "Metsä Tissue Reports Fire Incident at Kreuzau Mill in Germany",
+    "source": "METissue",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX3BWZ2VhUUFzU2FIWC1QdXpVazgyUlVlXzJ0Mk5FNG9ZMk9MbXJNRVlOMjdXcWNDak5HWnBZdnkzaWROcjhqN3ZmNnlnZmZoU0dQZEptTFZmYmJlQ0dOcEZUVDdLSG5LN2xuVkpsdy1iQ0J1YmNLNWZ5ZHY3WHlINkhSNmd2ZGc?oc=5",
+    "date": "2026-11-26"
+   },
    {
     "title": "Metsä Tissue abandons planned 240,000-tonne Goole tissue mill",
     "source": "Papnews",
@@ -98,12 +104,6 @@
     "source": "METissue",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDJsTjN0UU81dmVKV2hOZmVUMDc5d2RFaU5wMkoyY1FYVGxOQVJSXzBKMExpRWxwY1VpNjBCeEFnNjNMemtCNkNxWDhZakRNSllmcmhQMTFnWklsYXhpT0tVMEpHaE1iOW5fRVJSbTczQkNRZVpuOFZIUXNiQmpXT2kwS3pEdFlUTFdSVnAxYmFJOEh4OGc?oc=5",
     "date": "2026-11-14"
-   },
-   {
-    "title": "Metsä Tissue abandons plans for new tissue mill in Goole",
-    "source": "EUWID Pulp and Paper",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNGZVcUNfcUhqdjNOYzhKcmEwSlZlcy1vWDJydm1SYXNpWVdPbk1LbVdHaVRVeEs2Z21PT3JMcW9HdWZRUVBHak9XWjk1SWduMC0wM0FxVXJSOE1CVzlBcFNKSUFzZzhfWnYyUEFaQzJKQWxEV0V5MHhGM1JYcE5wNElPN0EwUzhFZHQ5eG9kbE5lQ2pfdExfTWFUWVNOZTBfTnNB?oc=5",
-    "date": "2026-11-13"
    }
   ],
   "lucart": [
@@ -116,9 +116,21 @@
   ],
   "kimberly-clark": [
    {
+    "title": "Primer: Kimberly Clark (KMB US) - Dec 2026",
+    "source": "Smartkarma",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmtlTlVpa296NDY5Z3FmR2stS3RMRjFrUnZhVkN3clRWTFBZcVZlQzRXY1ByOGtpTWRlMTJkOU1HcEwycmZ0M3BhQXBFbkpUYTNQQmlKVVBhSEFEZlNDcDFUWEJuM1RjdHg1OEtseTN1N19iaDdLejVjTmxsRzcwNXRYb2Q5UHdLR3VHV1Y3UUFOUHVMckFuaGJEQUJhRVpic0M1ZWpBRQ?oc=5",
+    "date": "2026-12-11"
+   },
+   {
     "title": "Kimberly-Clark Corporation (KMB) Stock Price, News, Quote & History",
     "source": "Yahoo! Finance Canada",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzTngwV3E0MFU5VjBUcUlkMDd6ejl3LXA3c1BTVXJVaXlaMGgxamgzMDBOZTUzUUo3TVBBMXZYejRKXy1tNlVrOWhBeG80cVFE?oc=5",
+    "date": "2026-12-10"
+   },
+   {
+    "title": "Kimberly-Clark Corporation (KMB) stock price, news, quote and history",
+    "source": "Yahoo Finance Australia",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DT2tTa3I0MmZ4M1c3WXFMcUpRbVpWMDE1dm8xV1pYZDRuMGZqWmpxcWNoTk5RQXNBZUFkTWZ6VUFlVm8xcWI1dDJIWjdxZElj?oc=5",
     "date": "2026-12-10"
    },
    {
@@ -126,21 +138,21 @@
     "source": "Tissue Online North America",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3JmTHA5REtBeGpDRWFKUnR1eGZfc0JaMzI1aTBsbHJhOFRPY2w0bGZyVEJfdGptQ0pTUXdLbEI0NUh6MlV1eXhtMHQxeG5GWk1LLUNaWnFVTTZSdU9EUTBrT2loY3FCOXZDV0E1SnNmd2F0ejBQZHc0TXNDd3AzM19wbktOMFVRaHhHNHN1UFMxZndNeURfYUpuTzJFczJuSE1hc09ETlNXd1Q3YkNkYy1FbmpDSmVl?oc=5",
     "date": "2026-12-10"
-   },
-   {
-    "title": "Kleenex Professional refreshes facial tissue packaging across its portfolio",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2JYRGhhZVUxcWVUeERTX1pfcFhoR090NWNpaGYtUXBjR29IMDhfSXRKYzhxN0FxU3V3d0xKbFFxV1p6ZzBlcjRGZ1VpQUlNSlhFSzgzbFNKNG51MWZOdXlRY09fVl9JX3lwWUF2ZXYzVXBSc1Z1dHUwMVBCdjN6Rms3bUxpM21uNFN2V0Ytc2xPb0tRRG9ySjdXY01aUTd2YWxVRjVPeEJfSzd6X0RiRUxYWQ?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Kimberly-Clark expects to capture 80% of Kenvue cost synergies within two years",
-    "source": "METissue",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObE50a3cyTWlxZml0c1gyR1picF93MzlIbzNhbkJMMGVjVXZSRFowNnpJMkc2eWIwOTM2QUM2SEtFb1NPaXRYVjlXWE5VTzhDaTREOWt3ZFFXc1V6aHpiWmVacnM2bWVTcV9oZ0tEQ04tYi1YbTFCS2FoaEc4NlQzYVRoR1NVdkRFNkpubkxhVUF3V1Y3ZzBZTEo5ZW9ybWR5QW5zOA?oc=5",
-    "date": "2026-12-07"
    }
   ],
   "pg": [
+   {
+    "title": "Reusable Flushable Wipes Market Forecast to 2035, Driven by Sustainability Demand and Premium Hygiene Claims",
+    "source": "IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSHBvWFNrRkt6c2FPcXVwUUN4aF9vemM4aEdQNDg0M1VwT18yMy1FclFoNU9kNlppSWN4eDZIVTdQWno0RkZJUWxvNkhnbmZfeXZic3B5b1FzN2hCUWVHTlVKY0hkcmtpUzU1TkhtNDU2ZEsxcFdfZEZkWGVIUWZQR0FUeWFDT3VHbUE0WGZiZkZid2JNcFdNTVJpdVNLOWRhRFFXalJLSDhSeTdkVmdoUkZ5T1cxSUVoVG1tTF9tR01fdm1feVBaNU1jM1hsbnRBbGNj?oc=5",
+    "date": "2026-12-11"
+   },
+   {
+    "title": "Maria Koutsoudakis Takes on New VodafoneThree Leadership Role",
+    "source": "https://hrtoday.in/",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRzdjRWRmNjNvYnhkeDU3UUNVeWFsT0kteHJwT0t1MFEzLXJvWWo2S0lmMzdQemdjU2RzbWh5Wm91c2JGS3k5c0Joa210MnU0OXlmUXlYUVpnQ0h2WkJVdnVrUS0yUm9IZUp6U2QxMWZlQkU5cUd6cXFqQ3ZycTlTQXRObHFuU09i?oc=5",
+    "date": "2026-12-11"
+   },
    {
     "title": "Procter & Gamble (PG): Pricing Power Is Intact, but Margins Are Under Pressure",
     "source": "Yahoo Finance Singapore",
@@ -148,21 +160,9 @@
     "date": "2026-12-10"
    },
    {
-    "title": "Head & Shoulders and the Dallas Cowboys Cheerleaders Team Up to Bring Confidence and Healthy-Looking Hair to Game Day",
-    "source": "Procter & Gamble",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFN0ekExNWNVUHhNZEpNcVBEWFBrN2pzRVE4cXpWNV9rdXVzZGFfMkpUNFRDSTFmUUxJN2g3dEtIODJFVjc1dUwxR1ZfbGRMaUxGcldjaXByTVljTHZHTE9WdmJfMmlueUFlZWNxZkdCQzRBQVY4aUh2MUFIbElwRVNyclFrdWZHWlFhSS1FSlpsMks2SEc1cGRhQ0FQNHlkSUc5aGdDLUx5Q256enFldDl5WTNXS1FZcU1ubV9TSjk3bDFzSnFvRXB5XzNhbk43NF9EOVo4dnAya014NndXWHVjVWV0aE1UX2ZfM3ZrOA?oc=5",
-    "date": "2026-12-10"
-   },
-   {
     "title": "Downy and Meijer Commit Another $100,000 to Operation Warm, Powering More Winter Coat Donations in Grand Rapids and Cincinnati",
     "source": "Procter & Gamble",
     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZFBKRXM0RXJiRVJ1WkFicEMtR085NFJIZHNCS1BYVUZNb3ppV1VqblVBM0lHd05FakloMHNaN0NhOG91d3k2SUdzaGlwQ0RDTm9oTGp0Mk8tWjhJRDJfYkN1UFcwQjBEdHZEVUt3MmN2MmpJMEdyLUYyMi1SUnBVYmkzOHhldjRPVHJZNDJsZ0hfUmxHcVhQM0FZTURXMS1LU3RMVFF5YzM3YkppRV9raGJma2V5bW5MWHh2eElicDI5SDFvSmRna09qUlNtREROd0wtN0haTjRjQ3RsYzdSQ09XcmVtUlVxTWRBWlo1eUhuZHZoZE5SXw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "title": "Church & Dwight Co Inc (CXU.HA) Stock Price, News, Quote & History",
-    "source": "Yahoo! Finance Canada",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xcTY4a2xiWjVoWWpNM1ctQkpGX0hsVWowU0xvSmZrVXRlaXg3M1dudE9lNTQtUHp1YzJIRmNiOEhkSzNsN1hES1NmQlVVd29yVUJyZ2h1aGNUcGRCWnRLQmlULWtOSXlw?oc=5",
     "date": "2026-12-09"
    }
   ],
@@ -194,6 +194,12 @@
   ],
   "app": [
    {
+    "title": "Thailand's Street Food Is Growing Beyond the Streets and Packaging Has to Keep Up",
+    "source": "The Manila Times",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFc3d0tqYmdQMklDWklOVWsta1paeTRwcjI1ZFBWc2hrSWY1X1JYLS1fQmdMT29qTXJSLUY1ZkR4NW54c1ZlMXdQbVVGTnhnSG5jaFNWTEhqNVpfSnJoUk1IZkF1d2dMOVcxd083aTJvMkVzTWVUb3gzZFdITmgzdC0xWF95YWczb25tX01WVVdDZkNfSFFQMnM4UkluMWJ0dW9aS08zeVE3Tm9wS0lFejM0ZnFrT3BMR2ZrV1FvNUdKd0RHLTRIVkQxS1I1S0RHMnRQdTVpaGlDc29BTzZ1QlhGMm5YOW_SAewBQVVfeXFMTjJRZFhTM1dZV25jVmdlNU8wdUxadVZ2ZmdMekxZeUNIVmY1MXAtdXNPZzhnTEhPbThqWTBKOHNIajJvLThsRnRYS2UyUDUxUGtQRl85YmtzeGdCdUFRRUx1UUwtTWZwanUzR3hYU1Q2RG1uZWduTzN3U21PR25oTWlyTFV0Qk5JZFVPT1dsWlZscC01UUI3c3hPaGZ1aWlsaXZ2WnpWSkVHbTJ2Z2JiU0VteENtN3BwazBFYk1CYnNmdWlORVFROUpuUWwxdDRXOVhyQUo1UnI5amlGMlZDWmdnaFZpV1I3S2d4VFY?oc=5",
+    "date": "2026-12-11"
+   },
+   {
     "title": "WhatsApp Adds Cross-App Group Chats in Europe: What Users Need to Know",
     "source": "TechRepublic",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkpETm9tXzZzS1pSa2prTDkwNjJURDNMZFJ3anhhNk1IT29KaERaQ0w5YTZnQ09VcE1MOGoxWWRTbUdHTVJIQ3dPZVM0bk0xOVdEdml6MVZXWW9iQndGaGZHbTZRWnNleC13QjhPa2c2NnJjX1BfT3U1X2EzUmFLQ0lUeFNCSjhadmc?oc=5",
@@ -210,23 +216,23 @@
     "source": "Nature World News",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTDZZUWhNNEVSb3pqNEpHOThjZFlEZ25zVnVSdDdZbUctRWlUbTRhLWRZNk1WQmtySDZyXzVDdk5DTmhLTG5ZbmxQTjdKQmRzY0puUDUyNWpKNTBDTElBSWJTeF9oU214aWl1UnROb094SHZ5ZnJuQWFBcTdjTHF0SXBFM1BvNHBsVERnWW44RndlaGI1X01La0ptXzBoTUpSVm9BY2dINVoycGhJZnBDRTV6aU9INTRhVDdUODd4bVV3YkpvTGttODBURDZJWHMtdkN5MHRDMFFNREpYSTd1NFFsX25vdw?oc=5",
     "date": "2026-11-20"
-   },
-   {
-    "title": "Cover Story 1: Only 3.1% of burned land cover in forest fires within planted oil palm area — Nusantara Atlas",
-    "source": "KLSE Screener",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXpYUmdSLUdFZWwtYUQ1eENTVmxpcVhRSU1pcUp4NTBoWl9leTAyUkFMWV9nUGdrUnNlQkVXNkEyUzdmeVNLWXJXQVpiVDhXbmdBc2hQY0ZKUXVCVVpEYWJBNnM5cWdOaU9VcjJWcElDcGlSel94anYwY2RaNUxTQ0VFcy1OdHNoZWlsclhPVUo3Qko0STFES0dadE9sREptRkR4bW1FQXN5Smd2cVpZQWVlYTc5bGFnUlVDc1kybjdYekRleGdTenlzR0xWc3BNSklDb0g0UnhuSGdUTV9PYmNXbDNlRVEwcnc?oc=5",
-    "date": "2026-11-19"
    }
   ],
   "hengan": [
    {
-    "title": "Did Chairman And CEO Merger Just Shift Hengan's (SEHK:1044) Investment Narrative?",
-    "source": "Yahoo Finance Singapore",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzdNaGg5OXZCSzU5Mjg4RjNYM1VGVWNXdFdFY2NwblpKOWZmM0pTUlAyQ3ItOWoyYXkzNmU1X3ZLVDhOcEdtMXBFZlp1THl6bGZPQTh1TlhYM0pzV0JuYjAtSXowRUFJLXJDMHl0bUpGSUktSkNWcnJoS3dBX3RhQzdxWQ?oc=5",
-    "date": "2026-11-07"
+    "title": "Refill Tissues Market To 2035: Premiumization and Private-Label Pressure Drive Value Growth - News and Statistics",
+    "source": "IndexBox",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcEo0NnVPX3VBQ3RZbUt6NlZoU0xSaWxlOUE4eVk4X201SW1iVXVPUGZFTTFhV0t0XzZWR2drY2ptQ2pudXpTXzJOaGU2SGx4bmFNOWtpT1gwZGFiSHJvMGJjWkxJUlE5WThIdTVkaWR0dHMybTVTOGdJTWNPQXBvZ2NVbXBlazVGcGFRdEZodXEwQnFwQi1wMkpsV0ZvNURJZWd6TGtpOEFFYWhKUWFDOVltN21zaHFGMnYzNzdKUVRXU2pyRlRLUTBhYXVRRU9VYV9ES2x4MTJkOUQtRThTNTJGdlFrc2NXSms3S3dR?oc=5",
+    "date": "2026-12-11"
    }
   ],
   "softys": [
+   {
+    "title": "EMPRESAS CMPC S.A. (CMPC1.SN) Balance Sheet - Yahoo Finance",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BMFMxUFZkZ2xKWFF6M2VMLUd1RDhXcnA4MUFxSDR5SXVSSk54c04wWllLbm5FRXRYdnFudVpPQXpjTVd3T2dLYTJyU2I4WmlvTTdjUUhLUnluS1k3dzg4MllZQWtoUWJXLVE?oc=5",
+    "date": "2026-12-10"
+   },
    {
     "title": "CMPC Completes US$170 Million Sale of Argentine Forestry Operations to Grupo Faro Verde",
     "source": "METissue",
@@ -244,12 +250,6 @@
     "source": "TradingView",
     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZjhtWDE2ME1iQVJ6S1NadE9wZ3hkUXltdXFJejBfclR4ZTlzN3FvNEJmempnTFRPSTB4bjdRMkNocUdTMVlMMHJqLUNabGUyRnY3VlVIcVFSMmFlS1RIeWY5Uy1MdTdXamVSbjNGRkNULUxVeEpicW5UOUJweDM3SjYzeXVOTE1HZGVEWll0ckdOdFNub2pWVVp2ZDJJT0x3MG5vZEwtaUR4ZHBJMlhvaTlwR0FQYjFxRWpUYld6ZUczWW92VDBPRVljay1fYmo1bmRpcG1udWtQWktCZVRNeHpIRExmeXZZbnNoMDJsbDVPNFJLVnFMYWM1elJHU3VQQjQ1WlVsQXJWX2c?oc=5",
     "date": "2026-12-01"
-   },
-   {
-    "title": "Eliodoro, Bernardo & Patricia Matte Net Worth",
-    "source": "Celebrity Net Worth",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1lJMDk5aTZnN1UyYWtsTDlXTEdHMU9NMnhwc1NVMV9PUHVjenYtSDVrdzhyNDBfb3pPZVY5TmMtU2hrbkdEX09JZnFCZFFsVDJVME5nTVBRRFZ1YlNtNU5lbktWaVY2WEVxYjItakVXS08yNHRac1I5VnJvOFE1X0JuR3pmT3pvb3drYWkzbXduTXVkYnNzQ1l2TnBSOWhiSk9tZWhYTXI3NHFpaXMtT1lScnBiZnVUSWc?oc=5",
-    "date": "2026-11-24"
    }
   ],
   "kruger": [

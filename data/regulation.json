@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-10T20:59:16",
+ "updated": "2026-12-11T22:05:21",
  "consultations": [
-  {
-   "id": "16414.0",
-   "title": "Certification methodologies for carbon storage in long-lasting products",
-   "summary": "",
-   "type": "Isc workflow",
-   "dg": null,
-   "start": "2026-11-12",
-   "end": "2026-12-10",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16414.0_en",
-   "areas": [
-    "reporting"
-   ],
-   "topics": [],
-   "keywords": [
-    "carbon"
-   ]
-  },
-  {
-   "id": "18352.0",
-   "title": "Amendment of the European maritime, fisheries and aquaculture fund for simplification and transposition of WTO agreement",
-   "summary": "",
-   "type": "Adoption workflow",
-   "dg": null,
-   "start": "2026-10-15",
-   "end": "2026-12-10",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18352.0_en",
-   "areas": [
-    "reporting"
-   ],
-   "topics": [],
-   "keywords": [
-    "simplification"
-   ]
-  },
   {
    "id": "16932.0",
    "title": "CBAM declarations",
@@ -907,5 +873,5 @@
    "changed": null
   }
  },
- "consultationsFetched": "2026-12-10T20:59:16"
+ "consultationsFetched": "2026-12-11T22:05:21"
 }
