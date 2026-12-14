@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:05:21",
+ "updated": "2026-12-14T22:53:27",
  "consultations": [
   {
    "id": "16932.0",
@@ -37,6 +37,27 @@
    ],
    "keywords": [
     "waste"
+   ]
+  },
+  {
+   "id": "19792.0",
+   "title": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions",
+   "summary": "",
+   "type": "Isc workflow",
+   "dg": null,
+   "start": "2026-12-14",
+   "end": "2027-01-11",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19792.0_en",
+   "areas": [
+    "climate"
+   ],
+   "topics": [
+    "ets",
+    "ets2"
+   ],
+   "keywords": [
+    "emission",
+    "simplification"
    ]
   },
   {
@@ -873,5 +894,5 @@
    "changed": null
   }
  },
- "consultationsFetched": "2026-12-11T22:05:21"
+ "consultationsFetched": "2026-12-14T22:53:27"
 }

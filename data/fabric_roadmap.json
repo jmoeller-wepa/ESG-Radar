@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:26:27",
+ "updated": "2026-12-14T23:18:02",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -308,23 +308,13 @@
   },
   {
    "id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
-   "name": "Workspace Private Link for Eventstream's Select Sources & Destinations",
+   "name": "Workspace Private Link Support for Eventstream",
    "product": "Real-Time Intelligence",
    "tool": "fabric",
    "type": "GA",
    "quarter": "Q4 2026",
    "desc": "Private Link enables secure, private connectivity between your virtual network and Microsoft Fabric, eliminating exposure to the public internet. With Eventstream's integration with Workspace Private Link, you gain granular access control a",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Strengthening-data-security-with-workspace-level-private/ba-p/5377347"
-  },
-  {
-   "id": "009295f2-84b6-f111-aaab-7ced8d70bb60",
-   "name": "Smaller max vCore options and resizing",
-   "product": "SQL database",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q4 2026",
-   "desc": "Customer can reduce the max vcore to control the CU consumption",
-   "url": "https://www.fabric-gps.com/release/009295f2-84b6-f111-aaab-7ced8d70bb60"
   },
   {
    "id": "54678565-fb68-f111-a826-6045bd0066ad",
@@ -415,6 +405,26 @@
    "quarter": "Q1 2027",
    "desc": "This feature is designed to visualize real-time metrics for Spark applications through a dashboard that allows users to monitor CPU and memory utilization at the application level for both executors and drivers, across running and completed",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-spark-monitoring-apis-generally-available/5172588"
+  },
+  {
+   "id": "46139b5a-c49d-f011-b41c-6045bd00f9db",
+   "name": "Airflow - Network Security",
+   "product": "Data Factory",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Network security is critical to running an effective and secured Apache Airflow environment. We are excited to bring Vnet and OAP support to Apache Airflow jobs in Fabric Data Factory.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/running-apache-airflow-jobs-seamlessly-in-microsoft-fabric/5172862"
+  },
+  {
+   "id": "e31334da-267e-f111-ab0f-6045bd00f798",
+   "name": "Airflow - Support for Apache Airflow 3.x",
+   "product": "Data Factory",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Microsoft Fabric Apache Airflow Jobs provided the easiest and quickest way to build enterprise-ready DAGs without any infrastructure requirements. They are based on open-source Apache Airflow and we have now updated our support to version 3",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/running-apache-airflow-jobs-seamlessly-in-microsoft-fabric/5172862"
   },
   {
    "id": "fbf626c8-726a-f111-a826-000d3a36696c",
@@ -555,6 +565,16 @@
    "quarter": "Q1 2027",
    "desc": "With pipeline Actions, you can now easily define a simple pipeline template that can be a single activity or multiple acitvities, without using the pipeline canvas. Simply tell Copilot what you want to achieve, answer a few configuration pr",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/ai-powered-development-with-copilot-for-data-pipeline---boost-your-productivity-/5172740"
+  },
+  {
+   "id": "6c71cf1a-007f-f111-ab0f-6045bd00f798",
+   "name": "Pipelines - Pipeline Dependencies (Run conditions)",
+   "product": "Data Factory",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "When automating pipeline execution across complex data ecosystems, it is very important to only invoke those pipelines when specific requirements have first been met. In Fabric Data Factory, we refer to these as &quot;pipeine dependencies&q",
+   "url": "https://www.fabric-gps.com/release/6c71cf1a-007f-f111-ab0f-6045bd00f798"
   },
   {
    "id": "c287226c-6ec2-f111-aaad-70a8a5b19412",
@@ -807,16 +827,6 @@
    "url": "https://www.fabric-gps.com/release/e8617575-b7bb-f111-aaad-000d3a373559"
   },
   {
-   "id": "02b2d2a5-ecc0-f011-bbd3-6045bd05dd14",
-   "name": "Anomaly Detection Events in Real-Time Hub",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q1 2027",
-   "desc": "**Anomaly Detection Events in Real-Time Hub****Overview**Enable Real-Time hub to surface anomaly detection signals as Business Events--allowing users to monitor, react, and automate responses to unusual patterns in real time.**Key Capabilit",
-   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/ai%E2%80%93powered-real-time-intelligence-with-anomaly-detection-preview/5172589"
-  },
-  {
    "id": "34fee3ee-8e3f-f111-88b5-6045bd00f798",
    "name": "Azure Data Explorer source connector for Eventstream",
    "product": "Real-Time Intelligence",
@@ -827,16 +837,6 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843"
   },
   {
-   "id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
-   "name": "Business events selector when publishing events from Notebook",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q1 2027",
-   "desc": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code--bridging schema discovery with code-f",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publishing-Business-Events-from-Fabric-workloads/ba-p/5359124"
-  },
-  {
    "id": "c300a8cf-863f-f111-88b5-6045bd00f798",
    "name": "Continuous ingestion from Azure Blob Storage files",
    "product": "Real-Time Intelligence",
@@ -845,6 +845,16 @@
    "quarter": "Q1 2027",
    "desc": "Eventstream can now continuously ingest file content from Azure Blob Storage into Eventhouse, streaming new and updated files as they arrive. Teams can analyze file data in near real time.With this capability, you can:- Ingest files from Az",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/continuous-ingestion-from-azure-storage-to-eventhouse-preview/5172749"
+  },
+  {
+   "id": "34fd093e-e9f7-f111-a2ce-000d3a34471f",
+   "name": "Dashboards Auto save",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "",
+   "url": "https://www.fabric-gps.com/release/34fd093e-e9f7-f111-a2ce-000d3a34471f"
   },
   {
    "id": "76968352-9a41-f111-88b5-002248085b3f",
@@ -878,23 +888,33 @@
   },
   {
    "id": "a697c5aa-c99c-f111-b8db-6045bd02b37f",
-   "name": "Eventhouse onboarding Agent (copilot experience)",
+   "name": "Eventhouse Onboarding in copilot [GA]",
    "product": "Real-Time Intelligence",
    "tool": "fabric",
-   "type": "Preview",
+   "type": "GA",
    "quarter": "Q1 2027",
    "desc": "Copilot based exprience that allows users to create and model eventhouse, connect it to Eventstream and OneLake shortuct data and manage it all via natural language.",
    "url": "https://www.fabric-gps.com/release/a697c5aa-c99c-f111-b8db-6045bd02b37f"
   },
   {
    "id": "714d2deb-263e-f111-88b5-6045bd0066ad",
-   "name": "Eventstream HTTP Connector GA",
+   "name": "Eventstream HTTP Connector",
    "product": "Real-Time Intelligence",
    "tool": "fabric",
    "type": "GA",
    "quarter": "Q1 2027",
    "desc": "The Eventstream HTTP connector is generally available in Microsoft Fabric, enabling you to ingest data from external HTTP APIs into Eventstream for real-time processing and analytics.With this capability, you can:- Connect to supported exte",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Supercharge-your-real-time-data-ingestion-What-s-new-in-Fabric/ba-p/5260314"
+  },
+  {
+   "id": "79338ca9-bd3f-f111-88b5-000d3a36696c",
+   "name": "File streaming - Continuous ingestion from Azure storage",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "Configure, view and manage continuous Azure storage ingestion to Eventhouse across Real-Time Hub, Eventstream, and Eventhouse.",
+   "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/continuous-ingestion-from-azure-storage-to-eventhouse-preview/5172749"
   },
   {
    "id": "409987af-d649-f111-bec7-6045bd00f506",
@@ -915,16 +935,6 @@
    "quarter": "Q1 2027",
    "desc": "Eventstream now shows live delivery insights, giving real-time visibility into how events flow from sources to destinations. Operators can confirm data is moving as expected and spot problems quickly without leaving the editor.With this cap",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing-enhanced-capabilities-in-eventstream-derived-streams-edit-modes-and-/5173180"
-  },
-  {
-   "id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-   "name": "Notebook as a Business Events Publisher from Real-Time Hub",
-   "product": "Real-Time Intelligence",
-   "tool": "fabric",
-   "type": "GA",
-   "quarter": "Q1 2027",
-   "desc": "**Notebook as a Business Events Publisher from Real-Time Hub****Overview**Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub--combining data exploration, custom logic, and ",
-   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Eventstream-can-now-publish-Business-Events-Preview/ba-p/5180050"
   },
   {
    "id": "f661c4f7-8d3f-f111-88b5-6045bd00f798",
@@ -957,6 +967,16 @@
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/introducing-real-time-intelligence-in-microsoft-fabric/5173208"
   },
   {
+   "id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+   "name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+   "product": "Real-Time Intelligence",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "Schema-aware Eventstreams (Preview) bring schema-level understanding to mixed event streams. Governed data contracts work through registered schemas. Existing event feeds work through classification, with no producer changes or upfront sche",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Explore-and-process-multiple-event-types-with-Schema-aware/ba-p/5376384"
+  },
+  {
    "id": "7c18efd5-e4c0-f011-bbd3-000d3a5b0efa",
    "name": "Workspace scope for Job Events",
    "product": "Real-Time Intelligence",
@@ -975,6 +995,16 @@
    "quarter": "Q1 2027",
    "desc": "Microsoft Fabric's outbound access protection blocks all outbound connections from a workspace by default and only allows approved external connections through managed private endpoints or data connection rules. It applies across workloads ",
    "url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/outbound-access-protection-for-data-factory-generally-available/5172006"
+  },
+  {
+   "id": "6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
+   "name": "Workspace level Private Link for SQL database",
+   "product": "SQL database",
+   "tool": "fabric",
+   "type": "GA",
+   "quarter": "Q1 2027",
+   "desc": "Private link allows customers to connect to their SQL DBs via a private endpoint from the customer's virtual network. Workspace level private links will give customers the flexibility to use private link connection to specific workspace(s) ",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Workspace-level-private-link-for-SQL-database-in-Microsoft/ba-p/5323519"
   },
   {
    "id": "119b19a6-70ed-f111-84e7-e4fade55d2b0",
@@ -1038,7 +1068,7 @@
   },
   {
    "id": "3253d652-cf9c-f111-b8db-6045bd02b37f",
-   "name": "Eventhouse Onboarding AI Agent",
+   "name": "Eventhouse Onboarding in copilot [PuPr]",
    "product": "Real-Time Intelligence",
    "tool": "fabric",
    "type": "Preview",

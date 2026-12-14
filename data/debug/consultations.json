@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-11T22:05:21+00:00",
+ "fetched": "2026-12-14T22:53:27+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -12,9 +12,9 @@
     "initiativeResultDtoPage": [
      "content",
      "pageable",
+     "last",
      "totalElements",
      "totalPages",
-     "last",
      "sort",
      "numberOfElements",
      "size",
@@ -27,32 +27,16 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": 20097.0,
+    "id": "19792.0",
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2026)11465874",
-    "foreseenActType": "PROP_REG",
-    "shortTitle": "Digitalisation of asylum and reception case management systems",
-    "currentStatuses": [
-     {
-      "frontEndStage": "PLANNING_WORKFLOW",
-      "receivingFeedbackStatus": "OPEN",
-      "feedbackStartDate": "2026/12/10 15:35:59",
-      "feedbackEndDate": "2027/01/07 23:59:59",
-      "isCurrent": true
-     }
-    ],
-    "topics": [
-     {
-      "code": "ASYL",
-      "label": "Migration and asylum"
-     },
-     {
-      "code": "HOME",
-      "label": "Home affairs"
-     }
-    ]
+    "reference": "Ares(2026)10534919",
+    "foreseenActType": "REG_DEL",
+    "shortTitle": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions ",
+    "currentStatuses": "[{'frontEndStage': 'ISC_WORKFLOW', 'receivingFeedbackStatus': 'OPEN', 'feedbackStartDate': '2026/12/14 11:51:21', 'feedbackEndDate': '2027/01/11 23:59:59', 'isCurrent': True}]",
+    "topics": "[{'code': 'CLIMA', 'label': 'Climate action'}]",
+    "initiativeTranslations": "[{'value': 'Схема на ЕС за търговия с емисии (СТЕ2) — опростена проверка за регулирани субекти с ниски емисии', 'language': 'BG', 'field': 'SHORT_TITLE'}, {'value': 'Systém EU pro obchodování s emisemi (ETS2) – zjednodušené ověření pro regulované subjekty s nízkými emisemi', 'language': 'CS', 'field"
    },
-   "openFound": 33,
+   "openFound": 34,
    "read": 300
   }
  ]
