@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:18:02",
+ "updated": "2026-12-16T01:43:06",
  "source": {
   "label": "Fabric GPS – community mirror of Microsoft's Fabric roadmap",
   "url": "https://www.fabric-gps.com",
@@ -204,7 +204,7 @@
    "type": "GA",
    "quarter": "Q4 2026",
    "desc": "Easily connect your Delta Lake and Apache Iceberg tables managed in AWS Glue Data Catalog and Amazon S3 with OneLake.",
-   "url": "https://www.fabric-gps.com/release/894a1ab7-bbcf-f111-a059-0022480a4ef9"
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636"
   },
   {
    "id": "7d974ea6-c7c3-f111-aaaf-70a8a5b194a9",
@@ -475,6 +475,16 @@
    "quarter": "Q1 2027",
    "desc": "Copy job provides a Salesforce CDC connector, allowing you to capture row-level inserts, updates, and deletes from Salesforce and replicate them to any supported destination.",
    "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Simplify-your-data-movement-with-Copy-job-CDC-with-SQL-estate/ba-p/5184211"
+  },
+  {
+   "id": "7927f977-b6f8-f111-a2ce-000d3a34435c",
+   "name": "Data Source - Catalog and sync metadata from external data sources",
+   "product": "Data Factory",
+   "tool": "fabric",
+   "type": "Preview",
+   "quarter": "Q1 2027",
+   "desc": "We are introducing **Data Source**, a new Microsoft Fabric item that brings the metadata of your external data sources into Fabric, keeps it in sync, and makes it discoverable in OneLake catalog alongside your Fabric items. You get one view",
+   "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636"
   },
   {
    "id": "385260b0-5b07-ef11-9f89-000d3a34b75c",

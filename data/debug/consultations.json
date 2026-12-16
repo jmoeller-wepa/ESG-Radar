@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-14T22:53:27+00:00",
+ "fetched": "2026-12-16T01:20:38+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -27,16 +27,149 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": "19792.0",
+    "id": 18052.0,
     "initiativeStatus": "ACTIVE",
-    "reference": "Ares(2026)10534919",
-    "foreseenActType": "REG_DEL",
-    "shortTitle": "EU emissions trading system (ETS2) - verification simplification for regulated entities with low emissions ",
-    "currentStatuses": "[{'frontEndStage': 'ISC_WORKFLOW', 'receivingFeedbackStatus': 'OPEN', 'feedbackStartDate': '2026/12/14 11:51:21', 'feedbackEndDate': '2027/01/11 23:59:59', 'isCurrent': True}]",
-    "topics": "[{'code': 'CLIMA', 'label': 'Climate action'}]",
-    "initiativeTranslations": "[{'value': 'Схема на ЕС за търговия с емисии (СТЕ2) — опростена проверка за регулирани субекти с ниски емисии', 'language': 'BG', 'field': 'SHORT_TITLE'}, {'value': 'Systém EU pro obchodování s emisemi (ETS2) – zjednodušené ověření pro regulované subjekty s nízkými emisemi', 'language': 'CS', 'field"
+    "reference": "Ares(2026)4546733",
+    "shortTitle": "Evaluation of the Clean Vehicles Directive",
+    "currentStatuses": [
+     {
+      "frontEndStage": "PLANNING_WORKFLOW",
+      "receivingFeedbackStatus": "OPEN",
+      "feedbackStartDate": "2026/12/15 15:34:00",
+      "feedbackEndDate": "2027/01/12 23:59:59",
+      "isCurrent": true
+     }
+    ],
+    "topics": [
+     {
+      "code": "TRANSPORT",
+      "label": "Transport"
+     }
+    ],
+    "initiativeTranslations": [
+     {
+      "value": "Директива за чистите превозни средства — оценка",
+      "language": "BG",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Hodnocení směrnice o čistých vozidlech",
+      "language": "CS",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Evaluering af direktivet om renere køretøjer",
+      "language": "DA",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Richtlinie über saubere Fahrzeuge – Bewertung",
+      "language": "DE",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Οδηγία για τα καθαρά οχήματα — αξιολόγηση",
+      "language": "EL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Clean Vehicles Directive – evaluation",
+      "language": "EN",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Directiva sobre vehículos limpios: evaluación",
+      "language": "ES",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Keskkonnasõbralike sõidukite direktiiv – hindamine",
+      "language": "ET",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Directive sur les véhicules propres – évaluation",
+      "language": "FR",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "An Treoir maidir le Feithiclí Glana — meastóireacht",
+      "language": "GA",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Direktiva o čistim vozilima – evaluacija",
+      "language": "HR",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Direttiva sui veicoli puliti - valutazione",
+      "language": "IT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Puhtaita ajoneuvoja koskeva direktiivi – arviointi",
+      "language": "FI",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "A tiszta üzemű járművekről szóló irányelv értékelése",
+      "language": "HU",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Netaršių transporto priemonių direktyvos vertinimas",
+      "language": "LT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Tīro transportlīdzekļu direktīvas izvērtēšana",
+      "language": "LV",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Id-Direttiva dwar il-Vetturi Nodfa – evalwazzjoni",
+      "language": "MT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Richtlijn schone voertuigen – evaluatie",
+      "language": "NL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Dyrektywa w sprawie ekologicznie czystych pojazdów – ocena",
+      "language": "PL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Diretiva Veículos Não Poluentes — avaliação",
+      "language": "PT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Directiva privind vehiculele nepoluante – evaluare",
+      "language": "RO",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Smernica o ekologických vozidlách – hodnotenie",
+      "language": "SK",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Direktiva o čistih vozilih – ocena",
+      "language": "SL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Direktivet om rena fordon – utvärdering",
+      "language": "SV",
+      "field": "SHORT_TITLE"
+     }
+    ]
    },
-   "openFound": 34,
+   "openFound": 36,
    "read": 300
   }
  ]
