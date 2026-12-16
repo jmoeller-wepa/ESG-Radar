@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:34:56",
+ "at": "2026-12-16T16:26:36",
  "log": [
   "kaub: ok",
   "mainz: ok",
@@ -117,7 +117,7 @@
     "vrws_ag",
     "vrwl_ag"
    ],
-   "points": 348
+   "points": 349
   },
   {
    "site": "giershagen",
@@ -157,7 +157,7 @@
     "vrws_ag",
     "vrwl_ag"
    ],
-   "points": 348
+   "points": 349
   },
   {
    "site": "kriebstein",
@@ -197,7 +197,7 @@
     "vrws_ag",
     "vrwl_ag"
    ],
-   "points": 348
+   "points": 349
   },
   {
    "site": "mainz",
@@ -237,7 +237,7 @@
     "vrws_ag",
     "vrwl_ag"
    ],
-   "points": 348
+   "points": 349
   },
   {
    "site": "leuna",
@@ -277,7 +277,7 @@
     "vrws_ag",
     "vrwl_ag"
    ],
-   "points": 348
+   "points": 349
   }
  ]
 }

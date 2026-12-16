@@ -1,6 +1,10 @@
 {
- "at": "2026-12-16T01:35:08",
- "failed": [],
+ "at": "2026-12-16T16:32:56",
+ "failed": [
+  "total: HTTP 504",
+  "nbsk: HTTP 504",
+  "bhkp: HTTP 504"
+ ],
  "details": [
   {
    "product": "4703",
@@ -11,8 +15,20 @@
   {
    "product": "4703",
    "reporter": "EU27_2020",
-   "partners": 133,
-   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=M&reporter=EU27_2020&product=4703&flow=1&indicators=QUANTITY_IN_100KG"
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title><script type=\"text/javascript\" src=\"/eurostat/ruxitagentjs_ICANVfgqrux_10343260715123811.js\" data-dtconfig=\"rid=RID_-59849377|rpid=-1802126957|domain=europa.eu|reportUrl=/eurostat/rb_39a3e95b-5423-482c-879b-99ef235dffeb|app=e63eebabdf39f376|agentId=3e"
+  },
+  {
+   "product": "4703",
+   "reporter": "EU",
+   "error": "HTTP 400",
+   "body": "{ \"error\": [{\"status\": 400,\"id\": 400,\"label\": \"Invalid value for 'sinceTimePeriod' parameter.\"}]}"
+  },
+  {
+   "product": "4703",
+   "reporter": "EU",
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title><script type=\"text/javascript\" src=\"/eurostat/ruxitagentjs_ICANVfgqrux_10343260715123811.js\" data-dtconfig=\"rid=RID_-1999013395|rpid=-742279108|domain=europa.eu|reportUrl=/eurostat/rb_39a3e95b-5423-482c-879b-99ef235dffeb|app=e63eebabdf39f376|agentId=3"
   },
   {
    "product": "470321",
@@ -23,8 +39,20 @@
   {
    "product": "470321",
    "reporter": "EU27_2020",
-   "partners": 108,
-   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=M&reporter=EU27_2020&product=470321&flow=1&indicators=QUANTITY_IN_100KG"
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title><script type=\"text/javascript\" src=\"/eurostat/ruxitagentjs_ICANVfgqrux_10343260715123811.js\" data-dtconfig=\"rid=RID_-407932386|rpid=295792089|domain=europa.eu|reportUrl=/eurostat/rb_39a3e95b-5423-482c-879b-99ef235dffeb|app=e63eebabdf39f376|agentId=3e2"
+  },
+  {
+   "product": "470321",
+   "reporter": "EU",
+   "error": "HTTP 400",
+   "body": "{ \"error\": [{\"status\": 400,\"id\": 400,\"label\": \"Invalid value for 'sinceTimePeriod' parameter.\"}]}"
+  },
+  {
+   "product": "470321",
+   "reporter": "EU",
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title><script type=\"text/javascript\" src=\"/eurostat/ruxitagentjs_ICANVfgqrux_10343260715123811.js\" data-dtconfig=\"rid=RID_71252780|rpid=816821390|domain=europa.eu|reportUrl=/eurostat/rb_39a3e95b-5423-482c-879b-99ef235dffeb|app=e63eebabdf39f376|agentId=45e07"
   },
   {
    "product": "470329",
@@ -35,8 +63,20 @@
   {
    "product": "470329",
    "reporter": "EU27_2020",
-   "partners": 100,
-   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?format=JSON&lang=EN&freq=M&reporter=EU27_2020&product=470329&flow=1&indicators=QUANTITY_IN_100KG"
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title></head>\r\n<body>\r\n<center><h1>504 Gateway Time-out</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+   "product": "470329",
+   "reporter": "EU",
+   "error": "HTTP 400",
+   "body": "{ \"error\": [{\"status\": 400,\"id\": 400,\"label\": \"Invalid value for 'sinceTimePeriod' parameter.\"}]}"
+  },
+  {
+   "product": "470329",
+   "reporter": "EU",
+   "error": "HTTP 504",
+   "body": "<html>\r\n<head><title>504 Gateway Time-out</title><script type=\"text/javascript\" src=\"/eurostat/ruxitagentjs_ICANVfgqrux_10343260715123811.js\" data-dtconfig=\"rid=RID_-1585588428|rpid=2042758562|domain=europa.eu|reportUrl=/eurostat/rb_39a3e95b-5423-482c-879b-99ef235dffeb|app=e63eebabdf39f376|agentId=5"
   }
  ]
 }

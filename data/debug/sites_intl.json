@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T01:42:57",
+ "at": "2026-12-16T16:35:06",
  "failed": [],
  "details": [
   {
@@ -11,8 +11,8 @@
      "id_stacji": "150150050",
      "stacja": "Piechowice",
      "rzeka": "Kamienna",
-     "stan_wody": "110",
-     "stan_wody_data_pomiaru": "2026-12-16 00:50:00"
+     "stan_wody": "115",
+     "stan_wody_data_pomiaru": "2026-12-16 15:50:00"
     },
     "points": 25
    }

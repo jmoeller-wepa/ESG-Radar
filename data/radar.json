@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-12-16T01:20:23",
+    "lastFeedRun": "2026-12-16T16:04:52",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -40731,6 +40731,621 @@
       "nextDateLabel": null,
       "source": "WEPA sites · France (via Google News)",
       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOYkVXcjNucDBvaTR0TUFvdnN3MlIyQl9IMnd5bHltbFBYTlY4SVpBNHBldk8wNGVXSWhCWUZlY2JJWXAtWGpzQVpJRks2MHVaQ3labU1sV3hSdWlkUmRtSkNPRy1QdUs1cHdNaGJ1WFRDbjJaU1Rla1RUa0JMbTRmQ2pIcGNMQ2l5RUs4RTdUOUNpV0I0cUZFNUF4VjNWYVItMmlxWUJydDZkWTYyVUNiSEhZWnhQM2pwT1JzMkRucHJGVkRvYnVmaXhwRmlqX3JOclQxc3lLanVSeWpUeWdNbkZBQUV0ZkQ4TVlzQnh6TEl0RTJPRFI5WVhnbXgzOWFOWEtTa1F2c3paSTdZelFJZWxVbjZXSlJmbTFqbWYtdXlTLWpF?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-bab42aca15",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Codex"
+      ],
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-e7422d0444",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Circular Economy"
+      ],
+      "title": "EU Commission Launches Circular Economy Act",
+      "summary": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA), with the […]",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Today",
+      "url": "https://www.esgtoday.com/eu-commission-launches-circular-economy-act/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-circular-economy-act",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-4d8672a73d",
+      "date": "2026-12-15",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "FR TEG meeting 15 January 2027 (virtual) (TBC) - EFRAG",
+      "summary": "FR TEG meeting 15 January 2027 (virtual) (TBC) EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUlRNMnY1UWpXRXhFVUptNHF6OUVPLUZjM2RFc1NfZXBIalhKekg4eExBdXVEbXc2bjI5d2tkbjctVlhHc1dhc1c1Z19Tcm55VENBV3RQcGFrYlpkY0YwN2VfcGVFdTV4LUl4Z0h2TXpwdGNWalhQb2tLT2VJOXlmQlZycTVHWjl3TlZQd3JRSGRmSjNqb09IU3FROTQxYTdjbjdnSzhR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-8302d9392d",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Log in - EFRAG",
+      "summary": "Log in EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbEdnWmpQNzE1bjVmM1RsZlAyZ0JfYkhldmtvRWVqc2hpaUdpdW5OQnE4MGhMdUxvY0ZVb3JaMEF6VGx6UkZYbDdweFp1LXB1SE10aWxuNE56ZHYxeVZCZFVUSDBsMWJHZ09MS1NlWDN2c0ZISEh5SkhhZ3RRVmpHMGVMMjc3Q0R5ZHhRV3VudS1CRE5UUVBDSm5YSXhYSWNrSldVTVZRSXNFYUxyaUE0a0dhd2RTdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-cd37ea78de",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "MEPs welcome vote to reduce scope of emissions permit rules - Agriland",
+      "summary": "MEPs welcome vote to reduce scope of emissions permit rules Agriland",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrial emissions & BAT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSjdRUXRJblU4NzV5ZGtPQ3NPZWFFM3g2amVhVGZRSWlEM29KMHBlV29fS2VGWlo4ZTFlaFJzalptRnFqSDVZUUllZ1dzTVpVbG5yTlNXQkhjS3RaMzBtcm9Ld0hWNUozcjBBLW9BMkd2UU1XYndZWFhySjhrRmFHcUhLY0NUMlJrNGhMNHVvcTJaLW52WW5NcWdmc0hadw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-fb1778c831",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EU-Industrieemissionsrichtlinie: Tierplätze sollen wieder Ausschlag geben - schweine.net",
+      "summary": "EU-Industrieemissionsrichtlinie: Tierplätze sollen wieder Ausschlag geben schweine.net",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrieemissionen & BVT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcUN2NnNkbkVCTlFrNzdkck9jLWRIa2s3bUYzV2pBN3hWWmlNN0pnbEg5SXVQX20xTzMtSTB1UF93cXFhVVRudzFWa1VhMEt5dV9CSkw1RXVqS0J5T2JHNXRITm80clZ1TjBtV2JqbGM2Z1hiWlVCSExtc2pxbmhGRWtxSGZYbS1UbTNjVklB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-29bce0a1ae",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Immissionsrecht der EU: Tierplätze sollen Ausschlag geben - top agrar",
+      "summary": "Immissionsrecht der EU: Tierplätze sollen Ausschlag geben top agrar",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrieemissionen & BVT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVJVVnRaX1hjejhRYkpkYjczNUNsamhleFdfYW5zd1ZvdkMxbFVCVlFkMm50X3lTYm5qT1NENGhxTkxkYWw2cUJkaDNIaVhHemprenVMN1dETzhUY05sUjV0Zk5FM3NIMEUtZzFtdTgwZDE2c3duVzFETExReGNOYXA1Xy1MSWRxQWV6TUV2cXh2TzZHTlppR2RqcHJEREwyajdMM2F1NWxDSTU5LW5rYjQ0WFJKQnRmOWRsUTlIUms?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-6ccbb5afcc",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Metallrecycler fordern planbare Genehmigungen - RECYCLING magazin",
+      "summary": "Metallrecycler fordern planbare Genehmigungen RECYCLING magazin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrieemissionen & BVT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemkwRE1ISkgtY0V1VU9RSndjOVZYUm1GQVZld01DTC1OM0VsYmJfWk55VHFwZG4wSmRrNTF4MEp2T0tvVlZmVkVzSWgxR21Ta1J5R3BRV1dld2FSZ0x4aHJtTTVHNW1GcU9nME1Fa2piT29aVlp3cDRLM1lOZ1RpTEx4UGVLNDEyb2JVaEFvVQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-29c3a852dc",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Strompreiskompensation: 31 statt 11 Branchen – Was die Ausweitung für thyssenkrupp Aktie, Salzgitter Aktie und Stahlaktien bedeutet Entlastung für wen? - AktienCheck.de",
+      "summary": "Strompreiskompensation: 31 statt 11 Branchen – Was die Ausweitung für thyssenkrupp Aktie, Salzgitter Aktie und Stahlaktien bedeutet Entlastung für wen? AktienCheck.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWV4alJkdFBPMHJwcGFzSmlxYThnYXNGTmhtYV8wZGZGalJPX0pOMGZKcW9fUWwzYjVUQnRtRnU2UUVBZ0JzeVFDVXJYZU54WVRpcXl0WkltYmg5bk9iRlN3UE1KekpNa0pqVlFacnppU29vd2N6azlsa3NxcURkZjNjb3dvdHRaN1gyQ05NWTBxRG5MRWw5TFJ2MDZxRE5ZR1ZaaDFCLXptV3J4ZE5Bdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-56c382237b",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU adopts simplified state aid rules - Reuters",
+      "summary": "EU adopts simplified state aid rules Reuters",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdDhZc0R4OThSRURETmoyUUxRQ2tQTjc1Y3dUaVRLdHhCdWR1RDBxRTJvdFZ4S2tWcUFES3B2RElTYjJQWFBZWURZSGJPbWVOd0ZtdjNhNHdXRUtlQ0xJLUctR1N1c2pPM2FXS2VTMU5ONjd3UXVFTnlUc0xRYWlRQVBNeDI?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-01219de28e",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Commission adopts new Rescue and Restructuring State aid Guidelines - The European Sting",
+      "summary": "Commission adopts new Rescue and Restructuring State aid Guidelines The European Sting",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlJWc1VCcy1zVWZNdUhOeVBZakd4cFJHSVV2bXFJekVwam9kT1E5cS11X1RNY0duWElEVmNyN0VtWGptOEg0NGdrMlQ4ejVfa3FvVmh0V1ktaXBMVlZ1NmsxWGNNd1lTVHdhX1JDNS1iWndGMy1zYndENTdwS0NaeHZSOV9SNll2aFdYQ19WVkM3SnF0Yl9FekFxOElBbTNqMi1tRU5qRFI?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-0553b8913e",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "How CLIMATE-2026 Bridges Accounting Rules and Real-World Impact - Akamai",
+      "summary": "How CLIMATE-2026 Bridges Accounting Rules and Real-World Impact Akamai",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "GHG Protocol (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGp0T2ZhSDIyLURuZzFwbWlUd21FYXNkeExHQXhmUFVqSGxtaUE1MFJZUDh2ZGZScmh4akRqQVJjUzl2YTJ0MHBqTnFWM20tblc2a3dra25vN1FSOWR5TnF0WkY3bklyUm1EWkFoSGZ3VmUxSmh4RTAxT2thS3BUOXJKUngwelhKWHNhcEc2a1pmUjJDUWxOTVIxUjl4Tms?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-3ace1b93ea",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Fix Auto UK reveals sustainability successes in new report - Bodyshop Magazine",
+      "summary": "Fix Auto UK reveals sustainability successes in new report Bodyshop Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "GHG Protocol (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2pCa1hqSFktd1U4OGlIVDJZdkI0YnhGVzJPTGtVTTlRR295MTBhR2k0TkVNeUhFVWt0U3k5Y0xXNFAwQkVXWnJDQ1haSmQxcWkwc1QzZDJLZHhYWEJsaG9RZG5ETmpIVGRObTNDN1BWbWZLbm55ZHRodng4NFR6Ml9xc3FyNkpxbmE2eHFZdzFQbGhDbkhvN0xtUndqUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-2f3946918d",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi, Lidl und Rewe: Studie zeigt, wie Kunden beim Einkaufen Milliarden Euro sparen können - HNA",
+      "summary": "Aldi, Lidl und Rewe: Studie zeigt, wie Kunden beim Einkaufen Milliarden Euro sparen können HNA",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGlkZWJBNVdlV0VONy04aVNTVFlLYkxFMjBQRUI2WEJySi1mSkFNS1NnbkVITzFkM3BfSDdyem5wS3lHMGVaZHdScjJQalF1X215dUJ1UERuc0RVOVh0ZEtFYWp6eFRKMVI0ZzZPQ2NzRHhrQjhlNG5ka05zVTBYSkItamlmT3RkbURmUmFVQVRRMDV2dm1xdkFHMGFyaXVhc2NkdVBKUVF2Zw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-4af9e4a3b0",
+      "date": "2026-12-15",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Kurz vor Weihnachten: Lidl setzt vorübergehenden Butter-Kampfpreis - Lebensmittel Zeitung",
+      "summary": "Kurz vor Weihnachten: Lidl setzt vorübergehenden Butter-Kampfpreis Lebensmittel Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWW5kT051bzczbXVuQTk2V3QyOFhVLVZCTkVIQkI4ZTFrVTB2R1djTXhfQWhSWnh0VDFXUHRhYVpCQXZxVHNVNDJuUmVWRFpJTjJGZ0o1b19STGFZZ0ZVWm13TmFadXVEOFBxd05qdEhvY1pqSXNDdXpnVlNiWXh3RENFNl9pYmU2WEN1YXNzR2I4NUo5WU8xWnpzRTVnbEdJRzJiUnpQVGpOcjBTUGM0N1U2X0J6cjFBelFsRFI5QzRCRU51eWM0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-ba47df4661",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidl hat eine eigene vegane Welt – hinter diesem Namen versteckt sie sich - DerWesten",
+      "summary": "Lidl hat eine eigene vegane Welt – hinter diesem Namen versteckt sie sich DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHd4NXcwZUltUEcybTNIOXRxblR2X3c3LTBLNWFPTTd6NV9hcFhoQThxcHFhZEZOejFPcHNZbGFvVlpweTI0YlhkSFJOck8zczlsNC02ZVhZZWFBbXVxQkwtVUh2UXZrV0ItSWluRTJrUktEaHpnWXBLNl9JRGJRdE0yZTVBM3JuLUd6Rk5xXzBSRWIzMlRTNHpMYUU4RHU3cE1TcUlMQkxPWjFwcWFKYU4yeE5xQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-5c345ebf07",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Design: Edeka meldet neues Logo für Bio-Eigenmarke an - Lebensmittel Zeitung",
+      "summary": "Design: Edeka meldet neues Logo für Bio-Eigenmarke an Lebensmittel Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRFI5VC03cjZsX244QTVaSHBab0FKSlpYVFA2SXR1Q3BKRWxGSXFRYlhnZTRFbEJjWTFsVS1DWUNpSXZDQ2pFbVNmbllZT3lrOGZhdW1XbEluRzBkVTVmR0tjY2xhb2Ewc2JMVWRkeXk1WG92WTZZWWh6czJ2UGxvLXpvUEpvMEl0LWtYS2hFRHNWV0JrZ2V3VEd1X1JwTkdqZWVZVFdhdnRxMWVBYThfNDNYUWVMQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-90e56ce739",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Weniger Inhalt, doch der Preis bleibt gleich: Dieses Edeka-Produkt ist Mogelpackung des Monats - Yahoo Nachrichten",
+      "summary": "Weniger Inhalt, doch der Preis bleibt gleich: Dieses Edeka-Produkt ist Mogelpackung des Monats Yahoo Nachrichten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTFPa0ZFZ1YzQnhDTGx0c1ZpRzhuaHNzTTlQanc3bU5tNFVpdExxSmdYYWRIaWMyTXV2N3VjTWlzWDA5U3lUUkZWR3lneGhUQU1nd0I5dUpOOVpFZWx5VzBuRlJ1N3VSbWMxaU42MjF6MGE3YkZpWkMwVGszTk9uTlE3ZFF3Z1p6dXlZ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-a85a51fdec",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Qui possède vraiment Auchan ? - Le Quotidien des Entreprises",
+      "summary": "Qui possède vraiment Auchan ? Le Quotidien des Entreprises",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWlNGdkh4MVlpdnBudzhGRjZpYW1faHYyTTR1a3JEelBpWjZLeHVzTEwxSWVLUWRIbnhSN0F0OHNlVmkyTWFCN0c3bXRKVXZYbmxJUW5jY19OSlpKd1FPZWlvcENJUHpUU3Z3Yy1XVTR4dmFyS3I0WjlNSENxZHhHZ0cwNFdjckdjQmZDTExlYTU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-1b4ca4c849",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Asda pledges 80% British pork in 10-year Cranswick deal - The Scottish Farmer",
+      "summary": "Asda pledges 80% British pork in 10-year Cranswick deal The Scottish Farmer",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTTEzb1BQMlBydy1vcFVsM1NqOS1ja0NOQ0hUN2hMbEJ2WDVPYjFXV21HQVNzQWp6cExvR0lrRVJqWmdFYVp1bHBoNnkyMjF1MzY2VGtocEswTlV5UmtfY2R2ZnYxOTZxMUR4MDVQMThCclUzMUZLZmFYcWQ1TzNrS2h4U1dSZWlTN1RNN1BWNC1nMzhpbUg0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-a23676113c",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Yangguofu Group Receives CDP A- Score for Climate Change - Macau Business",
+      "summary": "Yangguofu Group Receives CDP A- Score for Climate Change Macau Business",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU1cxTzdHemg3REcxb3ZzdllRYktBNjZZNHZaYk55bzVRZU1qUWpHVWFwSml0RDY4OEM2WC02eFZrU0hwdnhGOFd1YnJUV0NpVm14T255Z0E2T1hoV0VVTFF0VnFTVGRncEZrOUJGR1QyVDN2dUxQZVN2WWFtQTdBZDM4VmxGZWQ5ZVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-66b9ed1b52",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nouryon Earns EcoVadis Gold Rating and CDP B Ratings for Sustainability - Chemical Industry Digest",
+      "summary": "Nouryon Earns EcoVadis Gold Rating and CDP B Ratings for Sustainability Chemical Industry Digest",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT05vUFBsVWZPV1M5N2JieTJsaElhcEZEYjczNGozYWpfQklsdlczMlNmX0F5ckswZmVsOWJZckFIME1oalVROW9ZSVpmbjZzYVIyV2RZdVdqNGJPaU93VFRkTFBqQnlxUUtPekhJWTNwQjJhVVNlYUJvY0J6cWtMMXNncTU3RENXU2JlZ3o4TzRlOHFVVTY0R1h5dEZuUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-ac1bca4bb2",
+      "date": "2026-12-14",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "reporting",
+        "customers"
+      ],
+      "tags": [],
+      "title": "AI-Driven SBTi: How Boards Can Scale Net-Zero Execution Without Sacrificing Auditability - Nasscom",
+      "summary": "AI-Driven SBTi: How Boards Can Scale Net-Zero Execution Without Sacrificing Auditability Nasscom",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHdZbVlNbldmVUNpZzZUTjU5THdTelJjam52amtfVTkwZ3IzbU12aFgtOVM0TmFEZ1lneUNFbDFSNmhJYUNNT1FGLVZmay05Z2xFcnRDQXd4OTBKYU1ONkYtRlBaVU5xUVhqTldrWkM3cGJOWDMwb3ZDOGZGa1ZpaUVpRUhYeHRUaXFwMHVuZlYzeDZCbEpBYlB0QzFqQTgzODEtQmNwSmkzMTZENXZNUlI3QVhBYWRYOFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-b22b7a49b5",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Bayer: Konzern stärkt Herz-Kreislauf-Pipeline mit Kooperation - WirtschaftsWoche",
+      "summary": "Bayer: Konzern stärkt Herz-Kreislauf-Pipeline mit Kooperation WirtschaftsWoche",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN1JjMEZBYVJNenZObUxNSFpOeE5wdlk4Z0dIZ2dRQnk0M1RIdkM1MFFTcFU5YWZpSzRTSm5JQVE5aUFEY3B2ajJadVpObTF6ak1KRVlZWTE4amNwYjhKaGFWT1dEMTNIc1V2bG93bXF3dWNjdmktTUNQQmRlV24zS1UyMjZ5R1F5Q0pyWmkyQTBtYmtiVTRTQ05IczMyX0xqXzd0T3Y0WkNzTTllSG9RUEc2am9EczI3VXc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-6804b67dc4",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Endlich genug Wasser! Warum ein 61-Tonnen-Gigant jetzt Sachsen-Anhalt verlassen kann - MDR.de",
+      "summary": "Endlich genug Wasser! Warum ein 61-Tonnen-Gigant jetzt Sachsen-Anhalt verlassen kann MDR.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM0VDUFZ5UEJEcHJPWkYzTUVWM0Nhd1cyMWpoYWE0TGFhb1hyZW9rdGVxSlJJUlo3dlFvby03QU53Q0JHOWtGREFlT0NsOEd3NGlLYlo2Tk9KSzFaSENrRlZRMld1RWprZkR5QUEtQ0JKbm1HR0w1d1pGa1JIWnlPRFRvV05FcmVuNmI3R0pIaXR3ZjNiWFhLX2VHNExRWXREeUp1aTlNTzI1WGhOQTQ1TWVmMEdZS1k?oc=5",
+      "origin": "feed",
+      "added": "2026-12-16"
+    },
+    {
+      "id": "feed-3f838f61f3",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Proaktive Maßnahmen zur Bekämpfung der weitverbreiteten Dürre. - Vietnam.vn",
+      "summary": "Proaktive Maßnahmen zur Bekämpfung der weitverbreiteten Dürre. Vietnam.vn",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nRWNOTXEycWtEZ2ZPM3o5WFJ4QU1JOXlOa09iUWhGX1F1SklxNlhKV2N4YTUxUFU1a2w2cFZ1T0p0U281OEUwS2NSLTkxenRiRW93QkVvSVpONmE0LVJJUkZtNjJFY1hpRUhkNjVWTlNwbW95d0E?oc=5",
       "origin": "feed",
       "added": "2026-12-16"
     }
