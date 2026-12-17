@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:35:16",
+ "updated": "2026-12-17T12:12:53",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
@@ -10,14 +10,14 @@
     "date": "2026-12-08"
    },
    {
-    "title": "WEPA & WWF: Hygienepapiere aus Recyclingfasern",
+    "title": "Recyclingfasern bei Hygienepapieren",
     "source": "WWF Deutschland",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrbmpZM1IxeXg1aUxybkNUMTd1VkVsV0ZxdHdBYUNSWXM0cUlENWJyMlQyRkNjemhraHFFaDM0dVpsZi1BOHYweUdLLTFWWlhQcWJLWkl3NnJiLTcxRFNGMHFFY0E?oc=5",
     "date": "2026-11-19"
    },
    {
     "title": "Hohe Energiepreise, klare Worte: Hendrik Wüst bekommt Einblick bei Wepa",
-    "source": "WP | Westfalenpost",
+    "source": "Westfalenpost",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBaSjFxMF9IempZaWY2aXN0M29ILVVGX0NzZ1E4dlRXNmRpbjhOUjR5eVozVnZnZXdraU82M2puX01VV0V4LWhuZjMtU0xuajg2dzFfSnNOQ3BVMEJTWkFnZFlDWjdHc1BWclcyaDNkVEh4WFhTNC1WYWx3anVPTk92MndZcjRKRFhkNHRMeDhSalFqeUgzLVdNemItQkd5R0tEclJ5M3hOM1dVTE1hSmoxNi1hLXI5bGxUQTlHUmV6X2tUWkE?oc=5",
     "date": "2026-11-16"
    },
@@ -30,6 +30,18 @@
   ],
   "essity": [
    {
+    "title": "Invitation to presentation of Essity's report for quarter 4 and full year 2026",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOczdKVXo0TjlzVGhrTkxxU3ZDR0I3cGNJa0o3S1VLU1RnLUdqb2tGN2JjTFRCU0RoNzJjam9kc2diSEp1Q2tSYjhnazJqSGpIcXNXTlBvbnVVSlBiQmMyOURyQ2dZZlc5TTRBMW8zWmJZMlV0TTZGd3l6V29YUDMza242bHBtNFhqSlE1OF81eXZTTXljQXV5NVdFWkFkUzlUMVJFTHo5NnloeHc3Z1pvVzkySXh0WWpSekRodVptRUMxTUxJWWxJN2lPMFI0ekdTTGFyWkNR?oc=5",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "Essity stock: Fourth-quarter and full-year report scheduled",
+    "source": "AD HOC NEWS",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRU52TEhDQmFFZzg3clc4WFpCX1d2S3ZRNHlhUHB1ZE9sbUJkY3RKazNvOG16R2tLN20zS09uWEdYNC05ZFdSUXEwRUZ3alFPZjJEcDFoVzRzXzlVd1prTVJlV3VqS1gyMlZXZENDRmtsRC1MT1JEbWVRbEdWNmJLdmkwaUY1MEExWUdoZVkxRy12SFk1em5pdnB1YXBjb1lIN1l1NGVDNU1PWWZXT1o1bUw0QkxleDh1UGVSX2FR?oc=5",
+    "date": "2026-12-17"
+   },
+   {
     "title": "Essity invests over €50 million in two new incontinence production lines in the Netherlands",
     "source": "Tissue Online North America",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ255VmV2LVF4OFRSLTQ4Ti1tVlpHdVl0SlFLRUNBc0VDZUNJWVVyV2hqVF9xbE9xYjM4STZ6aXNSbXgzbm1JN2NieTl2eTdlN3M2QVNBZHZvUE1qSVdGRTRZTkhNUUtxRlo3VVJFUDlWVFlKem5CempZbTgyNUI1LWNmRC12T2lmU2hZcFFvamtMd2NHNHMzdmtnWXZZWmt3UWFiRHBWNEktZzNnbENpemRfZXpHSURBZUtZRHRnY2dhdEtfUDJJcg?oc=5",
@@ -40,18 +52,6 @@
     "source": "Papnews",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rM2VlQ0kzUVdlQnh5R3Zsc0EzWmVwdURocUoxQnlmN3R6RkZoQzhZcXVVZFRwdERDblg3NDQ0aVM5Z1lYclhLQnI3VUNCVkdLckdqeVBxTkFaQW50aTNGZW04WFVkY01CM0piNFRn?oc=5",
     "date": "2026-12-16"
-   },
-   {
-    "title": "Essity Toasts 240 Years of Tissue Brands It Could Sell or Spin Off",
-    "source": "Wood Central",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZURUdmVTd25ybVdkcXFkUUMtSi1lR0hQN3Y4eE82bmdmSzhXWUF0QUktRHZqTWctb3pwc09RMmxJc1pnNHF4SEJsSkxhdUIxZWRFOFFxM09kTk5rZm9OemxJRHVLN0IxbEU2Rkd1dW5VUQ?oc=5",
-    "date": "2026-12-15"
-   },
-   {
-    "title": "Nordea raises price target for Essity, sees significant restructuring potential",
-    "source": "www.marketscreener.com",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd21DeGo0MHNGT1huVjAzT2RVdjJ3ZXhkZ0JpeVFDTTB1bTdqR1E4RlpQdXY2aHpmeXJENnlHeWRIMVdzX3E3ZmYxTEJWZmZ0dnpDenFYdEdFQ2N4SlZEZWgzeE91Y2ZDRGpwRW5tUnhoTnE3dkg4RGFyUGRxVG8tSGd4eTl3U1M1TW1LY2NIblUwLWRLZDFWaG52WEdHVWM1LTBYTzhQX1hWc2plQ1FjOEN1YUQ5Vmdja0s1R2pMNXFrNUxVcXBxZkRwYw?oc=5",
-    "date": "2026-12-15"
    }
   ],
   "sofidel": [
@@ -68,15 +68,15 @@
     "date": "2026-12-02"
    },
    {
-    "title": "Sofidel announces double-digit price increases across European markets for 2027",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3NiNktWa1VuZVpHTWx6OFNpVjY5VVF0YWFFdTV3OGZnNy0xVHdkRmRpcjl2eDNwdm96N0N5bzlnQ3doVVRfYUx2T0p4bEtjRWVhRzBFTFdWc0h1Z3otQmdGV1J3VWtLZGpNZXVZcXdKaDNLUjBLX1d2UG84dTl2dmtHd0hlWWFONkthM0FfRE5SenpwMzlVOEs4VlFfaVlUODJaOEE4eFk1emFHUE9UMHFZeHRmTWRD?oc=5",
-    "date": "2026-11-26"
-   },
-   {
     "title": "Sofidel to hike prices for tissue products in Europe",
     "source": "EUWID Pulp and Paper",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTh0YVU3WGlFWWVRV1JtbE1XaHFQU0wtdUdlYTRYSU43SWZZdnZOR2hNbVNIVjhzZlByRW5BbXRyYXpIdkwtLWNUc2lTeWNOOGw2VDdGNU1uY3kwTXFNSmEwdEkwLVlFaXppSGZkLXNablpXMmtIcldDdmkzVmN5eURtS2stNVRoUHNQbENyMDRmWEt5T2ZLbjliUGRyYWJwT1FnZVFR?oc=5",
+    "date": "2026-11-26"
+   },
+   {
+    "title": "Sofidel announces double-digit price increases across European markets for 2027",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3NiNktWa1VuZVpHTWx6OFNpVjY5VVF0YWFFdTV3OGZnNy0xVHdkRmRpcjl2eDNwdm96N0N5bzlnQ3doVVRfYUx2T0p4bEtjRWVhRzBFTFdWc0h1Z3otQmdGV1J3VWtLZGpNZXVZcXdKaDNLUjBLX1d2UG84dTl2dmtHd0hlWWFONkthM0FfRE5SenpwMzlVOEs4VlFfaVlUODJaOEE4eFk1emFHUE9UMHFZeHRmTWRD?oc=5",
     "date": "2026-11-26"
    }
   ],
@@ -116,8 +116,8 @@
    },
    {
     "title": "Can Kimberly-Clark Sustain Its Consumer Tissue Share Gains?",
-    "source": "Nasdaq",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd1BVZkhCUXl5Sm00R1RjNHExQmZaU2UzZ1ZmTDhmU0FTS25uRXRFT2JPOU03dk9TOWREejdMN2xZTy1kSDVvR1JlYjc3eDhvb3VBZDlrWGs3ZHhPWFBBOVl3WWxjNFUzX2FHbi1qWXR3N3kxTWVGSXVFVFpRN2ZEMVFNMGN1dWRpc2hKRGJIMnFzTkRJ?oc=5",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXZTNHU2MmtCeWUzNmZtMFBBX0g3OF9qeE8taWdBTDdPTTdqdXFOV2JMaXVwbXZ3Q0VEb1dGTmZ3dzdMbmlMNElFMml6QzQzQjRrWklVMUhiWUU0MHBYa2V0VkxoTUMwNi0yRmgzaUp0Vk0xczVHVHhxU3JSM0VBVlN6VG50V2U5UTlDRmZ0X3VJT0w5bGtZTmY0NWpMX1JCT1E0alRn?oc=5",
     "date": "2026-12-14"
    },
    {
@@ -141,22 +141,22 @@
     "date": "2026-12-16"
    },
    {
-    "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
-    "source": "The Globe and Mail",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSzNVNHBHaWNsZmNIQTJfMFN6Uk9sZ081Z1dxTVZMRFJYeUViQVVFamhIWm5tTDVkNDhTcWZxSEVHYzJNb2laa2lYZFRxeWdRaTZUaHhWeWxEMnZpSXVzcmY4YURvRnlxY2FFSVN2SEdZQkhuSE1ZM0N2a3U1YVhQVDF0b19QUU9FMmRVVURMOTlnSGVsRlhYY0tOdXdpazRvWjVuV2x5R3A4X3BIdmtGd2pabENjN2dVank5elZubDE0QmVXMzVCSzk1UmhmZWI2dHo5dkgtQUlqU1FyQ1FhLXdfbThWbHpvcldJ?oc=5",
+    "title": "Sustainability & Policy Forum Unites Industry Innovators and EU Policy Makers",
+    "source": "Nonwovens Industry",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYlZNTF9NQ0VRQXN4TFBwdmZjRndsR01yaWRwUFlOTG1ETE9DY3pzMzlGS3pqdUJGNWlZeDE4S2NFVnNiVzdTWm9FcnFaLS1yNjdtQTJIalNVZjAxNjlwUGc3NkxOZFJTYlk4UkViOTFtM3V6UHp4czZNbjY1OVF1VE5ETC1zcERhcWx4U0E2QmNVdUVmV2pwU2xwUkdnNUlaMnpuTV9EV3A2cnBCZVBRRVRwaGNsa0wxMGlyU2xNSGtMNWs?oc=5",
     "date": "2026-12-16"
    },
    {
-    "title": "Delterra ending after nearly a decade of recycling work",
-    "source": "Plastics News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDNLWjBhOEppeTEwcTRLZVNleWt4VGgyR1A0VzVmeU1WN0FiTm1uWk92c3I5dXIxWnBmeWRuVHc5RVJwaTFRY3pwYmVaWjJ1NWtnWkFPU044T19Wc0lhbjFZQk1oNE5YekNQUWFaNm1jbGZ6SzNZTTZaMkhPeUQzWE1ZV2IwcV9pbTV5RWRZNGRxZw?oc=5",
-    "date": "2026-12-15"
+    "title": "Scaling Sustainability: How Certification Drives Responsible Forestry",
+    "source": "Newswire",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzN6OWNLZUowQmVwSnpQN0RxaklEWjlOYlpDb2lHTVNjMTVUZjhjTmdnVDVUc2pQMUpDeGN0Z09tLXlMNDV1d1FpTl92cWtmZXJDZ2dTMHBiZ2NCMzdETWRIME40OVl2V1BhQlpSVUx3aXNpY1g3UUtBNHU1NlRSNzR3QVBHR0xQdkhZRFVpSURaV2o3amNGUEpQMmhrbFZNVFY4b0V6SzM0eWNVOGxmM3ZPS3NsSlVpeXhVLUJYMzZ6QnZCa25ZR1hqaktxTGoyMERYenp0TEJydw?oc=5",
+    "date": "2026-12-16"
    },
    {
-    "title": "Former Procter & Gamble head to lead Mondelēz Southern Africa business",
-    "source": "Bizcommunity",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEx0MzZ1a3pGdFk5WmRHMFloSXIwbEgteVI3QVFTTF9ad1FueTF5ZGl4X0tWODdxeDlNNmhzME5KWVZqRVRMMDNDejhGRVpoTkFDM0dCeWNzdjZ3b1lXZjh0SDlvRGJUdHV2ZWZLanRYTDhJMmI1LWhPN0VJa3FiczluRElhZ3FJckN4dE0teVFOLTBBZjZOQ2l2UE1LVjMwWmEtNnN1aTBwS2s5aVRSeEExVQ?oc=5",
-    "date": "2026-12-14"
+    "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
+    "source": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVzFmSTRuYWY0c1ZwTGJkUFdFYTNTcnZlOXJVWTBJZ05tbGx4T0hmNXJjeHh6OExDQVVRWDc4eHpiZ2xUTE5UbzRzUmpiOGwtNFM0cjV0RkxSUTBYdV9FdW5pX1paSGFuUGo1aU1ycHMxbW9taWQxMG5nUGFaam9VMFpnRmUxQ0JxakNaNWhwSUhtNHdhTGVHTzdzaGFXcTRSS09TNE9WZEFZMVRwMWs1VDMyRzBKckFMWVdKQlY3X0hEdkQ5b1RSVS1qdWZRWXdmMkRtc3Y3MTY5MjczaFhBR3VCT1JWUG9vUzlIcg?oc=5",
+    "date": "2026-12-16"
    }
   ],
   "georgia-pacific": [
@@ -221,7 +221,7 @@
    {
     "title": "CICC: HENGAN INT'L (01044.HK) Gradually Digesting Cost Pressures, Product Upgrades to Drive Long-term Development",
     "source": "AAstocks",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xeUJfRU5pbXhQeTkzNGJUWjlnOW5GZ1dVd2xTRFNqaUtXcVlBWTMwSnBMRVA5N1VmcnJnZVRLWmN1TzdDV1d4YnRNQXpWQ1h5TmxVR19TOTI1enhjeXFBMUFuSkRLWi1MODgtNVh3T0o?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aWWxsYmFCTUd1RW1JUFZIU0tkbkd0TFNHWkx0clF0T3dpbzFqVDloTmYtMjliMTBMeW9sS0ZFdkdKWWNnRG4yNTk5b3hPVzhqT21mbmxHMlFwUDlZUW5yVldOSDFJaTVaSWNLdGVXTjc?oc=5",
     "date": "2026-12-14"
    }
   ],
@@ -253,9 +253,21 @@
   ],
   "kruger": [
    {
+    "title": "Kruger Products and Tetra Pak rank among the top ten in Corporate Knights Private 25",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNXVObDBjWGY5d1dMWVYwZjA4Nkd5Z0FiYk04UlNGajFST0NMM0ZFLWdEQ0Q5R19nSU1FVEtiWjlsUTR6akY1UUtHc1hnamo1MnNnWXNIbmZuTEs1b1BjWDJiOHRDaHVWejUtWV9kTDlSUmE1cERGNTlsZEY2R3BOd2NXa2FuRkw4QVF1VXdpajNwelNYUnJROFBhQjRBTWdNZnpjaVhQbHVsZlJrU1VKUUZxQ1JUQkNnVjQwRTNscw?oc=5",
+    "date": "2026-12-17"
+   },
+   {
     "title": "Kruger launches carbon capture system at its Wayagamack pulp and paper mill in Canada",
     "source": "Tissue Online North America",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXhjX21WVjVXWDlmQUo1QW1QWXF5TnNtYnRmYWkyRmJmcmNOZE9qei1kRk1MMXNHUUlqMTU0bnZzQnVIY2lZdWxxNzlqRDRRWGo5OVliQlZyLWhFN2xqTnFINnNMdFNGQW5XLUdnY0VEQWdFQVYzWmFMOWhCaFpTdHdpWHh4dnZQMk5veU0wdDUxaEV5YVlnUzRJSm5Pb0NncXRDczV3akZfMzlZVWxzZC03blNKWGRNUmxXZHhpMzg?oc=5",
+    "date": "2026-12-14"
+   },
+   {
+    "title": "KP Tissue (TSX:KPT) - Stock Analysis",
+    "source": "Simply Wall St",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53RnBkZmhjTEMxRFprdDE5SVhhRVFiQnhaRzl1MzFaRFBsdnVtaUxMNGJBTDlFSzRhbVE4S1NkbnVMTzZQZ2FXamR2WXpsV3Ewdk1BMjRqdnRLbEV2UEJ6ZlZWR1REOHphNDgyNVVhVkFwRDFU?oc=5",
     "date": "2026-12-14"
    },
    {
@@ -263,18 +275,6 @@
     "source": "Papnews",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ycnZYZE5aMGY3X2lKU2UzRUpuYTVmRV9IUS1tamxaX29ETEJVeF9KaWFUUWhXTmpMMld6eVdIamF2a3FyNlB2am1CZ3pPUHVlVTI3QzJLUEsybTFuUTJVMEc4UQ?oc=5",
     "date": "2026-12-08"
-   },
-   {
-    "title": "Michael Kang joins Kruger Products as director, business development, Western Canada",
-    "source": "🇨🇦 Grocery Business Canada",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZFBaLUI3NXZwNElNd2h1Rm0zeFBkNXlnckRnTWdzejJnMUtlZ0ZiMTVqM19ReDFGME5QRzk2eHFNOTlteGtGTWNrNVBYS2dKbmQtNWZSSFp0NTgwMW0xcWdQWUpvMzI4amtJMjlrTVQ5UXNKc0Q2SmdlUUdYREhpNk9LSUlqeFVlRHBYNkY2LXlRMXVYNEpmT3JLRldCSERwSGNMYTFFd0ZXX3c2RzEtQTYwTnQ?oc=5",
-    "date": "2026-12-07"
-   },
-   {
-    "title": "Corporate Knights ranks Kruger and Domtar among world's 25 most sustainable private companies",
-    "source": "Pulp and Paper Canada",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPb1lQRGloNUYwbjR5R0hZNkQ5UHFqTFFKQWp6Q3lCZThLbWd1UkNqMjZjbG1EVEo0aDNtRXFmd2ZxclQ1NlJmZmNSaUNQdE1rZXpMOU1yVUh1Q0xtWXJxNTA2eDM0Q2diMWhxRWNEOTZHQmVYMnVTTzNHSTBWVWlaSWZJaG1vRjJTSmJNTmxWUG5UaGNURVJ5S2ZMaFlXam1JZUlVLUlPdVpyQVgzcGhJd3ZxSUw2QzJiSGtMS1daNlVJaG1EMlYw?oc=5",
-    "date": "2026-12-06"
    }
   ]
  }

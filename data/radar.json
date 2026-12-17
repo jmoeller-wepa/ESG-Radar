@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-12-16T16:04:52",
+    "lastFeedRun": "2026-12-17T11:45:43",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -41348,6 +41348,1140 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nRWNOTXEycWtEZ2ZPM3o5WFJ4QU1JOXlOa09iUWhGX1F1SklxNlhKV2N4YTUxUFU1a2w2cFZ1T0p0U281OEUwS2NSLTkxenRiRW93QkVvSVpONmE0LVJJUkZtNjJFY1hpRUhkNjVWTlNwbW95d0E?oc=5",
       "origin": "feed",
       "added": "2026-12-16"
+    },
+    {
+      "id": "feed-c7337bb044",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Copilot",
+        "Power Bi",
+        "Semantic Model"
+      ],
+      "title": "Why semantic model AI readiness comes first in conversational analytics",
+      "summary": "When I ask business users what they want from AI in Power BI, the answer is usually some version of, “Let me ask a question and get the right number.” To give that answer, Copilot has to resolve choices that a report author normally makes once at design time: which measure defines revenue, which calendar defines “last quarter,” and whether “client” means the same thing as “account.” In a conversational experience,…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Microsoft Fabric Blog",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Why-semantic-model-AI-readiness-comes-first-in-conversational/ba-p/5462340",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-cc1e0ef28a",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Generally Available",
+        "Power Bi"
+      ],
+      "title": "Use Google BigQuery data with Power BI through Microsoft Fabric Mirroring",
+      "summary": "A warehouse decision should not have to become a reporting decision. If your team has invested in BigQuery to prepare and manage its data, adopting Power BI should not mean rebuilding that warehouse in another platform—or maintaining a separate copy workflow simply to connect the two. Mirroring for Google BigQuery (Generally Available) in Microsoft Fabric. BigQuery remains the source, while Fabric continuously…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Microsoft Fabric Blog",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Use-Google-BigQuery-data-with-Power-BI-through-Microsoft-Fabric/ba-p/5449302",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-e1b04da98e",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Rethinking Claude Code best practices",
+      "summary": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-0523dece6a",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "How the Claude Code team uses Artifacts",
+      "summary": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-75512a333c",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Let users sign up and connect to your plugin with their Claude account",
+      "summary": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-063456e388",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Advancing Claude for Microsoft 365",
+      "summary": "Advancing Claude for Microsoft 365",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-03613f4dee",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Model"
+      ],
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-3bf7f4bcff",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt",
+        "Codex"
+      ],
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-989b14e17c",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 - blog.google",
+      "summary": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-4a0151f817",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook. - blog.google",
+      "summary": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook. blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVk0X2ItWXpIdkRuLVE2OXI5ajJPLUFwUjRYZVVtT1lVdXR2VzVPclg1bXE0eDN2czZHV01zb0V3QjhuYWE1ZjVEOHY1bzllMDBxcWJsV3BNUkhfczdxT2hjMy1HbTh6a0oyb2N1R1pyS3ZOR1BCbjd2R21aQzVDeVMzUjg1U1EwTHZ0VndJRUF4MllRcHVSUHU0d2dWTjJXNTFwZGxBUEg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-ac76108fea",
+      "date": "2026-12-16",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Gemini"
+      ],
+      "title": "Advancing frontier cyber defense with Gemini Titanium - blog.google",
+      "summary": "Advancing frontier cyber defense with Gemini Titanium blog.google",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Google Gemini (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-ac96b3526b",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate",
+        "reporting"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [
+        "Scope 3"
+      ],
+      "title": "Scope 3 reporting hits 76% globally, but US progress lags: KPMG",
+      "summary": "Europe leads in sustainability reporting compared to other regions, but disclosures are nearly ubiquitous among the top 100 U.S. companies, according to a report from the accounting firm.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "ESG Dive",
+      "url": "https://www.esgdive.com/news/scope-3-reporting-hits-76-percent-globally-but-us-progress-lags-kpmg/886065/",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-1cb88e7da8",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EFRAG calls for a separate IASB project on the accounting treatment of insurance contracts acquired in their settlement period under IFRS 17 - EFRAG",
+      "summary": "EFRAG calls for a separate IASB project on the accounting treatment of insurance contracts acquired in their settlement period under IFRS 17 EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaW5kdDczRXc0NGtjOE1BWmRISzJQd0lpRnBmd2V6bF8zTFJJOE9fZVJaaEFVZHlYSnVlQ0pNZjRLR3NORGF4b28xYkFubVFwRERXVjRLekZNXzhnXzBGR2plb1NlR2dIX1l2Mk5xV1NQY3pMOWU3eTlpampEN3EzdGMtWXViZF9IeHR4WV9wQ2lGdlNIUmlqSk54YjNNNC1CRnc3X0NXeXltVmFaR1pKNVZ0bmNtQWM3a29STDFlaDNkNDA3UXZDYzZHQ2FXY1JXUkJGNmJHUHZmVHZVTGdEWA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-5e5ccb25c6",
+      "date": "2026-12-15",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Italian ceramic industry in 2026: sales hold up thanks to foreign markets (+1,2%), domestic demand slows (-3,4%) - Montenapo Daily",
+      "summary": "Italian ceramic industry in 2026: sales hold up thanks to foreign markets (+1,2%), domestic demand slows (-3,4%) Montenapo Daily",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrial emissions & BAT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZnlNV05hTVB3Wkw2OVZiOF9RLTBxeC00cXd0bEZwM3lxUzBzSTVCcjdIT0lYSzY1aXBKdTA0bEpZRUNGbm1BWU0tTjJCSFhXWXRSVWRrbzJXUXlVekhEY291bUVHSEpqS3VTRF96S21vOUwxdG9rTXdTYXpWYXBGTTdfNUtYc0xLc1JtUkQzMTB4cjVxTTZ4c2pyUEJiVUJaTVVSeFI0a2dlZjNlbUU0U2dzbW1oYWZ4c2lOc2N1N2pyVy1YX0RqYTZGNUVuRkw4NE1HU0pWMWpuNGlrRmdncWpsQWczUW1k?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-d9b32eb82d",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Industriestrompreis: Informationen zum Antragsverfahren - IHK",
+      "summary": "Industriestrompreis: Informationen zum Antragsverfahren IHK",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUU5tR2hTVWZmTUtrTVlCVnpJTWVqMnBGcG4yX3c1a2Q4MFB6ODhpLUxHbVZkWDJDMHpTSnVUX0N5ZTQ4MERUa0pxM3UxWkFNN0hCX0FxUVR0alNROXFrU3NnRG51MHNlaXVsb2NLVEdBaXd3TFhhdWJOaWdvY01lcXh4ak0xUWRKdU53SVV4dk93TmlmaDdLanI1a0syUHJUdGN5WE1MUndfYUI5RjY4MVBXSTlSQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-57db7bd7fc",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Privilegierungsjahr 2027: Fristen für energieintensive Unternehmen - RÖDL",
+      "summary": "Privilegierungsjahr 2027: Fristen für energieintensive Unternehmen RÖDL",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlNaelVhRlZiRldyMVk1STZ5MEM3STJST2ttUzI1OXRxdWw1Y3lhcEpZOE53eldnLXJXTUh1MFh0d3pjbzIxV3FiaHVEWklsS3FDbnU2RTA3Z3VRT1FCME85dnNxWVhPTUlPamVVUGpDTF9lazE5d0pTOVk1ZElydHV3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-9e4b2a6842",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Energiepaket mit Krisenmechanismus passiert Bundesrat - nachrichten.jetzt",
+      "summary": "Energiepaket mit Krisenmechanismus passiert Bundesrat nachrichten.jetzt",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSFlnekRXaTVpYWtaV0d3UW0wOTNnQ1RveDg3azVVYnhEbDh2akpYRlNxUzNfdi1oQnFITmFQUXo1ZGRLUkRGN2tuc1drUDhscUQ5cnctX3c0QVhJc3F3MVljV0RrS3lkaG1LUnFrSjZwQWMxa3VvdEdVMk1jeUFTMlRodFpFcXpzRzJoVHNvUElNUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-9c11bc16a3",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Bundesrat ebnet Weg für Energiepaket mit Industriestrompreis - Pressefeuer",
+      "summary": "Bundesrat ebnet Weg für Energiepaket mit Industriestrompreis Pressefeuer",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUmpXQkpHUkhoQnUySWdERmstU0pTQWFwQkNKSHRqd2pIcjJCSFFiaHpkWnY2SEJseDdnT3Q1X0ppWWE0OEVTUUx6N29rOHdkMzY5eEFTeVhCSWtMOFBJSDNtM3lDYVpFZndxVDVVU0w1QmhhcmpXUUFLWlZSTTMtampZMjUtNkV0NS1FSHM5Y1VDckt1V3FBNHJicw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-fa047ddbc9",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off - GamesIndustry.biz",
+      "summary": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off GamesIndustry.biz",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTW5nOGlRc1gxa0tKMi1XdVlKajc4ZHIzcDVkVDF5NnhtWXlyZ2JBS3ZsaUZmdzJGUDZ5SFNPRFJoeXRYYXdUcGp3NUEwemp2Q29tdkhCQkRxUkdSZ2Q0RU94d2xYQU9YWVJ0VWstNjJzMHdtR2tnZXZ3eFVxVUsta0FjY2dqazdqblFxS0xYTUExMUFLcEJHV0RmOV95YnpEcnRqNzlnSldaR2JackVvaUIyLXRHZ2dhN0U5UDYwUTBBdjFqWVE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-e0b5fcd6b2",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Brussels Gives Capitals More Room to Subsidise Industry Under New State Aid Rules - EU Today",
+      "summary": "Brussels Gives Capitals More Room to Subsidise Industry Under New State Aid Rules EU Today",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TeDJKbjU2bmZfbjVtcFVvV2xJZVh4aHNTOFB1cmc4Nm5UbEJWRWtRQ2hNeEl5TEVMOFEwNGdfcldnQnNBMi1TYnZ6SFpTNkRYUy1yX29zS1E2T21LNnczcTJUamxSRHJ2QWtwcFoxNlF5Zw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-41b07286e8",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "European Union state aid regulations have been expanded to include the gaming sector, allowing member countries to finance game development studios without requiring prior approval from the European…",
+      "summary": "European Union state aid regulations have been expanded to include the gaming sector, allowing member countries to finance game development studios without requiring prior approval from the European Commission WN Hub",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KdHdBZk1oWldtUnRIdWM3VE1JMzhDMDNpN2pFdnEyWUltdDc1Ynl5c0ZFUy0xTm5PVXhNNlNOZHE1RzdQRVpPWlNMSU15VDdVZ1E?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-f4a83e85c9",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Revised CO2 emission targets and more incentives for cleaner cars - The European Sting",
+      "summary": "Revised CO2 emission targets and more incentives for cleaner cars The European Sting",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0FHcTVYMEJBa01ENFVmVmRmWTJscFVMTy1aOThJTlgtN2I5MjlUOV9yTFVlT3lZV0d2dkVOaUNVczAwSlFhM2gyTHVfYkNrWTNKVEJ3UHpTQ2EtUVdqbk9hWTZuazJBSzhwdUFHTEpreUdwYnYyeUN5YjlLUFZBWi0wLWtrY3lRNWd2UGVOV1kwbmk0ZDZZbm82aUxqd2xlaFpKVlRR?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-758277e0f2",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU Changes State Aid Rules for Video Games - KarloBag.eu",
+      "summary": "EU Changes State Aid Rules for Video Games KarloBag.eu",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUpoVG5EYVBBeFhtSmFmMzBSYjBVU1J4Tk9PYjNUZmFiY0t1ZU5nNUI4ZGtSd2ZidDllTmwxY0NUV294SGlxenhISGgxdEM0eE1hWXlfa3dwSUlJM0VLYlpWcGdfQldISWctaGpCbmFWb2VzSWNJSHFUalM2ajFoQ1hrMXJWd1FGM2ZtcmItU05wWm4wV09Gc1gtcVNmc2ZRUlJHYXpfYUdBby1TWFNHWnFPWEJMRFpIRUtFT2NB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-f260617cf8",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Bundled power deals seize nearly 34% of APAC procurement in 2026 - Asian Power",
+      "summary": "Bundled power deals seize nearly 34% of APAC procurement in 2026 Asian Power",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "GHG Protocol (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNGppWHFuMDd6djFzOVJMQTQzeGJJYUxiNEVHeEpQWTV1UE9UdFE2WjRDRkstakUzVm1TRk9LZEQ5czYtRnhvYXJDQ0J1c0RVd3pJLTZqQ0VHMFV2d0RjUWZjbW80eHNYc21jNTR3c055a3pyUXpWdkpLRTc4dVNvV3d4MnJMSnlqaWN1ckl5NG5qa3o1MmxMRE9ub0RkMlZialduaGtn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-66c372ed73",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "products"
+      ],
+      "tags": [],
+      "title": "In the 14th Arrondissement, Five Charming Hotels, One of Them Bearing the EU Ecolabel - Paris Select Book",
+      "summary": "In the 14th Arrondissement, Five Charming Hotels, One of Them Bearing the EU Ecolabel Paris Select Book",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Ecolabels for tissue (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeVQ5NmY2MmJXaXVYY0J3Ulh4MHRfMHEtNG9IcnRhRm5EcFp2RnRqRXd4NlBsZ0c0SkVFSUtQLTJKR2cwR05ublhTQXRQWWlsemF4clItOXlzU0lvY2RrS3ZITUszbVVrMmRhOC02NFRYOWJpYjQwRjgtbjgtaVAwNmxxTlltSV9IUlZBYjhEdUpqTmJDV25uZlZlLTlzU3NrUXdtRzJjMElVdVJNYVJ0OXpoYlZ5M1RlQUcwRWVCQ3g5S0h4TVRaRjBB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-0a83dc2709",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Scaling Sustainability: How Certification Drives Responsible Forestry - Newswire",
+      "summary": "Scaling Sustainability: How Certification Drives Responsible Forestry Newswire",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "FSC & PEFC (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzN6OWNLZUowQmVwSnpQN0RxaklEWjlOYlpDb2lHTVNjMTVUZjhjTmdnVDVUc2pQMUpDeGN0Z09tLXlMNDV1d1FpTl92cWtmZXJDZ2dTMHBiZ2NCMzdETWRIME40OVl2V1BhQlpSVUx3aXNpY1g3UUtBNHU1NlRSNzR3QVBHR0xQdkhZRFVpSURaV2o3amNGUEpQMmhrbFZNVFY4b0V6SzM0eWNVOGxmM3ZPS3NsSlVpeXhVLUJYMzZ6QnZCa25ZR1hqaktxTGoyMERYenp0TEJydw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-ff7c1cafcb",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Teuer verpackt, billiger Inhalt? So spart Lidl bei \"Deluxe\"-Produkten - DerWesten",
+      "summary": "Teuer verpackt, billiger Inhalt? So spart Lidl bei \"Deluxe\"-Produkten DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFgxeDZVZUUyMHh5VHMyTlM0ZG1xM0Rhal9oSEF1UUJxT2RZbWwwbXMzOW52N1J5eTRESmdtOG5ZZUJQNk5GTmtqUkN6VWR6c3A2R1NBZDE2NldaaVpZZHdVMDRpMHlxVzV6cHdLVzlqWDV0SlNYR3pDWjJucVZBRkpYMVpuRGdpaExteXRWXzR1UlFIUjM4S3NIbUdDT3BqNTlQXw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-93e3fee6e5",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Design: Edeka meldet neues Logo für Bio-Eigenmarke an - www.agrarzeitung.de",
+      "summary": "Design: Edeka meldet neues Logo für Bio-Eigenmarke an www.agrarzeitung.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalRKQkt3NjFkOWRlUG1rRWpmLWMyZU1HMXgzenB1ekd1VjhncWNMTVJsek1qVk1TdUo3UHpQTjZSTHVKeUdRRnJQbUx4V1NPcTk5dmc3Wll6NmhsVGJuYUpaWXpqUzNRR1FPSGJ5RjhsX2lpSGJwdG4yWllQNnNIeW83OElFUzRySTZvUUNhUk1MeTdYVV93bXppa2p0X1pxUFZLSEFua3ZWcUtQTFpEbQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-b5dce9c70f",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "1.300 Produkte mit demselben Logo: Wer stellt eigentlich Rewe Beste Wahl her? - DerWesten",
+      "summary": "1.300 Produkte mit demselben Logo: Wer stellt eigentlich Rewe Beste Wahl her? DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMjlZal9fWnZHNGRVeXkyb2U4XzE1dWNYOTd2Qy1XUVNWU0Rvc09IWVN4UnBOeW04aW5EcDVxV2xRb3FybzZJOTFBQXl1cEg2MjBwQml3ZTZ0QW05cUE4TVBudnQxUEVDcFJpS21FOHJKdVVTaWQ4XzRFNmxhTFhxdlVzOU1aZkFqNTB4ZGdqa25tVmZLcFVaOW5B?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-22e9f36501",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "EDEKA plant neuen Markenauftritt für seine Bio-Eigenmarke – mehr als 650 Produkte könnten einen neuen Look bekommen - Secret Berlin",
+      "summary": "EDEKA plant neuen Markenauftritt für seine Bio-Eigenmarke – mehr als 650 Produkte könnten einen neuen Look bekommen Secret Berlin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BMlluSVQ3ZmlkLTZ6QnJLX3h4V2s5NkdaSFU0MHFwbTZQb0xhNEdrRnktWXlLNEhqRThwQWZxZ2h0aEJoSVpINFZVTmRfZlNrRmVwY2Y0eDM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-37b2dc87cc",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Neuer EDEKA-Markt stärkt ab 26. Februar die Nahversorgung im Hildesheimer Osten - Hildesheimer Presse",
+      "summary": "Neuer EDEKA-Markt stärkt ab 26. Februar die Nahversorgung im Hildesheimer Osten Hildesheimer Presse",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNekFzc3Z0VWtJbGpER0FvajZPMzl1LUZGOEJmbkFmMEszbGVfNTlFRlM3MHFUTnRwN3ZBZThPaVVFQ3dGZFZ1dEpPLVlraHUzeXJJNHNlOVBQZjdmS01ndC1RLTdjY0hfeUZOa0J2S1BYYzZPcGNXenIwY25TTi1kTldFcGpCakc4MFdqdmpMRjh4N2FiMjNLRUw3dlRPZFBwbG5ud2VPYmducnNpdnc1dVpDYi1pQ1dJN3lpOFFxV09PQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-9334178472",
+      "date": "2026-12-15",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Diese billigen Discounter-AA-Batterien schlagen im Labor jeden Marken-Klassiker - CHIP",
+      "summary": "Diese billigen Discounter-AA-Batterien schlagen im Labor jeden Marken-Klassiker CHIP",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: dm, Rossmann (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVVU0cXZzSkZUTDQyVVEzY1I3VFR6dTNhckpYTzhrMklUTDdrU2ZvVGlycmQ1RVlqX2JWRFdzdHYwZzMyMTE4QTJNQ0FjaTVsdjJYbmJfdVJFcXJoZ0Q4N1dJZlRrZDFMVzgwOW9fY2d5Um81LUhSNWVFcFlhUllvUUJQY3ZlVWtrZlIzQXFQZ3pBNldvZ1VjNG9YOVJkNnpSek56YnY0U2l3bXQ5VUxZUmR4OVh1dzM1LVhzTGhraEdyQjdmNC02aWNEQzZfTzBlOWRIY3JKb0hpT3pySmxTckN2OEhoVm9yN2ZQdURoU3p4ZVpi?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-d0af6f755b",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "products",
+        "customers"
+      ],
+      "tags": [],
+      "title": "Tesco to trial grocery delivery via drone in Chorley - Packaging Europe",
+      "summary": "Tesco to trial grocery delivery via drone in Chorley Packaging Europe",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1FWcW1iRWtwTjBSOXBNa0VFYkhJVldKU0lPaENvaEtOUzBjSVZGQzJPR3Fvc0dLNFRpTWRJM1FHeXhjU25iUUtyRGxhVFZaemVWV2Z3V0dVcC1nSTY4eUZxQ0kxVDFPRFNzVld1RzRFSTZyVklKWXJBTVQxYjFzZFkyMmstNVl3RGFPRVhB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-fd0d429d3f",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Q&A: Sainsbury’s director of product & innovation on Taste the Difference’s success running into Christmas - Retail Week",
+      "summary": "Q&A: Sainsbury’s director of product & innovation on Taste the Difference’s success running into Christmas Retail Week",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdDhiYkttSFczRUJjdHdaaDl2WGZCSjdZMUE0SUR3YWY5alB0UVNqN3IyX1F0dnQ5R3FhWDZNUWRRUmI0eklzQ1dzZkM3ZWo4elVJV05hSnJCRTZVMGt4TVM5VnhnY011eXJDY2dQcENPcWRmMU82Z3B1ZkVLcFVFSlh3bDgxZW5TeHQtT0YyNEV1bTJEYXpjVWlNdDVrQTB2ZldKTks2QTdvRThhU1ZpTktPamVTQ05uTWctVGQ4dHFkMHByQ1hHMi1SbDgxZTNkTm5rZ1dQVGs4VmxtUTVaZjFCY3pMekluUkhxTHhKNkY?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-121f31ebe2",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "This is how Jumbo leads its sustainability – even a market leader must challenge itself - Colliers",
+      "summary": "This is how Jumbo leads its sustainability – even a market leader must challenge itself Colliers",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers Benelux: Ahold Delhaize, Albert Heijn, Jumbo, Colruyt (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObExVbW9ucWNwZFhRMlp3bkEwQ2I3Ym93T29Ia2dBUFdzWlBRbFlJNXA0UDdoWGlBdV9mOUozbkpSQzUwbFZHbk1tVFphNXUwTnF3Tm1PZDVjV1pwcm91QjY0dHNMRUtVMFBzdlgydkdPMDhORkhXb0VmYXVDWXhXZk9iNVM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-38cd0699f1",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Yangguofu Group Receives CDP A- Score for Climate Change - 巴士的報",
+      "summary": "Yangguofu Group Receives CDP A- Score for Climate Change 巴士的報",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDg3SU9PS05yeUtuNlNSTlNGc0lILURnX18tSkRJNElGekh5NHRDRGdfT2VDZGxZbEg1aTJsNkxTaXVzMXliU3ZwYVhmLWlvZ0FIcnFmNDZvMFlfdEJjbWs5b3hZVFJ5Ni0zRjBKSGZwYmpVZGIyQVhxTHAxalB3ak5vdlFnS0FsYmJteFBuMm9NM3pmZHUtMGdrVF9UVXE1RmdpeTFSZFd2aUk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-8d402efdfa",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Triangle Tyre makes CDP’s Water Security A List on its first assessment - HUB-4.COM",
+      "summary": "Triangle Tyre makes CDP’s Water Security A List on its first assessment HUB-4.COM",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHZVa1VBdEZXbno2Z2R1emVMWkRpUi1zSzFPWkhjcXFWT3FmRXN6cjg1UjR3eXpjRjAtQ2c5eEd0OEJvZG1DUGZHTXpHTDZ0WTJHOFUtdzRubmV5LVg2bGgwZjF1OVlVSDZjVUpGampOeGdOZ3RDdjNua3pIQWNWSDdLbThxRDlCdEtJaTdLUmhkU2lDdEE4Wmdn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-480eab71a2",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Gran Canaria: how a remote EU island addresses water scarcity, agriculture and fire risk - Agroberichten Buitenland",
+      "summary": "Gran Canaria: how a remote EU island addresses water scarcity, agriculture and fire risk Agroberichten Buitenland",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYlBTd2hEOGJNOEtvM0NyVmtCaW9zQXItaXo5SEZPcXYxdEwySGE0RExMM1ZFS0RnUWllTGFWLUZDUWI5TlB3ZERlZ2paZEhnUWxlcE9rd19GV2NDTWFUQWxUY3JibUlMakZoWGdfdGYwaEFTekdOR1ZDVFpEMXZQc3k4X0QzelQtOU1aYjhBNmxVMmFDQnpFQ0ZCNW8wYlBCOE0zZ211S0huQnpFdW01WXc1T3p4UzVTekJnSmx0VHk3N3JrSXFfaEJWdWtNUnRXNVU1VnF3R1JQQVlDb3lHdlBjeEN0Zw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-55b4f90ec5",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "News | Hotels in southern Europe brace for future of tighter water supply - CoStar",
+      "summary": "News | Hotels in southern Europe brace for future of tighter water supply CoStar",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjBoaHRCb0pNQi1kUnJKNnZKQzhFcjRUQktCZXI1RU1NM1J0cnJNOVpsaXEwYmZRZ2t0bWVrMjZKRVVpWkdJTDdyd2daNjRHYU42OGhNeTlYTERTUlJ4Q1UzU3UwZmdLS3R2X3o3a2prLXNmSWFxaVZYTjdnTndHWHZ1Y1NnR0RaR25Ya2tXRHRjQTdYdmhBdTNrWU9XZlRrX192d1lHMkVkSE0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-c67a533ed3",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "One approach, different scales: the changing landscape of industrial water management - Smart Water Magazine",
+      "summary": "One approach, different scales: the changing landscape of industrial water management Smart Water Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcVhaQWhfcWxVWGlNbUx3c0lhbF9ObjFkQlhUbWdoM2hTRTI2RFEwSlNaVk1rYTEwRHhRbEhJd29Eal9PT0tQdm9Nc1VrSUlyenVWenlzSHJsanF0MmM0MUVtb3A5dGM3Y0MzWGJYX0h1LXhvZjgwbjR1dE5CcC1kTGlDQ2lncTNHV1hHdnNyV0lCeE1JdlNFWENTRWM1WmVrQXZBdmdXZU9pU3M4ekE3aXZvT0ZhZkxLbDRMTDdrby1mVldxX0Y0UTdoSDVzQkl3MHJEM1RHMXk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-18fb995501",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Update On The Urban Wastewater Treatment Directive - Legal 500",
+      "summary": "Update On The Urban Wastewater Treatment Directive Legal 500",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0FxcXBrT2pXVVh1dEFpX1phZldualphOFJBd0VtZUFNOF9sOTVoc3VLLXlSWmtESEdwbzVPODd6Um1SXzRUTl93cEhhQVppczhQZm1EMEo4bGlIamZnalVyTTJYYVhhYmljR0MwazlteDVrR3hEMlpFZXdzNEJBTHd3NjZFYWVlMzBVb0NYY0oyX18xZnlGMGx6ZmhHOHVXOGp0dkhyRkFidVFRTTR2MUViQzVTWVFzdkdTTw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-66b019227a",
+      "date": "2026-12-15",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "DIU dialogue calls for stronger oversight of industrial water, chemical management - The Business Standard",
+      "summary": "DIU dialogue calls for stronger oversight of industrial water, chemical management The Business Standard",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc1daMHZhTXBLX01KRnRqdXZiZkJNMUtyVm95SmQ5WlllTzdLMGRtY0RwOHhMSG9tVkZiU3FBalR5OHljTjQ4aTdkSHN1WUJMTmpWZXZJWGdtdnZRSnkxcXNxVmhwSVF3NnhmeWJHSDdFWU1EWWdOV3BGTEdDN3o4eDJLQXNQSnZRNTJDUHhRa1pLRU9DLVR5MTNHNm8yN19UdXU4dkhieDRqY1gtbjZENEJBM3E2eFN3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-46f10814f5",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "From peer to guide: how capacity building helps cities grow - eunewsletter.eu",
+      "summary": "From peer to guide: how capacity building helps cities grow eunewsletter.eu",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUc0Y3RyZVhfWVJxSk5HOTExd3pEWm5SRDRBbVR5bDBPT0lwOERjTG1xRDA2X2gwVU9faEx2Z0lEYWZWZHFKeF9keHdIbExNZy16QVFfdkJwOEtBZ1JDSDdLQ2xpQWhmQ04yMGx4NVl1S3k0OW53Q3NpZnBYcGdfZW94Z2JRWHZoNjI4?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-64b0c63d85",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Cartridge Filters Market Growth Through 2035 Supported by Industrial Water-Treatment Investment - News and Statistics - IndexBox",
+      "summary": "Cartridge Filters Market Growth Through 2035 Supported by Industrial Water-Treatment Investment - News and Statistics IndexBox",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUHRUamdRTS1TdFR2eFA3YTJlczlmQkoyNFlaZV83WUJFLWs2dHozMG5hUzNhenVsc0JIY0tMOEdJSk50cFhHVWFtV28yNWNFRkpUeFdhZlhveE5SeEhPWDd6ZXlDSkhGbkJocFJ0b3JmcEYxOGcwQ2VXTC1sRkdqbmpuc1ZSd3lod25kdmMtTkZjcXRJSkRaQlBrSjFzdTctWnI1SW1hbktOMU0xQzBxMzRhY3kzR0pxbTVYdEEtaTBBTDdi?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-afe48f7d20",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Water Is the New Strategic Resource - How Textile Manufacturers Can Build Resilience Through Smarter Water Management - The Textile Magazine",
+      "summary": "Water Is the New Strategic Resource - How Textile Manufacturers Can Build Resilience Through Smarter Water Management The Textile Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcExsbjlidGhBWDRETHQwRDE3YTBZLUZfRUVPTWUwSkpQaXNkWC12ZkIwZzNNWFhsZ2YxUnhncFdqdVJ2MWxfenlsOEVkXzZOQ0NYcE1na0d4RE92ZWJiNGlyME5lRmRkYzBWREYxUGltUGNPb1hnYWVJRy16Y2lrY1RTODJ5TWRhdDhYczZqNmd5dkJicDVpXzdGUFBxTGxqSDN6RFM4WXVzeTZWUmlTaFdDNVZ1eTQweUJ0UFhzZEMzRmpmb042TGtwWjZ0R09BUTYyTjFQYlpGUzNNNGVMMW9XSVpoZnRn?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-751180cba4",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Mukkombu dam runs dry amid water crisis; Tamil Nadu farmers seek 10 TMC of Cauvery water from Karnataka - ANI News",
+      "summary": "Mukkombu dam runs dry amid water crisis; Tamil Nadu farmers seek 10 TMC of Cauvery water from Karnataka ANI News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNREFyRGQ4MWxQNVFVdko5YUNMczB5Mzl2UFhMaWJCUnJ0S1lsZXlOdklVS056cmpkNFBUVm8zei03YXM2cUQ3b1BRdzdsQ3JOMzRObG5CY2JzRnp4V1RGU1c2cXdKdDVLSzhyVmJmdnh2cC1BbHl2c2lhcm4wRndwQ0RaRk5Ed3Vqd3M4aWpHeUNTaEhUUktuRXVLSUE1VGQ1R1B3SFdqdFI5ZWo5U1RsNUo5bVZkS01sRTM2TUFIc2tBMWl0YmJ2MEk2TmdjYU80dEtqX3hxUks4ZVhZN1ZNdjVBcEs2TU9sWXFER0hZWldfczUyMjJIMzk0bw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "feed-5e22b7b3cd",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Symi to remain in a state of emergency for another 3 months due to water scarcity - Δημοκρατική της Ρόδου",
+      "summary": "Symi to remain in a state of emergency for another 3 months due to water scarcity Δημοκρατική της Ρόδου",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJSY3JJem5ZUWZjYXAxcS1tNkFZXzBReWp0S05wdlc0eFFOaVRaMmNIbGhScUQ2ZUtCb0Mzbko2X2UyVlRId0hMZzl2VlF4TnFvMmhCVGhpMTBHc01yei1SdG9DTkUxY2dRLXo2OFJIRjZNRm5fdWlmT3RGbzNCX0NNa1I1QUgtRFlhQ3JvTDF4UDczQmM3Yzk1cFR6R2Qyd2pGMFpoLTBsVl9SU2M4akRkZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-17"
     }
   ]
 }
