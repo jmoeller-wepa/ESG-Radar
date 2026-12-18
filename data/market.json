@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:47:27",
+ "updated": "2026-12-18T11:29:52",
  "groups": {
   "fibre": "Fibre & products",
   "recovered": "Recovered paper",
@@ -406,7 +406,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "EU27_2020",
     "indic_bt": "PRC_PRR_DOM",
@@ -581,7 +581,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "EU27_2020",
     "indic_bt": "PRC_PRR_DOM",
@@ -984,7 +984,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "EU27_2020",
     "indic_bt": "PRC_PRR_DOM",
@@ -1385,7 +1385,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "EU27_2020",
     "indic_bt": "PRD",
@@ -1793,7 +1793,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "us_wood_pulp",
@@ -2192,7 +2192,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "pulp_nbsk_eu",
@@ -2588,7 +2588,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -2988,7 +2988,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -3387,7 +3387,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -3410,55 +3410,55 @@
    "series": [
     [
      "2019-01",
-     124.7
+     125.8
     ],
     [
      "2019-02",
-     115.6
+     118.3
     ],
     [
      "2019-03",
-     108.5
+     110.2
     ],
     [
      "2019-04",
-     108.7
+     113.4
     ],
     [
      "2019-05",
-     101.8
+     107.1
     ],
     [
      "2019-06",
-     89.4
+     95.3
     ],
     [
      "2019-07",
-     81.8
+     92.6
     ],
     [
      "2019-08",
-     79.7
+     86.2
     ],
     [
      "2019-09",
-     85.4
+     92.4
     ],
     [
      "2019-10",
-     77.8
+     85.9
     ],
     [
      "2019-11",
-     73.1
+     82.5
     ],
     [
      "2019-12",
-     61.0
+     77.2
     ],
     [
      "2020-01",
-     62.2
+     73.8
     ],
     [
      "2020-02",
@@ -3786,10 +3786,10 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
-    "reporter": "EU27_2020",
-    "partner": "EXT_EU27_2020"
+    "reporter": "EU",
+    "partner": "EXT_EU"
    }
   },
   {
@@ -4185,7 +4185,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -4584,7 +4584,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -4983,7 +4983,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "EXT_EU27_2020"
@@ -5378,7 +5378,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "INT_EU27_2020"
@@ -5773,7 +5773,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "reporter": "EU27_2020",
     "partner": "INT_EU27_2020"
@@ -6176,7 +6176,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Gemischtes Altpapier",
     "table": "61281-0006"
@@ -6579,7 +6579,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Verpackungen aus Papier und Karton",
     "table": "61281-0006"
@@ -6982,7 +6982,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Gebrauchte Kraftwellpappe 2",
     "table": "61281-0006"
@@ -7385,7 +7385,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Zeitungen und Illustrierte, Deinkingware",
     "table": "61281-0006"
@@ -7784,7 +7784,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "EU27_2020",
     "indic_bt": "PRC_PRR_DOM",
@@ -8191,7 +8191,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "us_corrugated_boxes",
@@ -8590,7 +8590,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "gas_ttf",
@@ -8982,10 +8982,14 @@
     [
      "2026-10",
      28.626
+    ],
+    [
+     "2026-11",
+     28.425
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "elec_de",
@@ -9064,7 +9068,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "DE",
     "nrg_cons": "MWH2000-19999",
@@ -9465,10 +9469,14 @@
     [
      "2026-10",
      169.27
+    ],
+    [
+     "2026-11",
+     237.2
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "gas_de",
@@ -9547,7 +9555,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "geo": "DE",
     "nrg_cons": "GJ10000-99999",
@@ -9955,7 +9963,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_eu",
@@ -10354,7 +10362,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_de",
@@ -10753,7 +10761,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_fr",
@@ -11152,7 +11160,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_it",
@@ -11551,7 +11559,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_pl",
@@ -11950,7 +11958,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_nl",
@@ -12349,7 +12357,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_be",
@@ -12748,7 +12756,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "grid_gb",
@@ -13143,7 +13151,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "eua",
@@ -13173,7 +13181,7 @@
     ]
    ],
    "status": "manual",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "eurusd",
@@ -13572,7 +13580,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "de_ppi_pulp",
@@ -13964,10 +13972,14 @@
     [
      "2026-10",
      129.8
+    ],
+    [
+     "2026-11",
+     131.0
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Chemische Halbstoffe aus Holz | Erzeugerpreisindex gewerblicher Produkte",
     "table": "61241-0006"
@@ -14363,10 +14375,14 @@
     [
      "2026-10",
      134.1
+    ],
+    [
+     "2026-11",
+     133.0
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Toilettenpapier, Taschen-, Abschmink-, Handtücher | Erzeugerpreisindex gewerblicher Produkte",
     "table": "61241-0006"
@@ -14762,10 +14778,14 @@
     [
      "2026-10",
      203.7
+    ],
+    [
+     "2026-11",
+     215.3
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Erdgas, bei Abgabe an die Industrie | Erzeugerpreisindex gewerblicher Produkte",
     "table": "61241-0006"
@@ -15161,10 +15181,14 @@
     [
      "2026-10",
      129.6
+    ],
+    [
+     "2026-11",
+     135.9
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Elekt.Strom, b.Abgabe a.Sondervertragsk., Hochsp. | Erzeugerpreisindex gewerblicher Produkte",
     "table": "61241-0006"
@@ -15560,10 +15584,14 @@
     [
      "2026-10",
      182.6
+    ],
+    [
+     "2026-11",
+     176.7
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Gasöl | Erzeugerpreisindex gewerblicher Produkte",
     "table": "61241-0006"
@@ -15710,7 +15738,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Verarbeitendes Gewerbe · X13 JDemetra+  kalender- und saisonbereinigt | Index der Arbeitskosten je geleistete Stunde",
     "table": "62421-0001"
@@ -16109,7 +16137,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · X13 JDemetra+  kalenderbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex",
     "table": "42153-0002"
@@ -16508,7 +16536,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. kosmet. Erzeugnissen und Körperpflegemitteln | Umsatzindex",
     "table": "45212-0005"
@@ -16907,7 +16935,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. Waren versch. Art, Hauptr. Nahrungsm. usw | Umsatzindex",
     "table": "45212-0005"
@@ -17301,12 +17329,9 @@
      63.93
     ]
    ],
-   "status": "ok",
+   "status": "stale",
    "fetched": "2026-12-17T11:47:27",
-   "usedParams": {
-    "series": "10 series",
-    "table": "51000-0014"
-   }
+   "error": "no value of WAM8 in 51000-0014 matches ['^(WA)?(4803|481810|481820|481830)'] – see data/debug/destatis.json"
   },
   {
    "id": "de_exp_tissue",
@@ -17669,11 +17694,11 @@
     ],
     [
      "2026-03",
-     50.7
+     50.71
     ],
     [
      "2026-04",
-     48.02
+     48.03
     ],
     [
      "2026-05",
@@ -17681,23 +17706,27 @@
     ],
     [
      "2026-06",
-     51.57
+     51.56
     ],
     [
      "2026-07",
-     50.99
+     50.97
     ],
     [
      "2026-08",
-     43.28
+     43.46
     ],
     [
      "2026-09",
-     52.04
+     52.06
+    ],
+    [
+     "2026-10",
+     53.08
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "10 series",
     "table": "51000-0014"
@@ -18064,35 +18093,39 @@
     ],
     [
      "2026-03",
-     277.69
+     277.46
     ],
     [
      "2026-04",
-     243.47
+     243.74
     ],
     [
      "2026-05",
-     255.69
+     255.41
     ],
     [
      "2026-06",
-     276.44
+     276.39
     ],
     [
      "2026-07",
-     252.71
+     252.56
     ],
     [
      "2026-08",
-     233.98
+     234.12
     ],
     [
      "2026-09",
-     263.51
+     264.54
+    ],
+    [
+     "2026-10",
+     238.99
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "2 series",
     "table": "51000-0014"
@@ -18447,7 +18480,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Toilettenpapier | Verbraucherpreisindex",
     "table": "61111-0006"
@@ -18850,7 +18883,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_solar",
@@ -19249,7 +19282,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_biomass",
@@ -19648,7 +19681,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_hydro",
@@ -20047,7 +20080,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_gas",
@@ -20446,7 +20479,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_coal",
@@ -20845,7 +20878,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "mix_other",
@@ -21244,7 +21277,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27"
+   "fetched": "2026-12-18T11:29:52"
   },
   {
    "id": "prof_energy_total",
@@ -21291,7 +21324,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Insgesamt · Herstellung von Papier, Pappe und Waren daraus · Insgesamt",
     "table": "43531-0001"
@@ -21342,7 +21375,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Insgesamt · Herstellung von Papier, Pappe und Waren daraus · Erdgas, Erdölgas",
     "table": "43531-0001"
@@ -21393,7 +21426,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Insgesamt · Herstellung von Papier, Pappe und Waren daraus · Stromverbrauch",
     "table": "43531-0001"
@@ -21444,7 +21477,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "3 series",
     "table": "43531-0001"
@@ -21495,7 +21528,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "2 series",
     "table": "43531-0001"
@@ -21546,7 +21579,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "4 series",
     "table": "43531-0001"
@@ -21573,7 +21606,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "Deutschland · Papier- und Druckgewerbe | Erzeugte Abfallmenge",
     "table": "32161-0003"
@@ -21612,7 +21645,7 @@
     ]
    ],
    "status": "ok",
-   "fetched": "2026-12-17T11:47:27",
+   "fetched": "2026-12-18T11:29:52",
    "usedParams": {
     "series": "3 series",
     "table": "32511-0003"

@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-17T11:45:55+00:00",
+ "fetched": "2026-12-18T11:27:00+00:00",
  "attempts": [
   {
    "url": "https://ec.europa.eu/info/law/better-regulation/brpapi/searchInitiatives?feedbackOpen=true&language=EN&page=0&size=50",
@@ -17,8 +17,8 @@
      "totalPages",
      "sort",
      "numberOfElements",
-     "number",
      "size",
+     "number",
      "first",
      "empty"
     ]
@@ -27,28 +27,150 @@
    "page": null,
    "items": 50,
    "firstItem": {
-    "id": 20259.0,
+    "id": 19073.0,
     "initiativeStatus": "ACTIVE",
-    "reference": "COM(2026)692",
+    "reference": "Ares(2026)7938149",
     "foreseenActType": "PROP_REG",
-    "shortTitle": "EU-Australia Free Trade Agreement - agricultural products (proposal)",
+    "shortTitle": "Targeted revision and simplification of ReFuelEU Aviation Regulation",
     "currentStatuses": [
      {
-      "frontEndStage": "ADOPTION_WORKFLOW",
+      "frontEndStage": "PLANNING_WORKFLOW",
       "receivingFeedbackStatus": "OPEN",
-      "feedbackStartDate": "2026/12/17 10:50:15",
-      "feedbackEndDate": "2027/01/14 23:59:59",
+      "feedbackStartDate": "2026/12/18 09:51:00",
+      "feedbackEndDate": "2027/01/25 23:59:59",
       "isCurrent": true
+     }
+    ],
+    "initiativeTranslations": [
+     {
+      "value": "Устойчиви авиационни горива — целенасочено преразглеждане и опростяване на Регламента ReFuelEU — сектор „Авиация“",
+      "language": "BG",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Udržitelná letecká paliva – cílená revize a zjednodušení nařízení o Iniciativě pro letecká paliva ReFuelEU",
+      "language": "CS",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Bæredygtige flybrændstoffer: målrettet revision og forenkling af ReFuelEU Aviation-forordningen",
+      "language": "DA",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Nachhaltige Flugkraftstoffe – gezielte Überarbeitung und Vereinfachung der Verordnung „ReFuelEU Aviation“",
+      "language": "DE",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Βιώσιμα αεροπορικά καύσιμα — στοχευμένη αναθεώρηση και απλούστευση του κανονισμού ReFuelEU Aviation",
+      "language": "EL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Sustainable aviation fuels – targeted revision and simplification of the ReFuelEU Aviation Regulation",
+      "language": "EN",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Combustibles de aviación sostenibles: revisión y simplificación específicas del Reglamento «ReFuelEU Aviation»",
+      "language": "ES",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Kestlikud lennukikütused – algatust „ReFuelEU Aviation“ käsitleva määruse sihipärane läbivaatamine ja lihtsustamine",
+      "language": "ET",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Carburants d’aviation durables — révision et simplification ciblées du règlement ReFuelEU Aviation",
+      "language": "FR",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Breoslaí eitlíochta inbhuanaithe – athbhreithniú agus simpliú spriocdhírithe ar an Rialachán ‘ReFuelEU Aviation’",
+      "language": "GA",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Održiva zrakoplovna goriva – ciljana revizija i pojednostavnjenje Uredbe „ReFuelEU Aviation”",
+      "language": "HR",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Carburanti sostenibili per l'aviazione – revisione mirata e semplificazione del regolamento ReFuelEU Aviation",
+      "language": "IT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Kestävät lentopolttoaineet – ReFuelEU Aviation -asetuksen kohdennettu tarkistaminen ja yksinkertaistaminen",
+      "language": "FI",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Fenntartható légijármű-üzemanyagok – a ReFuelEU Aviation rendelet célzott felülvizsgálata és egyszerűsítése",
+      "language": "HU",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Tvarūs aviaciniai degalai. Tikslinė Reglamento dėl iniciatyvos „ReFuelEU Aviation“ peržiūra ir supaprastinimas",
+      "language": "LT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Ilgtspējīgas aviācijas degvielas – ReFuelEU Aviation regulas mērķtiecīga pārskatīšana un vienkāršošana",
+      "language": "LV",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Il-fjuwils tal-avjazzjoni sostenibbli – reviżjoni u simplifikazzjoni mmirati tar-Regolament ReFuelEU Aviation",
+      "language": "MT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Duurzame luchtvaartbrandstoffen – gerichte herziening en vereenvoudiging van de ReFuelEU Luchtvaart-verordening",
+      "language": "NL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Zrównoważone paliwa lotnicze – ukierunkowany przegląd i uproszczenie rozporządzenia ReFuelEU Aviation",
+      "language": "PL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Combustíveis sustentáveis para aviação — revisão e simplificação específicas do Regulamento ReFuelEU Aviação",
+      "language": "PT",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Combustibili de aviație durabili – revizuirea și simplificarea Regulamentului ReFuelEU în domeniul aviației",
+      "language": "RO",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Udržateľné letecké palivá – cielená revízia a zjednodušenie nariadenia ReFuelEU Aviation",
+      "language": "SK",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Trajnostna letalska goriva – ciljno usmerjena revizija in poenostavitev uredbe ReFuelEU za letalstvo",
+      "language": "SL",
+      "field": "SHORT_TITLE"
+     },
+     {
+      "value": "Hållbara flygbränslen – riktad översyn och förenkling av ReFuelEU Aviation-förordningen",
+      "language": "SV",
+      "field": "SHORT_TITLE"
      }
     ],
     "topics": [
      {
-      "code": "TRADE",
-      "label": "Trade"
+      "code": "TRANSPORT",
+      "label": "Transport"
      }
     ]
    },
-   "openFound": 39,
+   "openFound": 38,
    "read": 300
   }
  ]

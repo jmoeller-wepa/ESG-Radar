@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:47:27",
+ "checked": "2026-12-18T11:29:52",
  "credentials": true,
  "indicators": {
   "de_rcp_102": {
@@ -253,76 +253,9 @@
   },
   "de_imp_tissue": {
    "table": "51000-0014",
-   "valueCount": 10000,
-   "values": [
-    {
-     "code": "WA48030010",
-     "content": "Zellstoffwatte, in Rollen, ungefaltet"
-    },
-    {
-     "code": "WA48030031",
-     "content": "Gekrepptes Papier für Haushalt, <=25g/m2"
-    },
-    {
-     "code": "WA48030039",
-     "content": "Gekrepptes Papier für Haushalt, >25g/m2"
-    },
-    {
-     "code": "WA48030090",
-     "content": "Papiere, Herstellung von Toilettenpapier u.a."
-    },
-    {
-     "code": "WA48181010",
-     "content": "Toilettenpapier, qm-Gewicht bis 25g"
-    },
-    {
-     "code": "WA48181090",
-     "content": "Toilettenpapier, qm-Gewicht über 25g"
-    },
-    {
-     "code": "WA48182010",
-     "content": "Taschentücher und Abschminktücher, aus Papier"
-    },
-    {
-     "code": "WA48182091",
-     "content": "Handtücher, in Rollen, aus Papierhalbstoff"
-    },
-    {
-     "code": "WA48182099",
-     "content": "Handtücher, nicht in Rollen, aus Papier"
-    },
-    {
-     "code": "WA48183000",
-     "content": "Tischtücher und Servietten, aus Papier"
-    }
-   ],
-   "classify": {
-    "var": "WAM8",
-    "keys": [
-     "WA48030010",
-     "WA48030031",
-     "WA48030039",
-     "WA48030090",
-     "WA48181010",
-     "WA48181090",
-     "WA48182010",
-     "WA48182091",
-     "WA48182099",
-     "WA48183000"
-    ]
-   },
-   "matched": [
-    "Deutschland · Toilettenpapier, qm-Gewicht über 25g | Einfuhr: Gewicht",
-    "Deutschland · Handtücher, nicht in Rollen, aus Papier | Einfuhr: Gewicht",
-    "Deutschland · Toilettenpapier, qm-Gewicht bis 25g | Einfuhr: Gewicht",
-    "Deutschland · Gekrepptes Papier für Haushalt, <=25g/m2 | Einfuhr: Gewicht",
-    "Deutschland · Papiere, Herstellung von Toilettenpapier u.a. | Einfuhr: Gewicht",
-    "Deutschland · Handtücher, in Rollen, aus Papierhalbstoff | Einfuhr: Gewicht",
-    "Deutschland · Gekrepptes Papier für Haushalt, >25g/m2 | Einfuhr: Gewicht",
-    "Deutschland · Tischtücher und Servietten, aus Papier | Einfuhr: Gewicht",
-    "Deutschland · Zellstoffwatte, in Rollen, ungefaltet | Einfuhr: Gewicht",
-    "Deutschland · Taschentücher und Abschminktücher, aus Papier | Einfuhr: Gewicht"
-   ]
+   "valueErrors": {
+    "WAM8": "The read operation timed out"
+   }
   },
   "de_exp_tissue": {
    "table": "51000-0014",
@@ -389,10 +322,10 @@
     "Deutschland · Handtücher, nicht in Rollen, aus Papier | Ausfuhr: Gewicht",
     "Deutschland · Toilettenpapier, qm-Gewicht bis 25g | Ausfuhr: Gewicht",
     "Deutschland · Gekrepptes Papier für Haushalt, <=25g/m2 | Ausfuhr: Gewicht",
+    "Deutschland · Tischtücher und Servietten, aus Papier | Ausfuhr: Gewicht",
     "Deutschland · Papiere, Herstellung von Toilettenpapier u.a. | Ausfuhr: Gewicht",
     "Deutschland · Handtücher, in Rollen, aus Papierhalbstoff | Ausfuhr: Gewicht",
     "Deutschland · Gekrepptes Papier für Haushalt, >25g/m2 | Ausfuhr: Gewicht",
-    "Deutschland · Tischtücher und Servietten, aus Papier | Ausfuhr: Gewicht",
     "Deutschland · Zellstoffwatte, in Rollen, ungefaltet | Ausfuhr: Gewicht",
     "Deutschland · Taschentücher und Abschminktücher, aus Papier | Ausfuhr: Gewicht"
    ]
@@ -783,7 +716,6 @@
   "de_prod_paper": "Deutschland · X13 JDemetra+  kalenderbereinigt · Herstellung von Papier, Pappe und Waren daraus | Produktionsindex",
   "de_retail_drug": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. kosmet. Erzeugnissen und Körperpflegemitteln | Umsatzindex",
   "de_retail_food": "Deutschland · in jeweiligen Preisen · Originalwerte · Eh.m. Waren versch. Art, Hauptr. Nahrungsm. usw | Umsatzindex",
-  "de_imp_tissue": "10 series (sum)",
   "de_exp_tissue": "10 series (sum)",
   "de_imp_pulp": "2 series (sum)",
   "cpi_toilet_de": "Deutschland · Toilettenpapier | Verbraucherpreisindex",
@@ -2407,7 +2339,7 @@
     "Warenverzeichnis Außenhandelsstatistik (8-Steller)",
     "WA48181090",
     "Toilettenpapier, qm-Gewicht über 25g",
-    "1456",
+    "1455",
     "Tsd. US $",
     "WERTES",
     "Einfuhr: Wert (US-Dollar)"

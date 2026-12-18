@@ -1,13 +1,19 @@
 {
- "updated": "2026-12-17T12:12:53",
+ "updated": "2026-12-18T11:55:04",
  "source": "Google News search (headlines link to the original outlet)",
  "companies": {
   "wepa": [
    {
-    "title": "Aldi-Toilettenpapier von Kokett: Diese Hersteller produzieren das Toilettenpapier",
-    "source": "Giga",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU3pLZHpUdFFvbERka2hnVnMzWThiQmpJRlJaT0FUb3ZtSXBybklJekZKT0RQOTNVWEVURDFQT0NxQjZrTnlheG9ER1JobVQwYkdGVmIwbmF5SHRiTFVFWG5xcGlPQzhxdjZvVnEwTElESWJXU1JrdDlkUHhmcHZkUm9qdzlxdk1aMVNjOXZ3NGlRRzFvakV2TWVLZ0drU1MwcWJ1dDVLMVU0SFh1MjJyenBfWHBCa2FYeGVudm9US0pUOExTVG1OSWR1MUVoUQ?oc=5",
-    "date": "2026-12-08"
+    "title": "German paper giant aims to reduce reliance on natural gas",
+    "source": "PULPAPERnews.com",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVklFVnVUX0d1LW9tdm91dTJReTNPRnBWNHlyemF6dzdpd3ZKUWg0RnBqSXFvUTNab2ZjbnFnb2lSbWpuWjFYWGJCVEdyTjlvQmZ4UzNoSUdSV0tzbndpZjRxa3F1SWNKWXdMUFFabFVJc1lOZmRaZFhPeHFLR2FIbVBEM1o3TVN4RzRwMGVLdGJQYzF3ZHRwQnF0NA?oc=5",
+    "date": "2026-12-18"
+   },
+   {
+    "title": "Papierhersteller Wepa will Gasverbrauch in Leuna senken",
+    "source": "WELT",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYjlYYTNYOTZOSHlrVHVlMzVvMk1udGNmUDJSVlFFTE5MMWdUMkYtUF8zTjlaUFdzcHprOE03MUpubjFDcWhyLUtkSGcxUXlQQ09BUzJidTB4Z2VmSGJFTzVaeHo0QTJMa0FqUktzckxpLVVabTdLSkFuSUxTQ1VGSUlIWkdzeDU4TmI4OTRhRm45Vk44ZW9YaEJyV3JoWjZRNnE5N05UM2hIZ1h3NkJTaHREcy1JV3l6UFdNX0Jhd1hfRFpOUmNNX21MbGdUQWwtR0REWg?oc=5",
+    "date": "2026-12-17"
    },
    {
     "title": "Recyclingfasern bei Hygienepapieren",
@@ -20,15 +26,15 @@
     "source": "Westfalenpost",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRXBaSjFxMF9IempZaWY2aXN0M29ILVVGX0NzZ1E4dlRXNmRpbjhOUjR5eVozVnZnZXdraU82M2puX01VV0V4LWhuZjMtU0xuajg2dzFfSnNOQ3BVMEJTWkFnZFlDWjdHc1BWclcyaDNkVEh4WFhTNC1WYWx3anVPTk92MndZcjRKRFhkNHRMeDhSalFqeUgzLVdNemItQkd5R0tEclJ5M3hOM1dVTE1hSmoxNi1hLXI5bGxUQTlHUmV6X2tUWkE?oc=5",
     "date": "2026-11-16"
-   },
-   {
-    "title": "Lage der Industrie im Fokus: Wüst besucht WEPA in Müschede",
-    "source": "SauerlandKurier",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVRsd1Fuem43NmRvUmVEemtpcEFCRUVpdEJvMFFIYnNNN3ZvMEpVYndTaXNqNUF5cFpUdUNmMEVvTDZGeUtJN1RtTEN2Z0pxZXh0dnRSdlNDeDlVYzhzTlpoZHdSWHc4SmFKVGFneUt3Snp1NTY2S21iT0N3aVEzLWh0SmtFTjJqZGpmQlk4Y2ttOFNscjV4LTgwZ3JzdXpYM09RN19sWHZIeFZHT0hKQnBWU3VreW1YT0VfcFlKV1lEQzVPdEpiQWlTWkw?oc=5",
-    "date": "2026-11-16"
    }
   ],
   "essity": [
+   {
+    "title": "Essity Invests C$75 Million to Expand TENA Manufacturing in Canada",
+    "source": "MET Magazine",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkNuOTlPelJaWVhxOG5qTjhMOE9VRkhmWWFpR2pSSXFhbEc4SkwyQnpkeXViSUFvUFlRdWZnZWExb1RWemFuOTl4b0xsbWZncW5NUnNWcnVSTFNqeXFKX3lSdlNrTGM0TTFDT051a0NFLWNRUTRwMXE3VDdscnVQemlKdWlvMHFi?oc=5",
+    "date": "2026-12-18"
+   },
    {
     "title": "Invitation to presentation of Essity's report for quarter 4 and full year 2026",
     "source": "TradingView",
@@ -36,25 +42,25 @@
     "date": "2026-12-17"
    },
    {
+    "title": "Essity Q4 image",
+    "source": "Cision News",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HRUdEYVVYS2RrN1ZWWERpMGo3NUt4Umt3TVdlR3JYUlE1ZFBEWHgxZzVVQlpCaldBci03YThoOHViM19ublNoSGxZcWttaExhQ281Zi05aWZ3cGh3RGVEY29FQzJkLUFM?oc=5",
+    "date": "2026-12-17"
+   },
+   {
     "title": "Essity stock: Fourth-quarter and full-year report scheduled",
     "source": "AD HOC NEWS",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRU52TEhDQmFFZzg3clc4WFpCX1d2S3ZRNHlhUHB1ZE9sbUJkY3RKazNvOG16R2tLN20zS09uWEdYNC05ZFdSUXEwRUZ3alFPZjJEcDFoVzRzXzlVd1prTVJlV3VqS1gyMlZXZENDRmtsRC1MT1JEbWVRbEdWNmJLdmkwaUY1MEExWUdoZVkxRy12SFk1em5pdnB1YXBjb1lIN1l1NGVDNU1PWWZXT1o1bUw0QkxleDh1UGVSX2FR?oc=5",
     "date": "2026-12-17"
-   },
-   {
-    "title": "Essity invests over €50 million in two new incontinence production lines in the Netherlands",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ255VmV2LVF4OFRSLTQ4Ti1tVlpHdVl0SlFLRUNBc0VDZUNJWVVyV2hqVF9xbE9xYjM4STZ6aXNSbXgzbm1JN2NieTl2eTdlN3M2QVNBZHZvUE1qSVdGRTRZTkhNUUtxRlo3VVJFUDlWVFlKem5CempZbTgyNUI1LWNmRC12T2lmU2hZcFFvamtMd2NHNHMzdmtnWXZZWmt3UWFiRHBWNEktZzNnbENpemRfZXpHSURBZUtZRHRnY2dhdEtfUDJJcg?oc=5",
-    "date": "2026-12-16"
-   },
-   {
-    "title": "TENA production in Québec gets C$75 million investment",
-    "source": "Papnews",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rM2VlQ0kzUVdlQnh5R3Zsc0EzWmVwdURocUoxQnlmN3R6RkZoQzhZcXVVZFRwdERDblg3NDQ0aVM5Z1lYclhLQnI3VUNCVkdLckdqeVBxTkFaQW50aTNGZW04WFVkY01CM0piNFRn?oc=5",
-    "date": "2026-12-16"
    }
   ],
   "sofidel": [
+   {
+    "title": "Sofidel’s Inola Expansion: Building Capacity for the Next Generation of Private Label Tissue",
+    "source": "Progressive Grocer",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMDhFaXRGTzBZZEVHMHM0bC1NbDVXSTNDVUk5SkZZYlBsZHR5QmhkWkpJX0RkZ2RmRFp4U3ZmUjJNWjZ3MEVqcnp4ZEk2YzhheERySUFTUUttVXJuWlNNQXktYlFSNlFVRFJHNHhmRnF6RWJONHVXanFncGV3LXV4OTlCNnR0SjRGaGlCZUdJbm0tZjh1MHRYcG55cldwbjhXWU51b1ZoSWxhRW11b1E?oc=5",
+    "date": "2026-12-17"
+   },
    {
     "title": "Sofidel reports 100% certified or controlled virgin fiber sourcing in 2025",
     "source": "Tissue Online North America",
@@ -71,12 +77,6 @@
     "title": "Sofidel to hike prices for tissue products in Europe",
     "source": "EUWID Pulp and Paper",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYTh0YVU3WGlFWWVRV1JtbE1XaHFQU0wtdUdlYTRYSU43SWZZdnZOR2hNbVNIVjhzZlByRW5BbXRyYXpIdkwtLWNUc2lTeWNOOGw2VDdGNU1uY3kwTXFNSmEwdEkwLVlFaXppSGZkLXNablpXMmtIcldDdmkzVmN5eURtS2stNVRoUHNQbENyMDRmWEt5T2ZLbjliUGRyYWJwT1FnZVFR?oc=5",
-    "date": "2026-11-26"
-   },
-   {
-    "title": "Sofidel announces double-digit price increases across European markets for 2027",
-    "source": "Tissue Online North America",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV3NiNktWa1VuZVpHTWx6OFNpVjY5VVF0YWFFdTV3OGZnNy0xVHdkRmRpcjl2eDNwdm96N0N5bzlnQ3doVVRfYUx2T0p4bEtjRWVhRzBFTFdWc0h1Z3otQmdGV1J3VWtLZGpNZXVZcXdKaDNLUjBLX1d2UG84dTl2dmtHd0hlWWFONkthM0FfRE5SenpwMzlVOEs4VlFfaVlUODJaOEE4eFk1emFHUE9UMHFZeHRmTWRD?oc=5",
     "date": "2026-11-26"
    }
   ],
@@ -109,9 +109,9 @@
   "lucart": [],
   "kimberly-clark": [
    {
-    "title": "Kimberly-Clark Corporation (KMB) latest stock news and headlines",
-    "source": "Yahoo Finance UK",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ieVNqUTVrTGJJQzJOcDRJdEwzSGlBb0V6T1JUcFlyb29CeVo1TDBFWGcwdDhCOTY1TjN2WEZtYXBHWTRELXZ6RXRodW9rZi1XN19fUVNYTQ?oc=5",
+    "title": "Kimberly-Clark (KMB) Stock Price, News & Analysis",
+    "source": "StockTitan",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YSkszbnZFbzZwSjV6bFhkU0EyNVY1RldQRHVDNkZkaGdZSHBBVkJIMGc5dEUtWDB5Nm9TX0VhNzFtTkJQcWdXT3RzZFg2Sjl4cFE?oc=5",
     "date": "2026-12-15"
    },
    {
@@ -127,13 +127,19 @@
     "date": "2026-12-14"
    },
    {
-    "title": "Primer: Kimberly Clark (KMB US) - Dec 2026",
-    "source": "Smartkarma",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWmtlTlVpa296NDY5Z3FmR2stS3RMRjFrUnZhVkN3clRWTFBZcVZlQzRXY1ByOGtpTWRlMTJkOU1HcEwycmZ0M3BhQXBFbkpUYTNQQmlKVVBhSEFEZlNDcDFUWEJuM1RjdHg1OEtseTN1N19iaDdLejVjTmxsRzcwNXRYb2Q5UHdLR3VHV1Y3UUFOUHVMckFuaGJEQUJhRVpic0M1ZWpBRQ?oc=5",
-    "date": "2026-12-11"
+    "title": "Kimberly-Clark targets 80% of Kenvue acquisition cost synergies within two years",
+    "source": "Tissue Online North America",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3JmTHA5REtBeGpDRWFKUnR1eGZfc0JaMzI1aTBsbHJhOFRPY2w0bGZyVEJfdGptQ0pTUXdLbEI0NUh6MlV1eXhtMHQxeG5GWk1LLUNaWnFVTTZSdU9EUTBrT2loY3FCOXZDV0E1SnNmd2F0ejBQZHc0TXNDd3AzM19wbktOMFVRaHhHNHN1UFMxZndNeURfYUpuTzJFczJuSE1hc09ETlNXd1Q3YkNkYy1FbmpDSmVl?oc=5",
+    "date": "2026-12-10"
    }
   ],
   "pg": [
+   {
+    "title": "Scaling Sustainability: How Certification Drives Responsible Forestry",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbm1rYXdubTN6bXBYZWtjRy1tWVZ6MkcxRklveGtfQ3RqZm9peWRwYVlSZ0lGWGNCMGt0VVdLZHFwSHFNYnhUTVBwSmlET0RDWnNMM3NtV3h2TVN3NWhidnVra2pBUGZNeW50Tm10OVE0a2FyUFR3TDc4U3dMOHBta0ZsTmxCMEg3LURqTlNxcEVLQWswQzhWNXZaRGtZaFNDaTRlQUl1b0ZKTmNGR1RVRkVBUU9OVWlZWVFuMg?oc=5",
+    "date": "2026-12-16"
+   },
    {
     "title": "Who is the New Chief Sustainability Officer for Ipsos?",
     "source": "Sustainability Magazine",
@@ -147,12 +153,6 @@
     "date": "2026-12-16"
    },
    {
-    "title": "Scaling Sustainability: How Certification Drives Responsible Forestry",
-    "source": "Newswire",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdzN6OWNLZUowQmVwSnpQN0RxaklEWjlOYlpDb2lHTVNjMTVUZjhjTmdnVDVUc2pQMUpDeGN0Z09tLXlMNDV1d1FpTl92cWtmZXJDZ2dTMHBiZ2NCMzdETWRIME40OVl2V1BhQlpSVUx3aXNpY1g3UUtBNHU1NlRSNzR3QVBHR0xQdkhZRFVpSURaV2o3amNGUEpQMmhrbFZNVFY4b0V6SzM0eWNVOGxmM3ZPS3NsSlVpeXhVLUJYMzZ6QnZCa25ZR1hqaktxTGoyMERYenp0TEJydw?oc=5",
-    "date": "2026-12-16"
-   },
-   {
     "title": "The 5 Days of Dividends, Day 3: Defensive Dividend Stocks for the New Year",
     "source": "The Globe and Mail",
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNVzFmSTRuYWY0c1ZwTGJkUFdFYTNTcnZlOXJVWTBJZ05tbGx4T0hmNXJjeHh6OExDQVVRWDc4eHpiZ2xUTE5UbzRzUmpiOGwtNFM0cjV0RkxSUTBYdV9FdW5pX1paSGFuUGo1aU1ycHMxbW9taWQxMG5nUGFaam9VMFpnRmUxQ0JxakNaNWhwSUhtNHdhTGVHTzdzaGFXcTRSS09TNE9WZEFZMVRwMWs1VDMyRzBKckFMWVdKQlY3X0hEdkQ5b1RSVS1qdWZRWXdmMkRtc3Y3MTY5MjczaFhBR3VCT1JWUG9vUzlIcg?oc=5",
@@ -160,6 +160,12 @@
    }
   ],
   "georgia-pacific": [
+   {
+    "title": "City of Camas, environmental group have different ideas on redevelopment of Georgia-Pacific mill site",
+    "source": "Camas-Washougal Post-Record",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNE5iTmNvaXFMaVpWcVFjbEowUW5SM0F4V1V2aHB2R0hVek9zQnYxLXc1SlRJdTZHRmIxaEI1OTZkdmdvaFpCN3BWQkdocXc0dHZzRE5ZNFFUd0g0X295ajNUaVFsN1JaYjRJVFJSQnNrQ0xEalowM1U5dm9WQ0JkQ0JlR3JreW54R1pPM0hBbVJGVVV6dWJ6UmQ1aDBBU1U2cGxKa1ptaUdwbTAzcUxlckxNT2lzR3d5MGZTWjloR3R1VnRKOXp4VVNYYXpyUnN2SDdjb1lTZGd2RjN4TjFuMmNiQUg?oc=5",
+    "date": "2026-12-17"
+   },
    {
     "title": "ON THE ROAD: Taylor County fights to rebuild economy after losing 650 jobs, surviving 3 hurricanes",
     "source": "WTXL ABC 27 Tallahassee News",
@@ -177,38 +183,32 @@
     "source": "Tissue Online North America",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0hBbXlMemxvd0ZJV1RVbDVRZXdzbzNDR25DU09GdmZ0ejY3a2E3NVdkdUV0WjVWV21mb3hyZU1DWWN6cVFmamc3ZXM3blVzMEhDeUZ6ZTFvZHFiRDVfa0RxTGhMcnN5SW9rM0J1VDUtalhJVW5ya1hsajE2Qy1wSjY0QXVRSVcxNGtjczlWQmNMaHJZUEcwZFlrX1ZOZw?oc=5",
     "date": "2026-12-03"
-   },
-   {
-    "title": "Georgia-Pacific Names Nate Medina President of GP PRO",
-    "source": "Georgia-Pacific",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81T1hOd19heVRYVFp5eE1oNDJhR2pzN3hmUFMtUG5yZk1MdVozU0Zpekp0eHRRXzhacy03a3Y4YlZsWE92RmhTb0pJVFBqZFJSbTYyNEk3WE9NY2h4cEViR2h6azg0Z2NuaXVoN1JxVlVDY1BXM1JRRF9nZFFJdw?oc=5",
-    "date": "2026-12-02"
    }
   ],
   "app": [
    {
-    "title": "Government Targets Mid-2027 for Civil Registry Replacement After Vendor Falls Short",
+    "title": "Dangerous surf and rip currents prompt marine advisory for Antigua and Barbuda, neighbouring islands",
     "source": "Antigua News Room",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbG90dlV1LVZvNExfVHNFaGQ0bHlWT2hZdENIa0h4RXMyQ1Z6ZkhaT2pnSlhEQy1kdWZlOGdWbDdSMjhvYTBsOXVqMWhxRzJIRmZBMTBzTW9fMkx4YmE1NzFwNG50X2UxTFZYenRuY19QcFplZGhZdWQ1bGtZemg4eHhVTXRxRTBSU1hXdFVXdllfVEVLd3NTeE1xeFhNdU44aGRpX0p5UUJzNWpGaHdkSnJ3?oc=5",
-    "date": "2026-12-16"
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2RoNTBOcVlWQktkU0g3Zk5INlVCblB4MUowaU5KMjR6TDQ0M3ZUcnBjMEtEd1hXRE90QTFEMU5RVnFxdGNrODg3VThlcFVUVUYyUG1WUVBOVDhnMEdXMDJVeDJFY1NLX0Y5MU82a0ZDYktuVlo4bll2VG8wc1dkMThsVXpZT2tFMFdBcmNnTFBteGtnakpKaXAtLUVQa1ZSYXZiZ3ZCQUw3bHpjYlNaM2ZsdkNqREpEb2VmUUEtVENQSWtWS2ZJ?oc=5",
+    "date": "2026-12-18"
    },
    {
-    "title": "APUA to Seek Green Climate Fund Financing for Potworks Solar Plant as Earlier Projects Draw Scrutiny",
+    "title": "Health Minister Concerned About Fast-Food Restaurants Opening on Nearly Every Corner in Antigua and Barbuda",
     "source": "Antigua News Room",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZEE5Tnp6YnlxVXdkVF9RRklYYjJiQ0p4X1hsNWVtTkhMTjZxWXFVV1pBUUNQWEVva29Uc3FKMHQwdEdUS2REVXYteENZc0tkaWpkTzVDSElVVnVXa1ZOWEpqN3JYMnpJajlBazIwR3djcDlXdzlWbFE3bFJocUpqcDNDN3lCMDVMYXNSMXpveThGWnQ5WkFCWFk1ZHdnc3JQb3d1bmpMbHBzODlwcjItQk1CSWlLSkExS0liYlBZY3hkc2dlOFB3bQ?oc=5",
-    "date": "2026-12-16"
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU3k2VW1oeE5XdWs5bGoyS21LTWoxS0NxU3I3VXJmbFZDUU9DZ2UtNHF2UllVWUxGSC1QV0RnM1AyQ0FOMFpab3BVRTNfTWtpYnh5SFgyaTRxVXJnTVZBaGRYV3RtdHhlcUlEZWpzcEVNeHRhM0JHdGt0VjZLOTBIWXR1TVQ5ek16a0tfY0d5ZDZ2WUVkWmFqbUt5eEZGdDY3WnVNMW9RX0VFaUl5cTVWejVmcFRXTE9LNkxZXzFPWFgzejZsU2kxYTFKZEdCdHBOa2c?oc=5",
+    "date": "2026-12-18"
    },
    {
-    "title": "More Than 200 Children Attend First Day of St John’s Rural West Christmas Camp",
+    "title": "Government garment factory employs more than 60 people, plans production expansion",
     "source": "Antigua News Room",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWlXSm54RDc0anRFeEZ3ZlVlZnFmSndJQ3FTN3E5aFVIeWYxQml1UHJaZVV2aFE3RnN5VXl5MWhIYmxvMFBmdlk1S0xFQkhQaHlKYnFfSFkwUkN5NUpsWUd6NVRKc0VRYmEzM1p2QnRaS0JzbkxzdWpsaEp3VURlRnN2T0JHdmhvbUhFQ0U5R3hfLTdNVkpPVFBJWl8zajluUlF1WnJXZWgwUQ?oc=5",
-    "date": "2026-12-16"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTlqRjI0RndhMGs0UXhRanRGeDlET0NCYkVLcjg0eHliYi12R3hmUmoxYXg2UEhDSVozQjYzTWxybUpBR1dQUDFSZTcxbXBKV21JdGdtTnhObmotUm53N1hJQlJYSnF4QnVKS25lYmR6UW9WZjJ4MGlaZm1Wb2dPUUJXdEQ5SXl1amhoZm9NaGdEd3ZVZ3V6aUhubWJqM1poTWw2ZTlxR1B2YWVtNWQ4?oc=5",
+    "date": "2026-12-18"
    },
    {
-    "title": "APUA and Port Authority to Plan for Ships to Plug In at Berth",
+    "title": "Antigua and Barbuda Records About 300 Strokes and 60 Heart Attacks Every Year",
     "source": "Antigua News Room",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRkJaVHNwMkRvZG9wWGdPdy1PTG9sNHRhYnNscU1IRGgwdDRxVmhYTUhHLWxCZzk3emNFWUJxZW90ZDR0TTVMXzAwRWtmYXRVWV9FUUwzQ2VIbmhocWk5Tm45YkROODkyNXZpQWRaSWJTd1QwcFN6X1pudEVzVFlwX2FtZnZEX1BJaVFvWXZqRHpHWXY5?oc=5",
-    "date": "2026-12-15"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVdBSVpKUHJ5TG5iY2RwZTJYVGphRUZCMkdaQTZDWm9zVWFDRHVYWHJGV2N4VlVGZzVTUVBVX2VlZWRiSm1CVlNOT2NVb2E2RVNxTlRPZjhVa1hZanhZaU1lVlQxY0JHVk1abGZ4ZGdCNTM3dkZkWmVNNGVpRndEUV93cDlnRWdsYU9CYVN0dFk1WU5kMlEtRUd6b2ZwUHlaejZ1enBibkRrUQ?oc=5",
+    "date": "2026-12-18"
    }
   ],
   "hengan": [
@@ -239,16 +239,16 @@
     "date": "2026-12-12"
    },
    {
-    "title": "EMPRESAS CMPC S.A. (CMPC0.SN) latest press releases and corporate news",
-    "source": "Yahoo Finance Australia",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rN215Z1R2SVVmQmdHLTFKWE9mWjJJSnNzVkphenpTWWRwTURTQ0ExcW90VXl3TS1NUlhWQXpQVVlLMkQzaFZ3MzZSNFptQnR5MnlhTXJOUnNrUGtXQ09DclJvX0JKS1MycmRz?oc=5",
-    "date": "2026-12-11"
-   },
-   {
     "title": "CMPC Completes US$170 Million Sale of Argentine Forestry Operations to Grupo Faro Verde",
     "source": "METissue",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXFhTTZRSzRLVTJxU1FiRlBlODJJTVFpcDNybzR2WHZfcDRvQ2cxUzhydGxRb1FVb1VmS08zeVhXVHJZS0J0R2t3V3RwQUxLNmJibzEtUVY4aWhIZ2F2UkJuZUM3d3pxeWpTZksxZFhmMzByamxrSk1TTS1QSzA0bEVzMVBsUHJ1NXA0eHlwTVhLZlFUOTNqSm81UmZUR0VWcU4tcg?oc=5",
     "date": "2026-12-10"
+   },
+   {
+    "title": "Eliodoro, Bernardo & Patricia Matte Net Worth",
+    "source": "Celebrity Net Worth",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1lJMDk5aTZnN1UyYWtsTDlXTEdHMU9NMnhwc1NVMV9PUHVjenYtSDVrdzhyNDBfb3pPZVY5TmMtU2hrbkdEX09JZnFCZFFsVDJVME5nTVBRRFZ1YlNtNU5lbktWaVY2WEVxYjItakVXS08yNHRac1I5VnJvOFE1X0JuR3pmT3pvb3drYWkzbXduTXVkYnNzQ1l2TnBSOWhiSk9tZWhYTXI3NHFpaXMtT1lScnBiZnVUSWc?oc=5",
+    "date": "2026-11-24"
    }
   ],
   "kruger": [

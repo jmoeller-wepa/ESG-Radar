@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17T11:47:27",
+ "checked": "2026-12-18T11:29:52",
  "indicators": {
   "pulp_nbsk_eu": {
    "tries": [
@@ -84,6 +84,37 @@
     {
      "reporter": "EU27_2020",
      "partner": "EXT_EU27_2020",
+     "error": "HTTP 500",
+     "body": "{ \"error\": [{\"status\": 500,\"id\": SERVER,\"label\": \"EJB Exception: \"}]}"
+    },
+    {
+     "reporter": "EU27_2020",
+     "partner": "EXTRA_EU27_2020",
+     "error": "partner=EXTRA_EU27_2020 not in the answer"
+    },
+    {
+     "reporter": "EU27_2020",
+     "partner": "EXT_EU",
+     "ok": 0
+    },
+    {
+     "reporter": "EU27_2020",
+     "partner": "EXT_EA",
+     "ok": 0
+    },
+    {
+     "reporter": "EU",
+     "partner": "EXT_EU27_2020",
+     "ok": 0
+    },
+    {
+     "reporter": "EU",
+     "partner": "EXTRA_EU27_2020",
+     "error": "partner=EXTRA_EU27_2020 not in the answer"
+    },
+    {
+     "reporter": "EU",
+     "partner": "EXT_EU",
      "ok": 94
     }
    ],
@@ -96,9 +127,20 @@
     "indicators",
     "time"
    ],
+   "partnerCodes": [
+    "EXT_EA",
+    "EXT_EA21",
+    "EXT_EU",
+    "EXT_EU27_2020",
+    "INT_EA",
+    "INT_EA21",
+    "INT_EU",
+    "INT_EU27_2020",
+    "WORLD"
+   ],
    "used": {
-    "reporter": "EU27_2020",
-    "partner": "EXT_EU27_2020",
+    "reporter": "EU",
+    "partner": "EXT_EU",
     "latest": [
      "2026-10",
      157.4

@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-17T11:45:55",
+ "updated": "2026-12-18T11:27:00",
  "consultations": [
-  {
-   "id": "16932.0",
-   "title": "CBAM declarations",
-   "summary": "",
-   "type": "Isc workflow",
-   "dg": null,
-   "start": "2026-11-19",
-   "end": "2026-12-17",
-   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16932.0_en",
-   "areas": [
-    "climate"
-   ],
-   "topics": [
-    "cbam"
-   ],
-   "keywords": [
-    "cbam"
-   ]
-  },
   {
    "id": "17993.0",
    "title": "Exemption from the extended producer responsibility concerning urban wastewater treatment",
@@ -61,6 +42,25 @@
    ]
   },
   {
+   "id": "20156.0",
+   "title": "Guidelines for implementing the rules on restrictions of packaging formats",
+   "summary": "",
+   "type": "Planning workflow",
+   "dg": null,
+   "start": "2026-12-17",
+   "end": "2027-01-14",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/20156.0_en",
+   "areas": [
+    "circularity"
+   ],
+   "topics": [
+    "ppwr"
+   ],
+   "keywords": [
+    "packaging"
+   ]
+  },
+  {
    "id": "19393.0",
    "title": "Limited assurance standards for sustainability reporting",
    "summary": "",
@@ -77,6 +77,23 @@
    ],
    "keywords": [
     "sustainability reporting"
+   ]
+  },
+  {
+   "id": "19073.0",
+   "title": "Targeted revision and simplification of ReFuelEU Aviation Regulation",
+   "summary": "",
+   "type": "Planning workflow",
+   "dg": null,
+   "start": "2026-12-18",
+   "end": "2027-01-25",
+   "url": "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19073.0_en",
+   "areas": [
+    "reporting"
+   ],
+   "topics": [],
+   "keywords": [
+    "simplification"
    ]
   },
   {
@@ -914,5 +931,5 @@
    "changed": null
   }
  },
- "consultationsFetched": "2026-12-17T11:45:55"
+ "consultationsFetched": "2026-12-18T11:27:00"
 }

@@ -2,7 +2,7 @@
   "meta": {
     "title": "ESG Data & Tech Radar",
     "lastCuratedUpdate": "2026-11-02",
-    "lastFeedRun": "2026-12-17T11:45:43",
+    "lastFeedRun": "2026-12-18T11:26:48",
     "feedsSeen": [
       "Anthropic News",
       "Blauer Engel & Ecolabel – deutsch (via Google News)",
@@ -42482,6 +42482,1385 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjJSY3JJem5ZUWZjYXAxcS1tNkFZXzBReWp0S05wdlc0eFFOaVRaMmNIbGhScUQ2ZUtCb0Mzbko2X2UyVlRId0hMZzl2VlF4TnFvMmhCVGhpMTBHc01yei1SdG9DTkUxY2dRLXo2OFJIRjZNRm5fdWlmT3RGbzNCX0NNa1I1QUgtRFlhQ3JvTDF4UDczQmM3Yzk1cFR6R2Qyd2pGMFpoLTBsVl9SU2M4akRkZw?oc=5",
       "origin": "feed",
       "added": "2026-12-17"
+    },
+    {
+      "id": "feed-30d6e65f8f",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Governance",
+        "Onelake"
+      ],
+      "title": "From data silos to OneLake: Wallenius Wilhelmsen's journey from Databricks and Synapse to Microsoft Fabric",
+      "summary": "Co-authors Wallenius Wilhelmsen: Jon Terje Tjønn (Lead Data Architect), Shuang Wu (Data Engineering Lead), Prateek Vadodaria (Data Governance Lead) Microsoft: Anu Venkataraman (Senior Program Manager), Christian Farestveit (Senior Cloud Solution Architect) When the challenge isn't data volume, but data complexity Wallenius Wilhelmsen moves vehicles across approximately 128 vessels and 15 trade lanes, generating…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Microsoft Fabric Blog",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/From-data-silos-to-OneLake-Wallenius-Wilhelmsen-s-journey-from/ba-p/5468365",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-2f06b30bf7",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "datamodel"
+      ],
+      "tags": [
+        "Governance"
+      ],
+      "title": "Plan your Fabric governance architecture with policies (Preview)",
+      "summary": "Microsoft Fabric brings data teams and business users together on one platform. As teams adopt its capabilities, administrators need to decide which features and workloads should be available, who can use them, and where. Fabric policies help put those governance decisions into practice. Use the policies preview to plan which capabilities to enable across your tenant and capacities. This example shows how to turn…",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Microsoft Fabric Blog",
+      "url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Plan-your-Fabric-governance-architecture-with-policies-Preview/ba-p/5467448",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-1aebd744c2",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "The path to an AI-native SDLC: where and how to start",
+      "summary": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-9f49091739",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Talk instead of type with Claude in more apps and languages",
+      "summary": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-7fa1ce9487",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "summary": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-f148e76508",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "How to evaluate new models: four best practices from six teams",
+      "summary": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-2b742380fd",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "How T-Mobile uses Claude to reimagine the customer experience",
+      "summary": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Claude Blog (Anthropic)",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-98485e87b1",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Introducing"
+      ],
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Anthropic News",
+      "url": "https://www.anthropic.com/conjectures",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-7379159793",
+      "date": "2026-12-17",
+      "type": "tool",
+      "areas": [
+        "data"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [
+        "Chatgpt"
+      ],
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/global-post-election-report",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-645bb923ad",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EFRAG publishes Feedback Statement on connectivity - EFRAG",
+      "summary": "EFRAG publishes Feedback Statement on connectivity EFRAG",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EFRAG (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY25ZaU9GV3p0MXpnSmk1Y1JGTHBwZlVaSmdZZ2FPZHcyS3VodlVObEJZS3JGckVoSnZ3RllyZDN0VHlFZVJOdEFvTnc3ZXdzSmVGVWZDVVhIeUVzdUxlSWdKOFFMNUNNa21JdGNINUh0dVNuVV9od1RkUkdUbktOVHBkaGt4MmhWdENZaFV2VUlWdjM3LTdWcV95QWMtbWM?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-1d7a5f935a",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "reporting"
+      ],
+      "impacts": [
+        "reporting"
+      ],
+      "tags": [],
+      "title": "Umwelt-Omnibus: Stallgeruch nun doch keine Industrieemission? - BauernZeitung.at",
+      "summary": "Umwelt-Omnibus: Stallgeruch nun doch keine Industrieemission? BauernZeitung.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Industrieemissionen & BVT (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBjTWt6QW9ySldCMmlxOENfQUJQbC1UMXdWMkcxWWxWTm1GQ2o0eUE5UEVFNkZxOC1nSEFOVFdKLVFPYnUwSXJWQ1YtdC1fNjh2VWVoMXU1NGJfUGFPdGhzZC12NzBNQW1HV0RyajFjWDY1ZHNnNDlqVkQ2b2xYYl90TWZBYUo0Rl9RZnFOaTIyZVJCQTBJM1hpbzhQTWZYMl9ocEthMkRBMTA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-cbaeca27fc",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Gemeinsamer Appell - Arbeitgeber und Gewerkschaft fordern Industriestrompreis für Lebensmittelbranche - Lebensmittelpraxis.de",
+      "summary": "Gemeinsamer Appell - Arbeitgeber und Gewerkschaft fordern Industriestrompreis für Lebensmittelbranche Lebensmittelpraxis.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaDFyeVRiTV83WW04aEgxckhRVnpzX29oZE9uZ0xvc3V0SmxuYkk1RUJ1U1dqQ3NPWWNidmQ4c29rZG5wWGdMNkhzQk9vYVZKWXM1dlE0aGZBU0RjOUtSeHpjVlR1WW5fRmxuRnZybFViMUVuZ2pUNEFtTVBrdDNRc29Xd3pra3VjOEs1SURsbHBpckxONUduWUxQUXN4ZkJWSmlvTVM0QVFHQndiY2kwdVBXdGs3Tm42QUNua2lMVnlaZ0NMSEhVdU53OU5wbXM0OHVWOUxjbGc1SURJYnhleDZMd19oeXRTY3FmZ2VOc0sxT1R6RkpmZkdENmItZVl3dVhLbUpGRXpiS0Rm?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-beb17a9bc0",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Gasversorgung: Reiche rechnet trotz niedriger Speicherstände mit sicherem Winter - Berliner Zeitung",
+      "summary": "Gasversorgung: Reiche rechnet trotz niedriger Speicherstände mit sicherem Winter Berliner Zeitung",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSHRncDZHc2I4dkljZ0xXelFkOU5oTmVDc0Q1dk00d2I5UGZVdGxlNG5QT0NNMFotT2ZaLTFxUl82VWFGUlVUZTBJdnpiWXNxZG9YMlhQZU1FODdtajdhUDVsZ3J2RHFYZHBpNTcxTWpQQWZTeEUzOHloN2lnREFod1JCZ1ZnSHFJOVZ3S251d0lpTE10UThnVFM1SzlzZUF4RnkyeFd3X1pLNXlLcE5TczNTaFBqSFdPamRsVXhWakdiYXlzTFB5aA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-f8c4ce4705",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Strategischer Mehrwert von PPAs für die Industrie - wko.at",
+      "summary": "Strategischer Mehrwert von PPAs für die Industrie wko.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZDFRUndiNVA0bVI3TWRsYkE4UTdaWE5KWi1UajJLX2VpbEhHUWY1dFdZWmJXTm5oc1FOS09Ua0EwdUV5cjRFamZrX21oZFM5cDdYTkg2eEU0cHA0WTJubWhpZmowYU1YcWV0SXVYZG0tQW1vV25sTTdOZFdUSkstRzdGTDZucURiX3Y0?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-c9f9e65bbc",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Energieaudits und Energiemanagementsysteme in Tourismus und Freizeitwirtschaft - wko.at",
+      "summary": "Energieaudits und Energiemanagementsysteme in Tourismus und Freizeitwirtschaft wko.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd3pxUWphMnNtNHEtTF9ZSS1UZUVKTGJWTmNGS2c4YW0xZGRydlVPME9YUXBwU2xxdno0elRTajltOTZRODRoZE40RDhqVlRkY3JJRVlYVXJYeHFGSjg4dm1tWjBhU0k4VnF0TnJUN3VzcDU1QWNUTkJnUjlqcHR6dEZzelVsQnlzNkM1V2VLcw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-5a96191508",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "BAFA plant Infotermine zu Industriestrompreis und Wärmenetzförderung - Traders Union",
+      "summary": "BAFA plant Infotermine zu Industriestrompreis und Wärmenetzförderung Traders Union",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd0g4ajZueklVQ0ZXbG9mM1VHdjF3TTZaZFZqWlRHVHY5aUFYRTF2V1dGREQtbXJRZTFIMGt4NTQ3MVJrSkE1YWpGZDgxSnowQTlXRFpDYzU2bVF5Tk5DcmI0OGY4UVIyYk9zbGJlYjBRT2dXRWVHdXVDeGRRYzBBVklmSUpia25MdGk4NHQ2Z2Vldk5vMDFsLU9PcTlSV093R0FLWU5LLWRmSGRlUTNDQ0Y2RHpfZw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-0823fc86fc",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Industriestrompreisgesetz im Nationalrat beschlossen - wko.at",
+      "summary": "Industriestrompreisgesetz im Nationalrat beschlossen wko.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Energy relief Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbmF1QXp0STYxelMyeFFSTjNORUs0RHgwWXU3ZVVKZmloSHM4ZS1vLVhMVzZWc0Nna2NvaUkzQVpNYUJvQ3NHVkRINDFhTEhrY2p2Ti1jWlU5eFR3a3dzd2o5ZHRoOWdSSElmV1NPMnpnc0NDVWUwWlpGdm4zMnc3RTV4dG9RTFhhazRwYl9YN1ZFbmdlaUQ5Tk1rZkl2dkN4ekE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-798869c905",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "forests"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Kunda takes its aspen pulp off the market, with no restart date - PULPAPERnews.com",
+      "summary": "Kunda takes its aspen pulp off the market, with no restart date PULPAPERnews.com",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0l5VGFsQVBmN2M1N3hCV2RObDljVUVSSmJrMS1TeVp2UlZ0bkl1QnlQTHNGcm9XY2t0S1lwb3NiTmJwYk5xQjN1SDhBWE5xWGRUWWRPVi12ZXd3Z255WVdIaFk1TGJ1MnhzSUY5NDFBZ2ZpbzlPMHc3SE1saFd6SnRoVmRaWTBTenBLclpIc1htLXpKa041Wg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-8fdfdaf0f6",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off - GameDev.net",
+      "summary": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off GameDev.net",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbG1rZExJQ0dlamM3bHpWUkdfTndDVE1qRUdJczE2ZUtybVc4T01KdTRfYTd3d3dZeDJrZ3l5Rm5JbWFhbWR1dUhDODhtd1NfNmRxMVRtX1k0VUdOUUZEelVjNjRPbUJCSnpoNWhveEtfWmhad3U1TFlQWktZLXFJNDVBTTFEaFc0RFB4MnBubFhFTzJkNTFHU2VOd3kyWDF2M1RSVEEyZXJnanNV?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-1bb135574a",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Chloros Provides AI-Powered Image Analysis Platform SWALO Nest for Paddy Rice Herbicide Field Trials at SDS Biotech K.K. - greatreporter",
+      "summary": "Chloros Provides AI-Powered Image Analysis Platform SWALO Nest for Paddy Rice Herbicide Field Trials at SDS Biotech K.K. greatreporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0tERWx2VEhHVXA2dXBVMjJJV21RU1luQ0EydDJBVkhtRDRaMDFRZGNrcEx0VzRKRF9ONmoyOUM1UHRKdmQ0cDNPV19kVEJmWERnNWFLQjZqNm04T0h5VjduZXh6eDFERnlmSTEyZlVlSUt6S3hLZzFnOVh2MVZIRjViQlB6Tm92enZhZHFmdzNMbEN3dGYtX2N6ZHFhOHZYdjBxd1pfajhrR1dLSkNPUzhQb0wwVGViWlE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-f38534fe6f",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Diplomatic dilemma as BP calls for state’s aid to seal more deals - The Times",
+      "summary": "Diplomatic dilemma as BP calls for state’s aid to seal more deals The Times",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXItTVExdHFpMHo2UnNMT1BWTEpaZkpsX1lBVUQ0bDZBOEh1aXpBUTA3VjMzNzV3Q0V5YUgxeVp3VFRlZW1XclZEbUVWdDlYenFIeW5NVFM5eFlINlA3dkxGWjB1UXQ3WXJTcE9DdEVYTzlJd3FBNzVJaUlpaHpmTEFBVlFpSDZzVFNJOVl4WXBOSW5kTGh6eFhfQzdHaF9EeHVONlh3?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-5a4fb35933",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "costs"
+      ],
+      "tags": [],
+      "title": "Commission adopts new state aid General Block Exemption Regulation - EU Reporter",
+      "summary": "Commission adopts new state aid General Block Exemption Regulation EU Reporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOME5iMHVLbHdfekxueXVncXpiUk5WQm1rZndZRUhRNGFKc2M4aGJfS08xWFJES0hfOEYteWxxMHR1bGVYc0VjeVNZdjN6OTN6Y0ZQYjc4VjM5bmVzTWFpbUh0a19aZWZSTFljMHpCdENKWDZXV3F6V2R1ZzM4UUd6SF9kTDM0dFlxSEJpdEl5Y0VRd1BjZXJoOHhCZUJ6UWY5cXZvTWpiaEM5VWZpMldJTTMxYnptanNsZWNiWEpSUG1XaVU?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-e5e7817728",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Abolishing the House of Lords Will Cost Britain Its Monarchy, Warns the German Scientist Dr Donatus - greatreporter",
+      "summary": "Abolishing the House of Lords Will Cost Britain Its Monarchy, Warns the German Scientist Dr Donatus greatreporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVhRQTdlZEN5dmpGLXlSSG9VT3BHdEhTV3czTGZJWjhYeTNxZm5ES2ZNM2EyeFRYZnBMaTdiTnJtaDB6VFpnOEY0ZEJSeGlERWxPWU9TV191LVpDX21VY1pwTXplR1J3U2U2SG5WOU1Vd01xU3gwcmpXLVU0SVh4M1dDNHlDdF8ybVN4RElMUHpxUkticGtaM04taHVWNktyYUhmYmNPdHdkZERLVzdReFU4SnBMZGUwTnc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-6a501cf31c",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Correction: The Norwegian Government wishes to contribute to the restart of Sydvaranger and is investigating a state investment grant - TradingView",
+      "summary": "Correction: The Norwegian Government wishes to contribute to the restart of Sydvaranger and is investigating a state investment grant TradingView",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQTWJMa0lqNVlGa0JCdlVwY082elRyTFdWVFVQXy1uWTZXUm5zQ2pVOEwta1JlRnROWG1oZi1ha29LQUgwVTBOYTN3ODBOTGlLYzZhQ3hxMWRkUG40VEY3NGxiZ1V1R2hvOGNUV2todTBmTExydnlNcXZSRkhaRks5X3J2NHZuSXZTemZYMG1GY3BTWWpDVzlkNkFmTzRpR3hLcWpyVEJVby1jZnVzekNpU0t3LWlWSnpmNllmdEF2Vk1PY2tLeTE5Uk1qZzMyS19HYWhBUzBiTFlnS2k2VHQ1TFhLZGx1ZDh0M2pmU0UyVVhCUFlXRm9rbW5iT08tYVB6NTVEbVNweEw0R1ZUblBSXzlGZVk0T251NTQ3UFB1a0szZFJq?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-65ada208bc",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Global Pariah Israel Holds More Journalists Without Charge Than Any Other Country in the World - greatreporter",
+      "summary": "Global Pariah Israel Holds More Journalists Without Charge Than Any Other Country in the World greatreporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDg1MGxiTGZWSEdJRTdhUHJtcWF0ekVSMzZEZmkzYXF4ZjZJTnFsLTRNRlQ3QlVIcGlNRmxEMTJTRzM3NUkzYXhzbE5GdjFuT0FJb1BzRy1lVGpNd2hfc2c3Z3F5bEU5RWtOQnJyQ18tRFZmUlpibHh6ZXF0LUx2NUt1ZUlYbm9ZV3hrY1BDWGI1cmNhS2pNcFNwRnBCdE9aYmVPQXZMV2tIU3JqalZvTTgyZEFzb0FMU2c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-ef5d1f1137",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "API Compliance Celebrates NALA’s Successful Acquisition of FCA-Authorised Mon Remit - greatreporter",
+      "summary": "API Compliance Celebrates NALA’s Successful Acquisition of FCA-Authorised Mon Remit greatreporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQmlKZl9oUUMzTnNTY0d4ZlNUaDRsak8zdXhHSkdyUEM5ZjNWaTF4NUtXQjF0V1lWVGZjZzhSSFdlMlg1YmhNUHZUVG9wSUZQWEVNbGlXNFRGM01Qc0dtYTZMeWFZa0RVRnl0aGdBbDVxM0pjcndIOHdYTE0zNjFBSjN4VEttdjI3czRfSklSMURDOHRtZEd2SFdvbmo1ckxDMGRyOVZoYm1VTEkyenNpWDhiNm1HV1lPa2c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-b5179f1a5c",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "climate"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "‘We’re Not Exporting Anything’ – How Serbia Kept Israel Supplied During the Genocide in Gaza - greatreporter",
+      "summary": "‘We’re Not Exporting Anything’ – How Serbia Kept Israel Supplied During the Genocide in Gaza greatreporter",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "EU energy & state aid for industry (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRUM0c3NWdHA2LWRiUHVfeTFhUEF1R0ZLdUh4TWF3LWc4MTdOclJYV2pJRDFCQkNCb08xNUlFcHp5M0hCU24wOURnY3JuckpocGxJUV9kaHNCNmpIUTQ2ekhaaTAzdzRkSUduTTY5VHB2LTlIazBwMUUwbldDTUlYWjJNd2JsYzUxaEMyTGhUVUxzOEpuR21sNkltTHJQTm8yZ056c1FYenZiT21DbUh1SUlvMXFpR3Ra?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-9e3696a5b6",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "circularity"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Produkttest: Untersuchte WC-Papiere enthalten unerwünschte Stoffe - SRF",
+      "summary": "Produkttest: Untersuchte WC-Papiere enthalten unerwünschte Stoffe SRF",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Blauer Engel & Ecolabel – deutsch (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdkViclhEUzJvdm1IZGk5WVFNWHBQSFpELWVweXpraVp5MmNxdTU4Y0NEREwxMFo1eUdMOHhVQmtrRUJ2eFJoZ3dTTFE0QjRpbTBqenVqQ0RZcXM1cXpCTklFbnFZcmxfS3BVR2VwOFpOUmd3OUloM0N5NTZEUl9ma196VWxYdzgzV1VrMjl1TjlSVG51MXJvek9lYnNHT0pFc3FBVzBmSUNjV0t2aW9nQVdWZ0xFb2VFRGxuaFh6RzUzS3JCakJXZg?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-d747abac7f",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Aldi-Badreiniger jetzt mit (etwas) Rezyklat in der Verpackung - oekotest.de",
+      "summary": "Aldi-Badreiniger jetzt mit (etwas) Rezyklat in der Verpackung oekotest.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHVHdDg2S2hiSWdTTzBnYUg3MVpSdkJMcXFrU29Cc3NVRVVYRUw1VF9PYk80cm13dWo3VUFwNVBCS0pKd0llSUYxUDFERkJqM0JtRU5HVDQydk53VndLR3dyX1hfRHRLNGVGVFkzVVpmeFRrZ2lPcUhXRGpfeEsydDlGNFZId3E1UDJIaHd3UndIOGQ3cEVtdHN4TVF1UE9idzlIWFh2UlFPSXI3WUNJ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-4cdee840d4",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "NRW: US-Amerikaner testet Produkte bei Kaufland – sein Urteil ist eindeutig - DerWesten",
+      "summary": "NRW: US-Amerikaner testet Produkte bei Kaufland – sein Urteil ist eindeutig DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUV5ek93ZHVGMzdzYUMxVEsxMGR1NzBwbzR3RkowSFZ3ZmMtaWFqbWswV3haMXNDTFF2YndybTFzWXMyZTZidkdYNFBlYW5hTTZNcXRrYXNDcVE4YVZuODdEMnYtZmhkS0ZUU1hrWnJMRDlKMGJMQnkxaDVxWXFVTUNuSE9EM2pGajl1RnQ5dHZ6YmJmZl8ySlFvdFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-43b8ad681f",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Nur 85 Cent für Butter: Lidls Kampfpreis bringt Bauern zur Weißglut - DerWesten",
+      "summary": "Nur 85 Cent für Butter: Lidls Kampfpreis bringt Bauern zur Weißglut DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSnFiRF9JdDdhOEpGb3RXbWlTT3JVMS1aZV9KaHQxaWVYUUo3b0t4VkFZS0l2OERzRDVVV2hOYzB4SHAzQkpsLUx5WTlwSEZONEd0TnVNOUQzR1czaUZYUXZoWGt0dVRfUE83eFkyOEhsRjdyXzdwS2o5N2I3aHJ6a1otLVlHaVIwOG1zSWhHUUtuR0tZXzdEa3dFQQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-64bc3d23f5",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? - DerWesten",
+      "summary": "Lidls Modelinie Esmara: Wer steckt wirklich hinter den Klamotten? DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEZCS1k1SVN4Z3lUT2o3QUdJb080T2phaEQtU3dkR0Mtb1FHa1VqeVRaeENBWVhUUU5CYXByOURKNXNFc1hLZWRaM0FndmJCMXVYamJaSzZFZWlQblVCUUIwdzNUblEzRXFJRkl0bnVaSGtoX0Z2RV9YNV9Hc2paZklpSjkxZUdhWThubW9SNzF4S3huX2c0OGZPUFQzQ3FLLUhoNzdlXzdqeGhnOWNSTw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-400b7031ce",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Räucherlachs im VKI-Test: Bei Lidl fehlen 8 Prozent - weekend.at",
+      "summary": "Räucherlachs im VKI-Test: Bei Lidl fehlen 8 Prozent weekend.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFRxRXFWYWQwdV95MFBKRVQ0ZWJQb05TR3hMa2V1WlZQbF85SlctMFNYY1VSUHRNbk8zeDk2ZzVnQy1RcXNtaXN2U01Dc2RkZmpodW40cE81aFlVRWFBZnc1LU4tSFpGT1ZWM25DRXgyVURyOGgzQ1ZtWl9GQ0pfRjFCdXRISlk?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-d9ed87f947",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Die Wahrheit über Feinkost von Aldi und Lidl (Essen und Trinken): Mittwoch, 16.12., 22:15, WDR - tele.at",
+      "summary": "Die Wahrheit über Feinkost von Aldi und Lidl (Essen und Trinken): Mittwoch, 16.12., 22:15, WDR tele.at",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Lidl, Kaufland, Aldi (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnE3b1B0eXJMWVFuYkY4OUNuZ2lQY3FEaWwtbFk3NWl0VVh1R1FqOUtUVVRFb29maTBKRmtveWVSdHBNOW9SRmNRUUhEb0tSV0hrVXNWMnVDeVZiZlpMdGxrNTlHZ1ZLRkVhdjh1SXl3Skg0QndqdjR4aF92MGx3amNhVUp5bmlrc0JkU0YyMEFIQnhFd3NObw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-35e6582802",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Weihnachtsessen bei Rewe: So viel lässt sich mit Eigenmarken sparen - DerWesten",
+      "summary": "Weihnachtsessen bei Rewe: So viel lässt sich mit Eigenmarken sparen DerWesten",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN3A2dVN0QkpDZ0luakN1ek9mSjJla29HN0laLVI4TU54VGZCRFA5QzdVdDlXY1F0eFRlQklNaURUZWprN09scVY1UE0yc2M3a3N6ZEFOdW9OVHFhMjBzV2hGQVR6bERzMUM4WnhKTHNBQkc2Vngyb3VBdktoT0wyaEZGaTRlcjg1Y1d6VE40RXdVbE1IZklYYWxCbUtySUpvSkM1am1EYmlyOHJ1QnQ5M1ktWmotVG8?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-f51a4c32cc",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Weniger Inhalt, doch der Preis bleibt gleich: Dieses Edeka-Produkt ist Mogelpackung des Monats - CHIP",
+      "summary": "Weniger Inhalt, doch der Preis bleibt gleich: Dieses Edeka-Produkt ist Mogelpackung des Monats CHIP",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers DE: Rewe, Edeka, Netto, Penny (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSGZsZUpEVTZObXFYZTdVVnd2RHZVMlpnTHB0d1VMZEVRa0RwUlRqSHFWT1FkM29CbjZwZEs4M3h6Zm0yTVZoNUNfWVZFakNFM0VJZmlhS2FUc0dDUGFzZ2lmLWQxNmlZTGU3NDZ5OGdLeUNWTTVjSmZYQW1BWEZkYTdLdWRXcXpXTWtaNHZjRVNMRFhJeXF6WUdxTmZrUFN1WURwaTlGVzE3MVU1M0lKMDQwRUhWdkJhWm5QSUdkNzZPeURPTURBRm52RE0ydnZ4UkpxV0R6MjhyMHdadV9KNjJFaWJvT0NGTFdidWZETUlmT1lJMXhVRDJSeV9tSld1NVZUaUhDaDdVNFJqdldJUTktYw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-bf6f2a48d5",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "À Chambœuf, deux sociétés pourront contrôler ensemble l’Intermarché - Économie Matin",
+      "summary": "À Chambœuf, deux sociétés pourront contrôler ensemble l’Intermarché Économie Matin",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnpYM1JiWWRiekdway1QZVU3eUVEUU9lM0lma21HamYwNWc1eXhrVmpkOEVydnl2TUlEbHcwV3QxVTBHQ25XX1JUWk9Oc3VYaUM1WHNxMkxvb2RMVEpJcndDVVJ1VDlwYTZWTHhhOFpYYmNhNTZWVkpMVkpVSU1kMld2c0xzTko5dGh5S0pQa2c?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-d20e11e020",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Geoffroy Gersdorff (CEO Carrefour) : \"Nous allons vers un bras de fer avec les industriels\" - Trends-Tendances",
+      "summary": "Geoffroy Gersdorff (CEO Carrefour) : \"Nous allons vers un bras de fer avec les industriels\" Trends-Tendances",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmo3RHp3Y1ZjdXZGZFRELV9Zd28yX1hZb3ljYm1ickxxVTFzMnRLVDNBTGJuU1pXbVlMck54SzFOdk9raUttd0M1VTA2RDNGd1VyUzh6aG5VRkdkb2hvWnY4LS1jWXo3Nml1dW96cnFaOWxkdHlDM0NKU0xZLTZReEdub3kzMVp2ZzM2cDRLN05xN0NoTjZHT0syN0lSYUVGb004Y1docGVFX0hxSGxZY1ZOYXdYYlRCN0VVNXUyNA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-841472e4fd",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Carrefour : services hospitaliers paralysés, déplacements massifs et lourd bilan humain des opérations antigangs - Howl.Link",
+      "summary": "Carrefour : services hospitaliers paralysés, déplacements massifs et lourd bilan humain des opérations antigangs Howl.Link",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers FR: Carrefour, Leclerc, Intermarché, Auchan (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QWHNJMHJkQ2NKWTFGYzMxeVBqck5FV3NGVlBaUVd3Q2w1WFUxME90dXJ1RFdrWDlOOEpz?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-0c6159a3a6",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "U.K.’s Tesco Seeks to Trial Drone Deliveries - SupplyChainBrain",
+      "summary": "U.K.’s Tesco Seeks to Trial Drone Deliveries SupplyChainBrain",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYThwdlZnVmUtMnR5cFBkLU4zZ0w2d3ljNTZfLXJxM1hNcHR3T0E2T0dzbmZJZW1RS3hJYy1zNnBUb0pEeWpNaklzQXBXXzdVVmoxNFRnLUdnZmdHaUFrQU50S2NSR1RqOWhyd3F1SVgxQk1VWHI3QUxuNF9odTY2NVJoVGh4WmhTNTZUdEFScHhSWlcyQTJSLXgyVzV3a1dLV3V2eUo1ZmlxT3hsQVUzeTByWnJ1NlJ5R2ZsOA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-3d460222d0",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Christmas Dinner Just Got Cheaper: Morrisons Slashes Prices On Four British Festive Veg Favourites To Just 1p - Morrisons Corporate",
+      "summary": "Christmas Dinner Just Got Cheaper: Morrisons Slashes Prices On Four British Festive Veg Favourites To Just 1p Morrisons Corporate",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers UK: Tesco, Sainsbury's, Asda, Morrisons (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSnM4cmZkeThnUGRYUE4tLUJveUsyTUpTaEtXUW1wYnRKYWY3MVZqZHUzNTM3czFoZm55d1cxQW12REFibTcxLUdwTUNqMnZhSDVZdUY5RFJiNS1EdElvQ2JzeUlmV1VhR29FaEx0OEU3RjBZUExSWWtYTV9jN3lvM2phaWxycGRaSTNMV19zdW9GQXNDUVh2UnRXVDBNc3I1OUhkb1FpMnp1Vk1RZzVxV1VoR1hlNENKZEU0OUR3QlRsUFN3TFBuNnprOElsRC1ucy1WeFBRdzY5OHl1cnVTME9LX2J0S1pPUGwxUmZEVDQ5cElrVk42SHhMUVNSRkxQaTQxWHl6cElVbGFHM05aRQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-9e263df9f0",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Conad: turnover rises by 4% to 22.6 billion - la Repubblica",
+      "summary": "Conad: turnover rises by 4% to 22.6 billion la Repubblica",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers IT & PL: Conad, Coop, Esselunga, Biedronka (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObFU5UFVQWk9JMDdQc0pDckQ1Q0ZsNGdaLXRCUk96UnZneFNpdkNjRXZTa19mdGZvVk1yRnEyd3JrY0I4OGE3SmR5TmdNdHVxR3NhYUhhZ1VDd0hTMzJaSWVBc0xnX2htcVRsRVA0U0JoY3J5WXhhZUYtWGpnOUtvemNmMnVPLUVFX1NuWHJka1U4TjB1RVlCV1VRRm9QRXdpMWtseEFFYw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-d6120ff97e",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Esselunga rinnova il contratto integrativo - EFA News",
+      "summary": "Esselunga rinnova il contratto integrativo EFA News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Customers IT & PL: Conad, Coop, Esselunga, Biedronka (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdG1nTDgyOWNLV0hfdjF3VEJITFNzWWNsU0xwd1pCNUVaVjVmNVZnQTN5UlY0b3RRaVVtblZ0VmMyZGRNcjZzdS1OSDhjS0FJRHNGMS0zMVF2WXB6SW5fVFhibkNQU0FrX2pEWVhqbFIwbnBnRlpUOTZOMmkyNmdCcktfbjd3aTh2YXdCVHR0VzU2QQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-e3a5a3db31",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "water"
+      ],
+      "impacts": [
+        "customers"
+      ],
+      "tags": [],
+      "title": "Selected for CDP's highest rating, the \"A List,\" in climate change and water security surveys - Moomoo",
+      "summary": "Selected for CDP's highest rating, the \"A List,\" in climate change and water security surveys Moomoo",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkNqWEh5dDNvVkl6bC1aVENoODd5elVXQWlOS1AtWmxfYkJTdDFQd0llVlJFM1NUdVpYRHBOUF9vbC1ZUHBxMXF0SnZ1ODR4bGxlbUp1WGlnUTdndFRBRmRYU0NaQ0dEYVVpVnN6U2M4SkVoLXl5YVhFSjZjMWF6MkNEYmJ6TjhkZG5VTjNVOFFNamljZGc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-0d44e19145",
+      "date": "2026-12-16",
+      "type": "practice",
+      "areas": [
+        "climate",
+        "circularity"
+      ],
+      "impacts": [
+        "suppliers",
+        "products",
+        "customers"
+      ],
+      "tags": [],
+      "title": "Metro raises the bar for suppliers on emissions, sourcing and packaging in newly released Corporate Responsibility Plan - 🇨🇦 Grocery Business Canada",
+      "summary": "Metro raises the bar for suppliers on emissions, sourcing and packaging in newly released Corporate Responsibility Plan 🇨🇦 Grocery Business Canada",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "CDP & EcoVadis (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdzcwZFp4dmtYTngyR2tET2JmZ21WQkNZLTE4MFppaEFiS3R5c1pLUHZDeXdrcVVZa3ZOYmw4X1VwLWZ6bTFGUXRNaGJOcnplcXJyNGswMGQtVkhLR0N6aTg1bVJkam5YanowSnJodjJHdE1DS0hFdUNuSndVSTdTdU0zRGQxMHZIaWxfaTh3MG1ScVJiWFVHamtQWVJZZlg1bzJtRU1iSFVmbkxvMUNRcWRPUEZCcGtjOTZpQlFFMFNmTHNVdEpKdzNB?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-0f761b45d6",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Why do industrial water reuse projects fail after commissioning? - Smart Water Magazine",
+      "summary": "Why do industrial water reuse projects fail after commissioning? Smart Water Magazine",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVpoMmNvTlNkM1drelZnYVNTay0zOW1waGNEUjktX0VyMHJfTmEyWWVKMmtsSTdvVURkWFlQdzFxQmhjaXNpQ0RWWWYxMmFzTnJ0MldDT3hCOGpheXNKeUw1MjBGeUpXUDhvQlNfaUlUaE9OeGdmdTlnVVJuWmZaRFJMdjFDNkcyZDg4YUJqMXNfVkc4RTVobW5xNDNMcGY3cW01R3ljY0VZOG9JeUFDLTlETl84Rmc0WDZfbkFsQU4zUQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-3f6e6a4c9d",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "EU proposes expanded farm support amid energy crisis, drought concerns - Anadolu Ajansı",
+      "summary": "EU proposes expanded farm support amid energy crisis, drought concerns Anadolu Ajansı",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZW5pZ0NuR1lDNUZ2dXhtdk4tUXh4X1hraTBzelNvV1R6MGZDa2ZnanVpLWNYd3g1ZXgyTE9GMksyenlaUDZWTm5fc055NnIyekVYTXdZNTB6Y3kxZm1Jcmc1d0tTRlZtaWtoTVZieEpMdEFjc19NTU1JS3JRYV9xNE11MElHdURuWHc0RzBYWUtWR3l1Y2RnSktNQnVHZ0ZSeWZaSDNGclJvRzVtZFE?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-ce1771d6ed",
+      "date": "2026-12-17",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Data Center Water and Wastewater Treatment Chemicals Market to Reach USD 3.08 Billion by 2031, Driven by AI Cooling and Water Reuse Requirements - StreetInsider",
+      "summary": "Data Center Water and Wastewater Treatment Chemicals Market to Reach USD 3.08 Billion by 2031, Driven by AI Cooling and Water Reuse Requirements StreetInsider",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "high",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQSVB3aHY2ekZIM21CZ2lQenJnRDJPb3lDQk9aWDBNSGhRR0t1LTRuN3RDZk4xMWRIYVRRWWwtOGZWeEd3Z1ZTV1pVQUZEeXVUX0JtWGN1R0gtRU5GT0s5S1hCZFdiM0tmTzc0dGRGcGhuZjdsZDU3eGVzZURnNE4waW9nOGE5bTJIZDl2a0Jvb01RTTg3d2gwc1ppMFpRSGhRMmpBbFBPV19mUzliZkVKUVIyc05aSDFGb0pFTThFY0JuM3Zjc1d3WTFoeklmQ3pLZEVMajF3a3BIX1d6cllmeW84SnBvTkZtdmU5VmxFRGFqQ2tXSmpaSmE1bXlsVFdIbkRmSy03bkU2RXk3NjM3ZXJYMWNkMW9CeFg3NkZXNVBDd2JT?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-b0b228119f",
+      "date": "2026-12-18",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Maharashtra Minister Narhari Zirwal's Water Mission Revives Over 100 Water Bodies in Drought-Prone Peth–Dindori - ANI News",
+      "summary": "Maharashtra Minister Narhari Zirwal's Water Mission Revives Over 100 Water Bodies in Drought-Prone Peth–Dindori ANI News",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUkJheXUzT3AwMDMxYWNIdXR1VWtGUmVfUGxhQWo4enBzWmZpT1Mya04tWmk0b1ktYmxCSko3QXhOY3dFeVlnTnY2M1VudFpiTHZMbzNjS3Rlel91M2lYNmpicWFhYnBHSFhGc3FGYUVfajNhbjljWmNONTJkRllkV3A0ZUp2MF80dmhlWC12a21sOFFPeWlmdmNPeDN2NmJDdTZMMUl2dUtTQ3V2WVQyb3dRa1l5d1Q3dk9JN0UzQ29wTlFJenZwd1hzTFd2Y1MzUk1WQlBieDdrREJNTzBNSVh5czZqWWJWQ0xKaTQxYVlsb1BkQWhGZQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-999c51f9e2",
+      "date": "2026-12-16",
+      "type": "regulation",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Khalifa Shaheen Participates in GCC–EU Ministerial Meeting in Brussels - وزارة الخارجية الإماراتية",
+      "summary": "Khalifa Shaheen Participates in GCC–EU Ministerial Meeting in Brussels وزارة الخارجية الإماراتية",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Water policy & wastewater (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2eXRhVGlPZ1phN0l5U3AtaHpyNW5rOGl2U1BoeGRPUG1VWnVoR1pXV0F2MG9CQ05tY1BBZWwxY19nQ1NJakJ3Q2tJb1JNemxIV3dmZGlweTZGXzM0VEUwblFaY3Fva0wxVDNURWVxWkZwdw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-a80f857fa2",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "BASF-Manager Suad Sejdovic sucht die gute Chemie bei KI - Capital.de",
+      "summary": "BASF-Manager Suad Sejdovic sucht die gute Chemie bei KI Capital.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcGNhTkhGR3dOYkJrWXlxYnFOTDREWWVHYVVXSmhYQThmVWZqT2hiUlc1ZWtFSzFWSGQ3Vml1M0xxSHdTU2tNT19BQ2FlN1A4UWJONlV4OG1xbUZtWm5jNmVOV29kTDR5MFBqQ2hCek1JMy14MTNlcWFLMjJENElYYlY4b0xTYmljQmJELXp3NENGTE9jYkZEdDJrbmtQLXNsRThyVmY2c1U3Y0MxdFFZNw?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-a0dd30c02b",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Wie Deutschland 2040 lebenswert bleibt - RND.de",
+      "summary": "Wie Deutschland 2040 lebenswert bleibt RND.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFRzeGlfVHlJTlFfWnh2Z0NrVDRDdHg4cTNmWWYwSXlMb21HdE5zNUFXU2k2YnBqczdPck1ESDQ0eVdCcmQzT2NxYjBIaVpDNlVlTUZpNXlkaWVGcFphak91ZmRlV0xwMGQ0WXpETVpjT1o1VmhBMTJQcW5oeEdBNEZIX3dFZk0yaVBUZ01KQmloaFdNaTBqdmJoNlBYOTYzV3BwWWF5RTJPQkRFbzB4eXZDZmFmUVRhb3NkWlI1RkZ6WWc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-f5271ef1e4",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "ifo Institut: Senkt Prognose - Gabot.de",
+      "summary": "ifo Institut: Senkt Prognose Gabot.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcmxIcGdhZmdmQkc5WWF5c2otc3Q5XzFIY2FXNy1NeFhzRkNLSTZZelVMTXcxTnZlZkZ6RjQtYWR4dWRVWFBEUFRXdWJ6M3R2aGkwVnp3RFFGc2JBeGJOZlBxR3NmSF9hTG91a3h5RDZFQnlNcjFN?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-1d387051a0",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Extreme Dürre in Europa: Kering bündelt Kräfte gegen Wasserknappheit - aktien.news",
+      "summary": "Extreme Dürre in Europa: Kering bündelt Kräfte gegen Wasserknappheit aktien.news",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEhqcnZOMTRpN1pFRDI5WndwMERMNWN0UTRocjROUUdvSVU5U2xUeWhlLWZSNFRmbGd0d0lBVWpkRGxzaEdrck5lTmlRaDVYTDgyMlpSSUk1bmZ3OEEtdFRQZEFQRXowMWdzeFNvRzcxZzlrLUFIYnpRZF9DVUkyTGRKdW1STHlXMjlJYTVQM084X0RjRXc?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-2b4c84fa5e",
+      "date": "2026-12-18",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Verstärkung der Sicherheitsmaßnahmen für Staudämme und Wasserkraftspeicher. - Vietnam.vn",
+      "summary": "Verstärkung der Sicherheitsmaßnahmen für Staudämme und Wasserkraftspeicher. Vietnam.vn",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwc0kzLXJ2dW1feC1OSmZBdS1Vcy1yWXl5T0ZPZThWbG80MS1KSUhjcFFhdlVKWXBnc0JpSUdzWUg3NjN5ekMyQUlTV2dNT2k5NmRkdzNhMVFKanFTZ0ZZd3kzbU9BRnhtbEstUGVFQ3FxUHZKWmVwTTctYnNjTjQ?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-ed0e5ec9fb",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "water"
+      ],
+      "impacts": [
+        "watch"
+      ],
+      "tags": [],
+      "title": "Hafen Emmelsum: DeltaPort und Contargo bauen RailPort aus - Dosya Haber",
+      "summary": "Hafen Emmelsum: DeltaPort und Contargo bauen RailPort aus Dosya Haber",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "low",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "Niedrigwasser & Wasserentnahme (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUJqTUY5bDhPZkNhbWN5c29rOHUzLU5ObDdPWFhQd24yVTF1WkpwdTE4em5YZ09UR1Z1TWY0X210T1UtVWNneUFDMVFET3JVTk1mbGtabTNoc3lOOEdDc3A4a3JkamJVdFRUOFUwLTBMMXFkcGt2LUFDaHdyd2dlR0V2My00UVJKM1FmcmhVNUJXRjVUQnJRUkdpdHpXSVFi?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-62d6ba2e58",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "people"
+      ],
+      "impacts": [
+        "sites"
+      ],
+      "tags": [
+        "WEPA"
+      ],
+      "title": "Sachsen-Anhalt: Papierhersteller Wepa will Gasverbrauch in Leuna senken - n-tv.de",
+      "summary": "Sachsen-Anhalt: Papierhersteller Wepa will Gasverbrauch in Leuna senken n-tv.de",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "WEPA sites · Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUFZVjBjVGlmcUVvX0NsZHNTRHpXZ2dzWVRwandHTGhPLWdUenJqTm5vemhqX2R2ZUplcDFxeFVhM2I0TUdhcjJDQ1phREtCaWlkM2hVWGhwN3lxRTNNWVQ5VjY5V0N1c1Z1ZG1lRERhRGx6Wm9CallSXzJJbmhVYVEweS1ITDlabmY5ZVgteF9EMVo4eEhycTZXSHo1QjBNampQbW5Vclo5WjVyNG1LQlNEOEVGanB4?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "feed-a2875f94dd",
+      "date": "2026-12-17",
+      "type": "practice",
+      "areas": [
+        "people"
+      ],
+      "impacts": [
+        "sites"
+      ],
+      "tags": [
+        "WEPA"
+      ],
+      "title": "Wepa modernisiert Wärmeversorgung in Leuna für 4,65 Millionen Euro – bis zu 8.400 Tonnen CO2 weniger im Jahr - Du bist Halle",
+      "summary": "Wepa modernisiert Wärmeversorgung in Leuna für 4,65 Millionen Euro – bis zu 8.400 Tonnen CO2 weniger im Jahr Du bist Halle",
+      "whyItMatters": null,
+      "status": null,
+      "relevance": "medium",
+      "monthlySummary": false,
+      "nextDate": null,
+      "nextDateLabel": null,
+      "source": "WEPA sites · Germany (via Google News)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTlVRVJFalI5RFB2R25iLU1KRkY4VXlqVDJwYlZTaUIwd2JTUGJHbVJpdmZQSi1GdE5GLWdMVEtYRDd6eEhHYnpMTEtLY0FheHNHWkJDT2M0WHF6eThCTUhURzQ5cnN2MGI2d1FWWE1GZXY5ak9Gck9FZko0ank2bENpT25qSG5hOUptQ3BEa1hMNmpVb1RORGxrYUtyRVc3c1MzMmp5RXFzUHdURWQzMlFSRFgxM2R6bF9vVThvNERwS3hVbklpVzdwNA?oc=5",
+      "origin": "feed",
+      "added": "2026-12-18"
     }
   ]
 }
